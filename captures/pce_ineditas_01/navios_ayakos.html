@@ -1,0 +1,15 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>PCE — navios e Ayakoes</title>
+<style>body{background:#19212a;color:#eee;font:17px/1.6 system-ui;max-width:1450px;margin:30px auto;padding:0 24px}a{color:#9ed4ff}img{max-width:100%;image-rendering:pixelated}table{border-collapse:collapse}td,th{padding:8px;border:1px solid #607080}section{border-top:1px solid #607080;margin-top:32px;padding-top:20px}</style>
+<h1>PCE — navios e Ayakoes</h1><p><a href="NAVIOS_E_AYAKOES.md">Levantamento completo e como usar</a> · <a href="partes_totaku.csv">28 posições dos navios — abrir no Excel</a> · <a href="validacao_batalhas.json">Validação</a></p>
+<p>Retomada sequencial sob limite de CPU. Originais preservados. Os testes de seletor/contador são identificados como artificiais; os testes de HP não escreveram HP inimigo.</p>
+<section><h2>TOTAKU e TOTAKU KAI</h2><p>Mesmo casco e mesmas cores principais nas amostras.17 partes na original,28 na Kai. O alvo central só aceita tiro quando resta apenas ele.</p>
+<img src="comparacao_totaku/totakus_11_extras.png" alt="TOTAKUs e onze posições extras"><p><a href="comparacao_totaku/totakus_lado_a_lado.png">Comparação sem marcações</a> · <a href="comparacao_totaku/prancha_fontes.json">Posições numeradas e origem</a></p>
+<p><a href="navios_lab/relacoes/distribuicao_partes.png">Distribuição e HP</a> · <a href="navios_lab/porta_central/resultado.json">Condição de vulnerabilidade</a></p></section>
+<section><h2>Corpos isolados: I, III e Kai</h2><img src="navios_lab/ayako_modelos/metasprites/corpos_isolados.png" alt="Corpos isolados das Ayakoes do PCE">
+<p>I/III: mesmo contorno192×128; pintura interna diferente. Quatro hélices auxiliares em ambas; duas na Kai. O corpo usa nove/nove/dez entradas SAT, respectivamente.</p>
+<table><tr><th>PCE</th><th>Barras</th><th>Dano mínimo por barra</th><th>Total mínimo</th></tr><tr><td>I</td><td>3</td><td>2048 +2048 +2048</td><td>6144</td></tr><tr><td>III</td><td>3</td><td>2048 +2048 +2048</td><td>6144</td></tr><tr><td>Kai</td><td>3</td><td>1536 +2048 +2048</td><td>5632</td></tr></table>
+<p>Unidades internas do PCE, não comparáveis diretamente às do arcade. <a href="navios_lab/consolidado/ciclos.json">Mortes de barra e fases seguintes</a>.</p></section>
+<section><h2>Busca da Ayako II</h2><p>Seletor validado: duas rotas de corpo e duas de auxiliares. Nenhuma II funcional identificada nesse despachante. Não é prova de ausência de todo gráfico avulso.</p>
+<img src="navios_lab/ayako_modelos/seletor_13_validado/quatro_entradas.png" alt="Duas rotas de corpo e duas auxiliares">
+<p>A arte da fase2 foi mantida no teste artificial; o seletor não troca sozinho a VRAM da fase. <a href="navios_lab/ayako_modelos/seletor_13_validado/resultado.json">Parâmetros</a>.</p></section>
+<section><h2>Referência arcade</h2><img src="navios_lab/ayako_kai/comparacao_visual.png" alt="PCE Kai e as três Ayakoes com arte Kai do arcade"><p>Imagens antigas reutilizadas; nenhum arcade foi executado novamente. O documento completo diferencia arte, engine, HP e colisão.</p></section></html>

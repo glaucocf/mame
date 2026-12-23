@@ -1,0 +1,356 @@
+{
+  "source": "F:\\mame-src\\captures\\referencias_consoles_01\\pce",
+  "mode": "offline; no emulation; original files unchanged",
+  "samples": [
+    {
+      "stage_requested": 8,
+      "frame": 900,
+      "phase": 8,
+      "weapon": 0,
+      "weapon_level": 0,
+      "energy": 0,
+      "state": "captures\\referencias_consoles_01\\pce\\fase_08\\coleta_01\\f000900.state",
+      "image": "captures\\referencias_consoles_01\\pce\\fase_08\\coleta_01\\f000900.png"
+    },
+    {
+      "stage_requested": 8,
+      "frame": 1200,
+      "phase": 8,
+      "weapon": 0,
+      "weapon_level": 0,
+      "energy": 64,
+      "state": "captures\\referencias_consoles_01\\pce\\fase_08\\coleta_01\\f001200.state",
+      "image": "captures\\referencias_consoles_01\\pce\\fase_08\\coleta_01\\f001200.png"
+    },
+    {
+      "stage_requested": 8,
+      "frame": 3000,
+      "phase": 8,
+      "weapon": 0,
+      "weapon_level": 0,
+      "energy": 47,
+      "state": "captures\\referencias_consoles_01\\pce\\fase_08\\coleta_01\\f003000.state",
+      "image": "captures\\referencias_consoles_01\\pce\\fase_08\\coleta_01\\f003000.png"
+    },
+    {
+      "stage_requested": 8,
+      "frame": 6000,
+      "phase": 8,
+      "weapon": 0,
+      "weapon_level": 0,
+      "energy": 29,
+      "state": "captures\\referencias_consoles_01\\pce\\fase_08\\coleta_01\\f006000.state",
+      "image": "captures\\referencias_consoles_01\\pce\\fase_08\\coleta_01\\f006000.png"
+    },
+    {
+      "stage_requested": 8,
+      "frame": 9000,
+      "phase": 8,
+      "weapon": 0,
+      "weapon_level": 0,
+      "energy": 46,
+      "state": "captures\\referencias_consoles_01\\pce\\fase_08\\coleta_01\\f009000.state",
+      "image": "captures\\referencias_consoles_01\\pce\\fase_08\\coleta_01\\f009000.png"
+    },
+    {
+      "stage_requested": 8,
+      "frame": 12000,
+      "phase": 8,
+      "weapon": 0,
+      "weapon_level": 0,
+      "energy": 45,
+      "state": "captures\\referencias_consoles_01\\pce\\fase_08\\coleta_01\\f012000.state",
+      "image": "captures\\referencias_consoles_01\\pce\\fase_08\\coleta_01\\f012000.png"
+    },
+    {
+      "stage_requested": 8,
+      "frame": 18000,
+      "phase": 8,
+      "weapon": 0,
+      "weapon_level": 0,
+      "energy": 63,
+      "state": "captures\\referencias_consoles_01\\pce\\fase_08\\coleta_01\\f018000.state",
+      "image": "captures\\referencias_consoles_01\\pce\\fase_08\\coleta_01\\f018000.png"
+    },
+    {
+      "stage_requested": 9,
+      "frame": 900,
+      "phase": 9,
+      "weapon": 0,
+      "weapon_level": 0,
+      "energy": 0,
+      "state": "captures\\referencias_consoles_01\\pce\\fase_09\\coleta_01\\f000900.state",
+      "image": "captures\\referencias_consoles_01\\pce\\fase_09\\coleta_01\\f000900.png"
+    },
+    {
+      "stage_requested": 9,
+      "frame": 1200,
+      "phase": 9,
+      "weapon": 0,
+      "weapon_level": 0,
+      "energy": 64,
+      "state": "captures\\referencias_consoles_01\\pce\\fase_09\\coleta_01\\f001200.state",
+      "image": "captures\\referencias_consoles_01\\pce\\fase_09\\coleta_01\\f001200.png"
+    },
+    {
+      "stage_requested": 9,
+      "frame": 3000,
+      "phase": 9,
+      "weapon": 0,
+      "weapon_level": 0,
+      "energy": 47,
+      "state": "captures\\referencias_consoles_01\\pce\\fase_09\\coleta_01\\f003000.state",
+      "image": "captures\\referencias_consoles_01\\pce\\fase_09\\coleta_01\\f003000.png"
+    },
+    {
+      "stage_requested": 9,
+      "frame": 6000,
+      "phase": 9,
+      "weapon": 0,
+      "weapon_level": 0,
+      "energy": 52,
+      "state": "captures\\referencias_consoles_01\\pce\\fase_09\\coleta_01\\f006000.state",
+      "image": "captures\\referencias_consoles_01\\pce\\fase_09\\coleta_01\\f006000.png"
+    },
+    {
+      "stage_requested": 9,
+      "frame": 9000,
+      "phase": 9,
+      "weapon": 0,
+      "weapon_level": 0,
+      "energy": 38,
+      "state": "captures\\referencias_consoles_01\\pce\\fase_09\\coleta_01\\f009000.state",
+      "image": "captures\\referencias_consoles_01\\pce\\fase_09\\coleta_01\\f009000.png"
+    },
+    {
+      "stage_requested": 9,
+      "frame": 12000,
+      "phase": 10,
+      "weapon": 0,
+      "weapon_level": 0,
+      "energy": 27,
+      "state": "captures\\referencias_consoles_01\\pce\\fase_09\\coleta_01\\f012000.state",
+      "image": "captures\\referencias_consoles_01\\pce\\fase_09\\coleta_01\\f012000.png"
+    },
+    {
+      "stage_requested": 9,
+      "frame": 18000,
+      "phase": 10,
+      "weapon": 0,
+      "weapon_level": 0,
+      "energy": 24,
+      "state": "captures\\referencias_consoles_01\\pce\\fase_09\\coleta_01\\f018000.state",
+      "image": "captures\\referencias_consoles_01\\pce\\fase_09\\coleta_01\\f018000.png"
+    },
+    {
+      "stage_requested": 10,
+      "frame": 900,
+      "phase": 10,
+      "weapon": 0,
+      "weapon_level": 0,
+      "energy": 0,
+      "state": "captures\\referencias_consoles_01\\pce\\fase_10\\coleta_01\\f000900.state",
+      "image": "captures\\referencias_consoles_01\\pce\\fase_10\\coleta_01\\f000900.png"
+    },
+    {
+      "stage_requested": 10,
+      "frame": 1200,
+      "phase": 10,
+      "weapon": 0,
+      "weapon_level": 0,
+      "energy": 56,
+      "state": "captures\\referencias_consoles_01\\pce\\fase_10\\coleta_01\\f001200.state",
+      "image": "captures\\referencias_consoles_01\\pce\\fase_10\\coleta_01\\f001200.png"
+    },
+    {
+      "stage_requested": 10,
+      "frame": 3000,
+      "phase": 10,
+      "weapon": 0,
+      "weapon_level": 0,
+      "energy": 61,
+      "state": "captures\\referencias_consoles_01\\pce\\fase_10\\coleta_01\\f003000.state",
+      "image": "captures\\referencias_consoles_01\\pce\\fase_10\\coleta_01\\f003000.png"
+    },
+    {
+      "stage_requested": 10,
+      "frame": 6000,
+      "phase": 10,
+      "weapon": 0,
+      "weapon_level": 0,
+      "energy": 42,
+      "state": "captures\\referencias_consoles_01\\pce\\fase_10\\coleta_01\\f006000.state",
+      "image": "captures\\referencias_consoles_01\\pce\\fase_10\\coleta_01\\f006000.png"
+    },
+    {
+      "stage_requested": 10,
+      "frame": 9000,
+      "phase": 10,
+      "weapon": 0,
+      "weapon_level": 0,
+      "energy": 36,
+      "state": "captures\\referencias_consoles_01\\pce\\fase_10\\coleta_01\\f009000.state",
+      "image": "captures\\referencias_consoles_01\\pce\\fase_10\\coleta_01\\f009000.png"
+    },
+    {
+      "stage_requested": 10,
+      "frame": 12000,
+      "phase": 11,
+      "weapon": 0,
+      "weapon_level": 0,
+      "energy": 37,
+      "state": "captures\\referencias_consoles_01\\pce\\fase_10\\coleta_01\\f012000.state",
+      "image": "captures\\referencias_consoles_01\\pce\\fase_10\\coleta_01\\f012000.png"
+    },
+    {
+      "stage_requested": 10,
+      "frame": 18000,
+      "phase": 11,
+      "weapon": 0,
+      "weapon_level": 0,
+      "energy": 29,
+      "state": "captures\\referencias_consoles_01\\pce\\fase_10\\coleta_01\\f018000.state",
+      "image": "captures\\referencias_consoles_01\\pce\\fase_10\\coleta_01\\f018000.png"
+    },
+    {
+      "stage_requested": 11,
+      "frame": 900,
+      "phase": 11,
+      "weapon": 0,
+      "weapon_level": 0,
+      "energy": 0,
+      "state": "captures\\referencias_consoles_01\\pce\\fase_11\\coleta_01\\f000900.state",
+      "image": "captures\\referencias_consoles_01\\pce\\fase_11\\coleta_01\\f000900.png"
+    },
+    {
+      "stage_requested": 11,
+      "frame": 1200,
+      "phase": 11,
+      "weapon": 0,
+      "weapon_level": 0,
+      "energy": 64,
+      "state": "captures\\referencias_consoles_01\\pce\\fase_11\\coleta_01\\f001200.state",
+      "image": "captures\\referencias_consoles_01\\pce\\fase_11\\coleta_01\\f001200.png"
+    },
+    {
+      "stage_requested": 11,
+      "frame": 3000,
+      "phase": 11,
+      "weapon": 0,
+      "weapon_level": 0,
+      "energy": 30,
+      "state": "captures\\referencias_consoles_01\\pce\\fase_11\\coleta_01\\f003000.state",
+      "image": "captures\\referencias_consoles_01\\pce\\fase_11\\coleta_01\\f003000.png"
+    },
+    {
+      "stage_requested": 11,
+      "frame": 6000,
+      "phase": 11,
+      "weapon": 0,
+      "weapon_level": 0,
+      "energy": 55,
+      "state": "captures\\referencias_consoles_01\\pce\\fase_11\\coleta_01\\f006000.state",
+      "image": "captures\\referencias_consoles_01\\pce\\fase_11\\coleta_01\\f006000.png"
+    },
+    {
+      "stage_requested": 11,
+      "frame": 9000,
+      "phase": 11,
+      "weapon": 0,
+      "weapon_level": 0,
+      "energy": 38,
+      "state": "captures\\referencias_consoles_01\\pce\\fase_11\\coleta_01\\f009000.state",
+      "image": "captures\\referencias_consoles_01\\pce\\fase_11\\coleta_01\\f009000.png"
+    },
+    {
+      "stage_requested": 11,
+      "frame": 12000,
+      "phase": 11,
+      "weapon": 0,
+      "weapon_level": 0,
+      "energy": 55,
+      "state": "captures\\referencias_consoles_01\\pce\\fase_11\\coleta_01\\f012000.state",
+      "image": "captures\\referencias_consoles_01\\pce\\fase_11\\coleta_01\\f012000.png"
+    },
+    {
+      "stage_requested": 11,
+      "frame": 18000,
+      "phase": 11,
+      "weapon": 0,
+      "weapon_level": 0,
+      "energy": 45,
+      "state": "captures\\referencias_consoles_01\\pce\\fase_11\\coleta_01\\f018000.state",
+      "image": "captures\\referencias_consoles_01\\pce\\fase_11\\coleta_01\\f018000.png"
+    },
+    {
+      "stage_requested": 12,
+      "frame": 900,
+      "phase": 12,
+      "weapon": 0,
+      "weapon_level": 0,
+      "energy": 47,
+      "state": "captures\\referencias_consoles_01\\pce\\fase_12\\coleta_01\\f000900.state",
+      "image": "captures\\referencias_consoles_01\\pce\\fase_12\\coleta_01\\f000900.png"
+    },
+    {
+      "stage_requested": 12,
+      "frame": 1200,
+      "phase": 12,
+      "weapon": 0,
+      "weapon_level": 0,
+      "energy": 33,
+      "state": "captures\\referencias_consoles_01\\pce\\fase_12\\coleta_01\\f001200.state",
+      "image": "captures\\referencias_consoles_01\\pce\\fase_12\\coleta_01\\f001200.png"
+    },
+    {
+      "stage_requested": 12,
+      "frame": 3000,
+      "phase": 12,
+      "weapon": 0,
+      "weapon_level": 0,
+      "energy": 38,
+      "state": "captures\\referencias_consoles_01\\pce\\fase_12\\coleta_01\\f003000.state",
+      "image": "captures\\referencias_consoles_01\\pce\\fase_12\\coleta_01\\f003000.png"
+    },
+    {
+      "stage_requested": 12,
+      "frame": 6000,
+      "phase": 12,
+      "weapon": 0,
+      "weapon_level": 0,
+      "energy": 55,
+      "state": "captures\\referencias_consoles_01\\pce\\fase_12\\coleta_01\\f006000.state",
+      "image": "captures\\referencias_consoles_01\\pce\\fase_12\\coleta_01\\f006000.png"
+    },
+    {
+      "stage_requested": 12,
+      "frame": 9000,
+      "phase": 12,
+      "weapon": 0,
+      "weapon_level": 0,
+      "energy": 42,
+      "state": "captures\\referencias_consoles_01\\pce\\fase_12\\coleta_01\\f009000.state",
+      "image": "captures\\referencias_consoles_01\\pce\\fase_12\\coleta_01\\f009000.png"
+    },
+    {
+      "stage_requested": 12,
+      "frame": 12000,
+      "phase": 12,
+      "weapon": 0,
+      "weapon_level": 0,
+      "energy": 38,
+      "state": "captures\\referencias_consoles_01\\pce\\fase_12\\coleta_01\\f012000.state",
+      "image": "captures\\referencias_consoles_01\\pce\\fase_12\\coleta_01\\f012000.png"
+    },
+    {
+      "stage_requested": 12,
+      "frame": 18000,
+      "phase": 13,
+      "weapon": 0,
+      "weapon_level": 0,
+      "energy": 25,
+      "state": "captures\\referencias_consoles_01\\pce\\fase_12\\coleta_01\\f018000.state",
+      "image": "captures\\referencias_consoles_01\\pce\\fase_12\\coleta_01\\f018000.png"
+    }
+  ]
+}

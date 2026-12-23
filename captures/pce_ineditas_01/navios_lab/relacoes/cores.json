@@ -1,0 +1,473 @@
+{
+  "non_water_tiles": 496,
+  "pixel_color_pairs": [
+    {
+      "totaku": "000",
+      "kai": "000",
+      "pixels": 8556,
+      "totaku_rgb": [
+        0,
+        0,
+        0
+      ],
+      "kai_rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "totaku": "131",
+      "kai": "131",
+      "pixels": 6715,
+      "totaku_rgb": [
+        218,
+        145,
+        36
+      ],
+      "kai_rgb": [
+        218,
+        145,
+        36
+      ]
+    },
+    {
+      "totaku": "0D2",
+      "kai": "0D2",
+      "pixels": 6135,
+      "totaku_rgb": [
+        72,
+        109,
+        72
+      ],
+      "kai_rgb": [
+        72,
+        109,
+        72
+      ]
+    },
+    {
+      "totaku": "089",
+      "kai": "089",
+      "pixels": 3783,
+      "totaku_rgb": [
+        36,
+        72,
+        36
+      ],
+      "kai_rgb": [
+        36,
+        72,
+        36
+      ]
+    },
+    {
+      "totaku": "0F0",
+      "kai": "0F0",
+      "pixels": 2020,
+      "totaku_rgb": [
+        218,
+        109,
+        0
+      ],
+      "kai_rgb": [
+        218,
+        109,
+        0
+      ]
+    },
+    {
+      "totaku": "11B",
+      "kai": "11B",
+      "pixels": 1503,
+      "totaku_rgb": [
+        109,
+        145,
+        109
+      ],
+      "kai_rgb": [
+        109,
+        145,
+        109
+      ]
+    },
+    {
+      "totaku": "1AD",
+      "kai": "1AD",
+      "pixels": 1247,
+      "totaku_rgb": [
+        182,
+        218,
+        182
+      ],
+      "kai_rgb": [
+        182,
+        218,
+        182
+      ]
+    },
+    {
+      "totaku": "0A0",
+      "kai": "0A0",
+      "pixels": 988,
+      "totaku_rgb": [
+        145,
+        72,
+        0
+      ],
+      "kai_rgb": [
+        145,
+        72,
+        0
+      ]
+    },
+    {
+      "totaku": "04F",
+      "kai": "04F",
+      "pixels": 195,
+      "totaku_rgb": [
+        36,
+        36,
+        255
+      ],
+      "kai_rgb": [
+        36,
+        36,
+        255
+      ]
+    },
+    {
+      "totaku": "04F",
+      "kai": "0DF",
+      "pixels": 107,
+      "totaku_rgb": [
+        36,
+        36,
+        255
+      ],
+      "kai_rgb": [
+        109,
+        109,
+        255
+      ]
+    },
+    {
+      "totaku": "004",
+      "kai": "04F",
+      "pixels": 106,
+      "totaku_rgb": [
+        0,
+        0,
+        145
+      ],
+      "kai_rgb": [
+        36,
+        36,
+        255
+      ]
+    },
+    {
+      "totaku": "04F",
+      "kai": "097",
+      "pixels": 106,
+      "totaku_rgb": [
+        36,
+        36,
+        255
+      ],
+      "kai_rgb": [
+        72,
+        72,
+        255
+      ]
+    },
+    {
+      "totaku": "0DF",
+      "kai": "002",
+      "pixels": 98,
+      "totaku_rgb": [
+        109,
+        109,
+        255
+      ],
+      "kai_rgb": [
+        0,
+        0,
+        72
+      ]
+    },
+    {
+      "totaku": "097",
+      "kai": "04F",
+      "pixels": 96,
+      "totaku_rgb": [
+        72,
+        72,
+        255
+      ],
+      "kai_rgb": [
+        36,
+        36,
+        255
+      ]
+    },
+    {
+      "totaku": "002",
+      "kai": "004",
+      "pixels": 89,
+      "totaku_rgb": [
+        0,
+        0,
+        72
+      ],
+      "kai_rgb": [
+        0,
+        0,
+        145
+      ]
+    }
+  ],
+  "weapon_palette_7": [
+    {
+      "index": 0,
+      "totaku": "000",
+      "kai": "000",
+      "totaku_rgb": [
+        0,
+        0,
+        0
+      ],
+      "kai_rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 1,
+      "totaku": "038",
+      "kai": "038",
+      "totaku_rgb": [
+        255,
+        0,
+        0
+      ],
+      "kai_rgb": [
+        255,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 2,
+      "totaku": "018",
+      "kai": "018",
+      "totaku_rgb": [
+        109,
+        0,
+        0
+      ],
+      "kai_rgb": [
+        109,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 3,
+      "totaku": "058",
+      "kai": "058",
+      "totaku_rgb": [
+        109,
+        36,
+        0
+      ],
+      "kai_rgb": [
+        109,
+        36,
+        0
+      ]
+    },
+    {
+      "index": 4,
+      "totaku": "0F8",
+      "kai": "0F8",
+      "totaku_rgb": [
+        255,
+        109,
+        0
+      ],
+      "kai_rgb": [
+        255,
+        109,
+        0
+      ]
+    },
+    {
+      "index": 5,
+      "totaku": "178",
+      "kai": "178",
+      "totaku_rgb": [
+        255,
+        182,
+        0
+      ],
+      "kai_rgb": [
+        255,
+        182,
+        0
+      ]
+    },
+    {
+      "index": 6,
+      "totaku": "0E6",
+      "kai": "0E6",
+      "totaku_rgb": [
+        145,
+        109,
+        218
+      ],
+      "kai_rgb": [
+        145,
+        109,
+        218
+      ]
+    },
+    {
+      "index": 7,
+      "totaku": "040",
+      "kai": "040",
+      "totaku_rgb": [
+        0,
+        36,
+        0
+      ],
+      "kai_rgb": [
+        0,
+        36,
+        0
+      ]
+    },
+    {
+      "index": 8,
+      "totaku": "089",
+      "kai": "089",
+      "totaku_rgb": [
+        36,
+        72,
+        36
+      ],
+      "kai_rgb": [
+        36,
+        72,
+        36
+      ]
+    },
+    {
+      "index": 9,
+      "totaku": "0D2",
+      "kai": "0D2",
+      "totaku_rgb": [
+        72,
+        109,
+        72
+      ],
+      "kai_rgb": [
+        72,
+        109,
+        72
+      ]
+    },
+    {
+      "index": 10,
+      "totaku": "164",
+      "kai": "164",
+      "totaku_rgb": [
+        145,
+        182,
+        145
+      ],
+      "kai_rgb": [
+        145,
+        182,
+        145
+      ]
+    },
+    {
+      "index": 11,
+      "totaku": "000",
+      "kai": "000",
+      "totaku_rgb": [
+        0,
+        0,
+        0
+      ],
+      "kai_rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "index": 12,
+      "totaku": "049",
+      "kai": "049",
+      "totaku_rgb": [
+        36,
+        36,
+        36
+      ],
+      "kai_rgb": [
+        36,
+        36,
+        36
+      ]
+    },
+    {
+      "index": 13,
+      "totaku": "092",
+      "kai": "092",
+      "totaku_rgb": [
+        72,
+        72,
+        72
+      ],
+      "kai_rgb": [
+        72,
+        72,
+        72
+      ]
+    },
+    {
+      "index": 14,
+      "totaku": "124",
+      "kai": "124",
+      "totaku_rgb": [
+        145,
+        145,
+        145
+      ],
+      "kai_rgb": [
+        145,
+        145,
+        145
+      ]
+    },
+    {
+      "index": 15,
+      "totaku": "1FF",
+      "kai": "1FF",
+      "totaku_rgb": [
+        255,
+        255,
+        255
+      ],
+      "kai_rgb": [
+        255,
+        255,
+        255
+      ]
+    }
+  ],
+  "warning": "partial hull-edge tiles still include some water pixels; palette RGB comparisons are exact 9-bit VCE values"
+}

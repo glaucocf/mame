@@ -1,0 +1,36 @@
+{
+  "source_states": [
+    "captures\\referencias_consoles_01\\pce\\fase_07\\coleta_01\\f018000.state",
+    "captures\\referencias_consoles_01\\pce\\fase_12\\coleta_01\\f006000.state"
+  ],
+  "method": "best cyclic BAT row alignment; compare planar indices, full palettes, and actually rendered pixel colors separately",
+  "left_half": {
+    "compared_tiles": 2048,
+    "unequal_tiles": 1563,
+    "equal_tiles": 485,
+    "cyclic_row_shift": 16
+  },
+  "hull_columns_11_21": {
+    "compared_tiles": 704,
+    "unequal_tiles": 245,
+    "equal_tiles": 459,
+    "cyclic_row_shift": 16
+  },
+  "planar_indices_hull": {
+    "compared_tiles": 704,
+    "unequal_tiles": 0,
+    "equal_tiles": 704,
+    "cyclic_row_shift": 16
+  },
+  "full_palette_hull": {
+    "compared_tiles": 704,
+    "unequal_tiles": 704,
+    "equal_tiles": 0,
+    "cyclic_row_shift": 0
+  },
+  "limits": [
+    "two sampled boss states, not all attacks or destruction states",
+    "BG match does not establish equal HP, collision, timers or enemy scripts",
+    "SAT graphical pieces must not be counted as logical cannons"
+  ]
+}

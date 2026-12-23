@@ -1,0 +1,194 @@
+{
+  "existing_states_extracted": 366,
+  "emulated_frames": 5400,
+  "clips": [
+    {
+      "name": "ayako_kai_referencia_01",
+      "frames": 900,
+      "seconds": 15.04358276643991,
+      "phase_start": 9,
+      "phase_end": 9
+    },
+    {
+      "name": "sento_ressha_referencia_01",
+      "frames": 900,
+      "seconds": 15.04358276643991,
+      "phase_start": 10,
+      "phase_end": 10
+    },
+    {
+      "name": "suijo_yosai_referencia_01",
+      "frames": 900,
+      "seconds": 15.04358276643991,
+      "phase_start": 8,
+      "phase_end": 8
+    },
+    {
+      "name": "totaku_kai_aproximacao_01",
+      "frames": 900,
+      "seconds": 15.04358276643991,
+      "phase_start": 11,
+      "phase_end": 11
+    },
+    {
+      "name": "totaku_kai_combate_01",
+      "frames": 900,
+      "seconds": 15.04358276643991,
+      "phase_start": 12,
+      "phase_end": 12
+    },
+    {
+      "name": "totaku_original_combate_01",
+      "frames": 900,
+      "seconds": 15.04358276643991,
+      "phase_start": 7,
+      "phase_end": 7
+    }
+  ],
+  "catalogs": [
+    {
+      "stage_requested": 7,
+      "source": "captures\\referencias_consoles_01\\pce\\fase_07\\coleta_01",
+      "states": 61,
+      "frames_first": 1,
+      "frames_last": 18000,
+      "native_phases": [
+        0,
+        7
+      ],
+      "bg_patterns": 885,
+      "bg_palette_variants": 5042,
+      "sprite_patterns": 357,
+      "sprite_palette_variants": 422,
+      "emulated_frames": 0,
+      "sampling": "existing snapshots, usually every 300 frames",
+      "limitations": [
+        "not a complete animation census",
+        "BG map is full BAT, without raster effects",
+        "sprite plane uses hardware coordinates, not native overscan crop",
+        "SAT entries are graphic pieces, not identified logical enemies"
+      ]
+    },
+    {
+      "stage_requested": 8,
+      "source": "captures\\referencias_consoles_01\\pce\\fase_08\\coleta_01",
+      "states": 61,
+      "frames_first": 1,
+      "frames_last": 18000,
+      "native_phases": [
+        0,
+        8
+      ],
+      "bg_patterns": 320,
+      "bg_palette_variants": 1084,
+      "sprite_patterns": 267,
+      "sprite_palette_variants": 348,
+      "emulated_frames": 0,
+      "sampling": "existing snapshots, usually every 300 frames",
+      "limitations": [
+        "not a complete animation census",
+        "BG map is full BAT, without raster effects",
+        "sprite plane uses hardware coordinates, not native overscan crop",
+        "SAT entries are graphic pieces, not identified logical enemies"
+      ]
+    },
+    {
+      "stage_requested": 9,
+      "source": "captures\\referencias_consoles_01\\pce\\fase_09\\coleta_01",
+      "states": 61,
+      "frames_first": 1,
+      "frames_last": 18000,
+      "native_phases": [
+        0,
+        9,
+        10
+      ],
+      "bg_patterns": 463,
+      "bg_palette_variants": 2217,
+      "sprite_patterns": 393,
+      "sprite_palette_variants": 465,
+      "emulated_frames": 0,
+      "sampling": "existing snapshots, usually every 300 frames",
+      "limitations": [
+        "not a complete animation census",
+        "BG map is full BAT, without raster effects",
+        "sprite plane uses hardware coordinates, not native overscan crop",
+        "SAT entries are graphic pieces, not identified logical enemies"
+      ]
+    },
+    {
+      "stage_requested": 10,
+      "source": "captures\\referencias_consoles_01\\pce\\fase_10\\coleta_01",
+      "states": 61,
+      "frames_first": 1,
+      "frames_last": 18000,
+      "native_phases": [
+        0,
+        10,
+        11
+      ],
+      "bg_patterns": 559,
+      "bg_palette_variants": 1056,
+      "sprite_patterns": 356,
+      "sprite_palette_variants": 438,
+      "emulated_frames": 0,
+      "sampling": "existing snapshots, usually every 300 frames",
+      "limitations": [
+        "not a complete animation census",
+        "BG map is full BAT, without raster effects",
+        "sprite plane uses hardware coordinates, not native overscan crop",
+        "SAT entries are graphic pieces, not identified logical enemies"
+      ]
+    },
+    {
+      "stage_requested": 11,
+      "source": "captures\\referencias_consoles_01\\pce\\fase_11\\coleta_01",
+      "states": 61,
+      "frames_first": 1,
+      "frames_last": 18000,
+      "native_phases": [
+        0,
+        11
+      ],
+      "bg_patterns": 480,
+      "bg_palette_variants": 1238,
+      "sprite_patterns": 255,
+      "sprite_palette_variants": 380,
+      "emulated_frames": 0,
+      "sampling": "existing snapshots, usually every 300 frames",
+      "limitations": [
+        "not a complete animation census",
+        "BG map is full BAT, without raster effects",
+        "sprite plane uses hardware coordinates, not native overscan crop",
+        "SAT entries are graphic pieces, not identified logical enemies"
+      ]
+    },
+    {
+      "stage_requested": 12,
+      "source": "captures\\referencias_consoles_01\\pce\\fase_12\\coleta_01",
+      "states": 61,
+      "frames_first": 1,
+      "frames_last": 18000,
+      "native_phases": [
+        0,
+        12,
+        13
+      ],
+      "bg_patterns": 821,
+      "bg_palette_variants": 4499,
+      "sprite_patterns": 254,
+      "sprite_palette_variants": 284,
+      "emulated_frames": 0,
+      "sampling": "existing snapshots, usually every 300 frames",
+      "limitations": [
+        "not a complete animation census",
+        "BG map is full BAT, without raster effects",
+        "sprite plane uses hardware coordinates, not native overscan crop",
+        "SAT entries are graphic pieces, not identified logical enemies"
+      ]
+    }
+  ],
+  "successful_limited_runs": 14,
+  "configured_cpu_cap_total_percent": 2.08,
+  "validation": "continuous frame numbering; full BaseRAM/SAT/VRAM/color_table lengths; first/last state identity; stereo PCM length within one emulated frame"
+}

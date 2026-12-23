@@ -1,0 +1,61 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8">
+<title>1943 Kai PCE — recursos inéditos</title>
+<style>body{background:#171b23;color:#eee;font:17px/1.6 system-ui;max-width:1200px;margin:32px auto;padding:0 24px}a{color:#8bcaff}img{max-width:100%;image-rendering:pixelated}section{border-top:1px solid #555;padding:24px 0}.native{width:256px;margin:8px}audio{display:block;width:500px;max-width:100%}table{border-collapse:collapse}td,th{padding:8px;border:1px solid #555}small{color:#bfc6d3}</style>
+<h1>1943 Kai — PC Engine</h1><p><strong>Atualização:</strong> <a href="navios_ayakos.html">Comparação de navios e Ayakoes: gráficos, partes, HP e busca da II</a>.</p><h2>Primeiro lote de recursos</h2>
+<p>Recursos das quatro missões inéditas, E75 com upgrade e comparação inicial dos navios finais. Extração a partir de 366 estados existentes; seis novos trechos de 900 quadros. Os trechos guardam o estado completo de cada quadro e áudio estéreo.</p>
+<p>Coleta sequencial, prioridade baixa, um núcleo lógico e limite de CPU configurado em 2,08% do total deste notebook. Não há monitoramento de temperatura. Os limites e o consumo medido estão em <a href="execucoes/">execucoes</a>.</p>
+<p><a href="LEIA-ME.md">Como usar e limites</a> · <a href="validacao.json">Validação</a></p>
+<h2>E75 antes e depois do upgrade</h2><img src="comparacao_totaku/e75_antes_depois.png" alt="E75 original e com jatos em seis amostras">
+<h2>TOTAKU e TOTAKU KAI</h2>
+<p>Nas duas amostras, os 704 tiles da faixa de casco examinada reutilizam exatamente os mesmos dados de desenho, após alinhar a BAT em 16 linhas de tiles. Isso não prova igualdade de ataques, HP ou colisão. Há diferenças de cores na região comparada, que inclui água.</p>
+<img src="comparacao_totaku/bg_alinhado.png" alt="Mapas dos dois navios alinhados">
+<p><a href="comparacao_totaku/resultado.json">Medição</a> · <a href="comparacao_totaku/totaku_lado_a_lado.png">Telas nativas</a></p>
+<section><h2>Índice 7: TOTAKU original</h2>
+<img class="native" src="../referencias_consoles_01/pce/fase_07/coleta_01/f018000.png" alt="Captura nativa">
+<p>61 estados; 885 padrões BG 8×8; 357 padrões de sprite 16×16. Contagens por execução, incluindo menus e transições; não são contagens globais de peças inéditas.</p>
+<p><a href="fase_07/coleta_01/catalogo.json">Resumo</a> · <a href="fase_07/coleta_01/quadros.csv">Índice de quadros/fase nativa</a> · <a href="fase_07/coleta_01/f018000.bg.png">Mapa BG completo</a> · <a href="fase_07/coleta_01/f018000.sprites.png">Plano de sprites</a></p>
+<p><a href="fase_07/coleta_01/bg_atlas_00.png">bg página 1</a> · <a href="fase_07/coleta_01/bg_atlas_01.png">bg página 2</a> · <a href="fase_07/coleta_01/bg_atlas_02.png">bg página 3</a> · <a href="fase_07/coleta_01/bg_atlas_03.png">bg página 4</a> · <a href="fase_07/coleta_01/bg_atlas_04.png">bg página 5</a> · <a href="fase_07/coleta_01/bg_atlas_05.png">bg página 6</a> · <a href="fase_07/coleta_01/bg_atlas_06.png">bg página 7</a> · <a href="fase_07/coleta_01/bg_atlas_07.png">bg página 8</a></p>
+<p><a href="fase_07/coleta_01/sprites_atlas_00.png">sprites página 1</a></p>
+<p>totaku_original_combate_01 — 900 quadros / 15.04s. Áudio do jogo com efeitos, sem isolamento musical.</p><audio controls preload="none" src="trechos/totaku_original_combate_01/referencia_audio.wav"></audio><p><a href="trechos/totaku_original_combate_01/run.json">Parâmetros e origem</a> · <a href="trechos/totaku_original_combate_01/eventos.csv">Assistências e eventos</a></p>
+</section>
+<section><h2>Índice 8: SUIJO YOSAI</h2>
+<img class="native" src="../referencias_consoles_01/pce/fase_08/coleta_01/f018000.png" alt="Captura nativa">
+<p>61 estados; 320 padrões BG 8×8; 267 padrões de sprite 16×16. Contagens por execução, incluindo menus e transições; não são contagens globais de peças inéditas.</p>
+<p><a href="fase_08/coleta_01/catalogo.json">Resumo</a> · <a href="fase_08/coleta_01/quadros.csv">Índice de quadros/fase nativa</a> · <a href="fase_08/coleta_01/f018000.bg.png">Mapa BG completo</a> · <a href="fase_08/coleta_01/f018000.sprites.png">Plano de sprites</a></p>
+<p><a href="fase_08/coleta_01/bg_atlas_00.png">bg página 1</a> · <a href="fase_08/coleta_01/bg_atlas_01.png">bg página 2</a></p>
+<p><a href="fase_08/coleta_01/sprites_atlas_00.png">sprites página 1</a></p>
+<p>suijo_yosai_referencia_01 — 900 quadros / 15.04s. Áudio do jogo com efeitos, sem isolamento musical.</p><audio controls preload="none" src="trechos/suijo_yosai_referencia_01/referencia_audio.wav"></audio><p><a href="trechos/suijo_yosai_referencia_01/run.json">Parâmetros e origem</a> · <a href="trechos/suijo_yosai_referencia_01/eventos.csv">Assistências e eventos</a></p>
+</section>
+<section><h2>Índice 9: AYAKO KAI</h2>
+<img class="native" src="../referencias_consoles_01/pce/fase_09/coleta_01/f006000.png" alt="Captura nativa">
+<p>61 estados; 463 padrões BG 8×8; 393 padrões de sprite 16×16. Contagens por execução, incluindo menus e transições; não são contagens globais de peças inéditas.</p>
+<p><a href="fase_09/coleta_01/catalogo.json">Resumo</a> · <a href="fase_09/coleta_01/quadros.csv">Índice de quadros/fase nativa</a> · <a href="fase_09/coleta_01/f006000.bg.png">Mapa BG completo</a> · <a href="fase_09/coleta_01/f006000.sprites.png">Plano de sprites</a></p>
+<p><a href="fase_09/coleta_01/bg_atlas_00.png">bg página 1</a> · <a href="fase_09/coleta_01/bg_atlas_01.png">bg página 2</a> · <a href="fase_09/coleta_01/bg_atlas_02.png">bg página 3</a> · <a href="fase_09/coleta_01/bg_atlas_03.png">bg página 4</a></p>
+<p><a href="fase_09/coleta_01/sprites_atlas_00.png">sprites página 1</a></p>
+<p>ayako_kai_referencia_01 — 900 quadros / 15.04s. Áudio do jogo com efeitos, sem isolamento musical.</p><audio controls preload="none" src="trechos/ayako_kai_referencia_01/referencia_audio.wav"></audio><p><a href="trechos/ayako_kai_referencia_01/run.json">Parâmetros e origem</a> · <a href="trechos/ayako_kai_referencia_01/eventos.csv">Assistências e eventos</a></p>
+</section>
+<section><h2>Índice 10: SENTO RESSHA</h2>
+<img class="native" src="../referencias_consoles_01/pce/fase_10/coleta_01/f006000.png" alt="Captura nativa">
+<p>61 estados; 559 padrões BG 8×8; 356 padrões de sprite 16×16. Contagens por execução, incluindo menus e transições; não são contagens globais de peças inéditas.</p>
+<p><a href="fase_10/coleta_01/catalogo.json">Resumo</a> · <a href="fase_10/coleta_01/quadros.csv">Índice de quadros/fase nativa</a> · <a href="fase_10/coleta_01/f006000.bg.png">Mapa BG completo</a> · <a href="fase_10/coleta_01/f006000.sprites.png">Plano de sprites</a></p>
+<p><a href="fase_10/coleta_01/bg_atlas_00.png">bg página 1</a> · <a href="fase_10/coleta_01/bg_atlas_01.png">bg página 2</a></p>
+<p><a href="fase_10/coleta_01/sprites_atlas_00.png">sprites página 1</a></p>
+<p>sento_ressha_referencia_01 — 900 quadros / 15.04s. Áudio do jogo com efeitos, sem isolamento musical.</p><audio controls preload="none" src="trechos/sento_ressha_referencia_01/referencia_audio.wav"></audio><p><a href="trechos/sento_ressha_referencia_01/run.json">Parâmetros e origem</a> · <a href="trechos/sento_ressha_referencia_01/eventos.csv">Assistências e eventos</a></p>
+</section>
+<section><h2>Índice 11: TOTAKU KAI — aproximação</h2>
+<img class="native" src="../referencias_consoles_01/pce/fase_11/coleta_01/f012000.png" alt="Captura nativa">
+<p>61 estados; 480 padrões BG 8×8; 255 padrões de sprite 16×16. Contagens por execução, incluindo menus e transições; não são contagens globais de peças inéditas.</p>
+<p><a href="fase_11/coleta_01/catalogo.json">Resumo</a> · <a href="fase_11/coleta_01/quadros.csv">Índice de quadros/fase nativa</a> · <a href="fase_11/coleta_01/f012000.bg.png">Mapa BG completo</a> · <a href="fase_11/coleta_01/f012000.sprites.png">Plano de sprites</a></p>
+<p><a href="fase_11/coleta_01/bg_atlas_00.png">bg página 1</a> · <a href="fase_11/coleta_01/bg_atlas_01.png">bg página 2</a></p>
+<p><a href="fase_11/coleta_01/sprites_atlas_00.png">sprites página 1</a></p>
+<p>totaku_kai_aproximacao_01 — 900 quadros / 15.04s. Áudio do jogo com efeitos, sem isolamento musical.</p><audio controls preload="none" src="trechos/totaku_kai_aproximacao_01/referencia_audio.wav"></audio><p><a href="trechos/totaku_kai_aproximacao_01/run.json">Parâmetros e origem</a> · <a href="trechos/totaku_kai_aproximacao_01/eventos.csv">Assistências e eventos</a></p>
+</section>
+<section><h2>Índice 12: TOTAKU KAI — combate final</h2>
+<img class="native" src="../referencias_consoles_01/pce/fase_12/coleta_01/f006000.png" alt="Captura nativa">
+<p>61 estados; 821 padrões BG 8×8; 254 padrões de sprite 16×16. Contagens por execução, incluindo menus e transições; não são contagens globais de peças inéditas.</p>
+<p><a href="fase_12/coleta_01/catalogo.json">Resumo</a> · <a href="fase_12/coleta_01/quadros.csv">Índice de quadros/fase nativa</a> · <a href="fase_12/coleta_01/f006000.bg.png">Mapa BG completo</a> · <a href="fase_12/coleta_01/f006000.sprites.png">Plano de sprites</a></p>
+<p><a href="fase_12/coleta_01/bg_atlas_00.png">bg página 1</a> · <a href="fase_12/coleta_01/bg_atlas_01.png">bg página 2</a> · <a href="fase_12/coleta_01/bg_atlas_02.png">bg página 3</a> · <a href="fase_12/coleta_01/bg_atlas_03.png">bg página 4</a> · <a href="fase_12/coleta_01/bg_atlas_04.png">bg página 5</a> · <a href="fase_12/coleta_01/bg_atlas_05.png">bg página 6</a> · <a href="fase_12/coleta_01/bg_atlas_06.png">bg página 7</a> · <a href="fase_12/coleta_01/bg_atlas_07.png">bg página 8</a></p>
+<p><a href="fase_12/coleta_01/sprites_atlas_00.png">sprites página 1</a></p>
+<p>totaku_kai_combate_01 — 900 quadros / 15.04s. Áudio do jogo com efeitos, sem isolamento musical.</p><audio controls preload="none" src="trechos/totaku_kai_combate_01/referencia_audio.wav"></audio><p><a href="trechos/totaku_kai_combate_01/run.json">Parâmetros e origem</a> · <a href="trechos/totaku_kai_combate_01/eventos.csv">Assistências e eventos</a></p>
+</section>
+</html>

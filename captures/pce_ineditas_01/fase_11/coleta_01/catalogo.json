@@ -1,0 +1,23 @@
+{
+  "stage_requested": 11,
+  "source": "captures\\referencias_consoles_01\\pce\\fase_11\\coleta_01",
+  "states": 61,
+  "frames_first": 1,
+  "frames_last": 18000,
+  "native_phases": [
+    0,
+    11
+  ],
+  "bg_patterns": 480,
+  "bg_palette_variants": 1238,
+  "sprite_patterns": 255,
+  "sprite_palette_variants": 380,
+  "emulated_frames": 0,
+  "sampling": "existing snapshots, usually every 300 frames",
+  "limitations": [
+    "not a complete animation census",
+    "BG map is full BAT, without raster effects",
+    "sprite plane uses hardware coordinates, not native overscan crop",
+    "SAT entries are graphic pieces, not identified logical enemies"
+  ]
+}

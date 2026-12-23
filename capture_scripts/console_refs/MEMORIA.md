@@ -1,5 +1,72 @@
 # NES/PCE — passagem técnica de 23/12/2026
 
+## Atualização: combates PCE e procura da Ayako II
+
+Pedido posterior de commit/push e prancha das TOTAKUs: gerada por `pce_totaku_prancha.py`, offline, sob o mesmo limite de CPU. Imagens `comparacao_totaku/totakus_lado_a_lado.png` e `totakus_11_extras.png`; a segunda marca 6 pequenos, 4 médios e 1 grande adicionais. É montagem do trecho disponível da BAT com todos os armamentos catalogados, não um novo quadro nem garantia de casco integral. Envio autorizado só de nossas alterações; excluir fontes do colega e `pce_core.py` modificado por ele. Sem novos testes.
+
+Ler primeiro [PCE_PESQUISA_EM_CURSO.md](PCE_PESQUISA_EM_CURSO.md), com estruturas/endereço/evidências, e `captures/pce_ineditas_01/NAVIOS_E_AYAKOES.md`. Página local `navios_ayakos.html`; `partes_totaku.csv` e `validacao_batalhas.json`. Esta atualização substitui as pendências de HP e comparação do primeiro lote.
+
+- Navios: mesmo casco/cores principais e paleta7 nas amostras;17partes na TOTAKU/28naKai;11extras(6pequenos,4médios,1grande). Alvo central inicialmente sem colisão torna-se atingível ao RAM1566==1; teste artificial separado confirmou. HPraw/minimumthreshold eposições noCSV. Não chamar RAM84 de contador de tentativas: é subestado de missão que participa da escolha de HP.
+- HP16bits por entidade i0..47:159B+i baixo,15CB+i alto. RotinaROM01A5FC–01A631 usa subtração e sinal negativo para esgotamento; zero ainda não basta. Flags09A9+i, tipo08C9+i, colisão0A89+i. EnemyHP não foi forçado nas medições de resistência.
+- **Entrada corrigida:** joypad id0=tiro,id8=especial; scripts antigos que dizem id8=I/tiro estão errados. Material antigo útil para gráficos, não para caracterizar tiro normal. `pce_trecho_curto.py --fire` usa0. Xjogador1089/10F9;C99/D09nãoéX. Não reexecutar pilotos de alinhamento01/02como casos válidos.
+- PCE I(índice2)/III(5) usam tipo13/slot47:3barras de2048,totalmínimo6144. Kai(9) tipo1C/slot47:3barras,1536+2048+2048,total5632. As três chegaram à fase seguinte3/6/10. `pce_batalhas_consolidar.py` validou fluxos e3esgotamentos. Descartada hipótese preliminar de4barras: operandoA2éponteiro de tabela, e a recarga terminal não é barra viva.
+- `pce_metasprites.py` extrai ator lógico pelo descritor nativo: corposI/III192×128, mesmo contorno e9entradasSAT; índices/pintura diferem. Kai192×128/10entradas. São sprites, nãoBG. Auxiliares isolados sãohélices:4emI/III,2naKai, máscara0/HPFFFF. Os3canhões visuais integram o desenho do corpo; não atribuirHPauma peçaSAT.
+- Construtortipo13ROM01C5A7:A2aponta85B2;seletoresválidos0→85BA(I),1→881F(III),2→88F0(aux),3→8919(aux), testados. O piloto que incluiu4era fora da tabela e foi excluído. **NenhumaII funcional identificada nesse despachante**, sem alegar ausência de todo gráfico avulso. PCEI/III são as duas rotasde corpo.
+- MísseisKai tipo1D:HP31, limiar32; gráficosativosobservados3E4/3E6,paleta8. Formasdeexplosãomáscara0podemconservarHP31. Não contá-loscomo canhões.
+
+Coletores limitados e uma tarefa por vez mantidos. `pce_fecha_entrega.py` antigo assume900quadros por clipe: não rodá-lo sem adaptar, pois os novos fluxos incluem180/300/537/561. Usar o consolidado atual. Índice inicial ligado à nova entrega; fontes e capturas antigos preservados. Sem processos ativos ou novo commit/push. Próximo: fechar todos os tipos/velocidades/origens de projétil e músicas exclusivas; evitar nova captura de campanha inteira sem lacuna demonstrada.
+
+## Estado atual: retomada PCE, com limite de CPU
+
+**Esta seção substitui a ordem de continuação da passagem histórica abaixo.** O usuário relatou superaquecimento causado pelas coletas do colega. Autorização atual: reaproveitar os dados, trabalhar uma tarefa por vez, limitar processador; priorizar as quatro missões inéditas PCE, o E75 com upgrade, cenários e músicas. Campanha PCE inteira autorizada se necessária. Comparar TOTAKU/Yamato e TOTAKU KAI. NES secundário nesta etapa.
+
+Entrega em **`F:\mame-src\captures\pce_ineditas_01`**: abrir `index.html`; detalhes em `LEIA-ME.md` e `validacao.json`. Extração offline de **366 estados já existentes** dos índices 7–12: padrões nativos e índices por pixel BG 8×8/sprites 16×16, variantes de paleta, folhas numeradas, mapas BAT, SAT, coordenadas e hashes das fontes. Seis novos trechos de 900 quadros = **5400 quadros novos**, sem frameskip, estado completo a cada quadro e WAV estéreo. Não apagar fontes nem os ensaios do colega.
+
+### Entradas e identidade dos alvos
+
+| Índice interno | Identidade observada |
+|---:|---|
+| 7 | TOTAKU original, cartão no quadro 900 |
+| 8 | SUIJO YOSAI |
+| 9 | AYAKO KAI |
+| 10 | SENTO RESSHA |
+| 11 | Cartão TOTAKU KAI, aproximação com mar/rochas/vulcão |
+| 12 | Combate final TOTAKU KAI e término 13 |
+
+As quatro missões inéditas ocupam os índices 8–12, incluindo divisão de trechos. `fase_11/invenc_mega_k12_01/eventos.csv` registra transição 11→12 no quadro 19770. A coleção foi preparada por seleção direta; não afirmar campanha contínua ou condição de acesso nativa já esclarecida.
+
+Upgrade E75 confirmado na prancha `comparacao_totaku/e75_antes_depois.png`, seis amostras anteriores e seis posteriores com células do jogador isoladas. As referências SAT e paletas estão em `e75_amostras.json`. Não presumir que slot 6 seja jogador em todo estado/rotina só porque foi identificado nessas amostras.
+
+Comparação gráfica preliminar: 7/f18000 × 12/f6000; deslocamento cíclico de 16 linhas na BAT; **704/704 tiles das colunas 11–21 têm bytes planares iguais**. Faixa contém casco e água; cores visíveis iguais em 459/704. Paletas completas diferem até em entradas não usadas no tile, por isso igualdade de paleta inteira não equivale a igualdade visual. Resultado em `comparacao_totaku/resultado.json`; **HP, partes atingíveis, ataques e condição de vitória continuam pendentes**.
+
+### Como executar agora
+
+Não usar os lançadores antigos sem limite nem `collect_all.py --pce` em paralelo. Toda nova tarefa deve passar por **`tarefa_limitada.py`**. Ele usa Job Object Windows com hard cap antes de retomar o processo suspenso, afinidade em um núcleo lógico, prioridade ociosa, mutex contra uma segunda tarefa, limite de um processo trabalhador e timeout. Orçamento padrão: 25% de um núcleo, no máximo 5% do CPU total; neste notebook, 12 lógicos -> 2,08% nominal total. Contabilidade em `execucoes/*.json`; janelas curtas de medição podem oscilar em relação ao teto nominal. Não mede temperatura nem garante resfriamento. O limite de um trabalhador também rejeita coletores que tentem criar outros processos: adaptar antes de retomar NES/MAME.
+
+```powershell
+Set-Location F:\mame-src
+python capture_scripts/console_refs/tarefa_limitada.py --seconds 120 capture_scripts/console_refs/pce_trecho_curto.py --state captures/referencias_consoles_01/pce/fase_12/coleta_01/f006000.state --name totaku_kai_tiro_02 --frames 900 --fire
+```
+
+Usar nomes novos. `pce_trecho_curto.py` aceita até 1800 quadros; executar em trechos de 900 inicialmente. Mantém entradas nativas, resgate condicional de energia positiva <24 para 64 e registra intervenções. Não trava HP inimigo. Sem `--fire`, nenhum botão é pressionado; projéteis que já existiam no estado inicial ainda podem acertar o alvo.
+
+O novo `estados.zlib` tem registros **uint32 quadro local + uint32 tamanho + estado serializado completo**, little endian. Não confundir com `quadros.zlib` antigo de registro fixo 9732. PNG/estado solto a cada 60, primeiro e último; fonte/hash e parâmetros em `run.json`. WAV é áudio nativo misturado com efeitos, **não música isolada nem loop completo**. Nenhum PSG foi silenciado. Próxima análise musical deve identificar faixas e loops.
+
+Novos extratores não carregam emulador: `pce_inventario_final.py`, `pce_catalogo.py --stage N`, `pce_comparacao_totaku.py`, `pce_fecha_entrega.py`. `pce_catalogo.py` cria pasta nova e recusa sobrescrever; suas imagens são BAT inteira e plano SAT, sem emular todos os efeitos raster/prioridades. Arquivos `indices.bin` usam 1 byte/pixel 0–15, `planar.bin` guarda formato nativo, JSONs mantêm padrão/paleta/quadro. BG índice 0 é mostrado na cor global de fundo; os valores originais completos permanecem em `.pal.bin`. Contagens incluem menus e transições: filtrar `phase` para catálogo por fase. O material novo ainda não foi importado no port Sega.
+
+Validação desta etapa: seis fluxos com 900 estados consecutivos, seções RAM/SAT/VRAM/paleta completas; primeiro/último iguais aos arquivos avulsos; WAV estéreo 44100 Hz/16 bits e duração compatível com quadros em margem inferior a um quadro. Isso valida a gravação, não as regras de combate. Nenhum processo de coleta ficou ativo ao encerrar esta etapa.
+
+### Pendências e continuidade do colega já aproveitada
+
+1. Fechar matriz de partes/armas/dano/ataques TOTAKU × TOTAKU KAI, com controles sem tiro e com tiro e inicialização documentada; separar upgrade do jogador da força do inimigo. Não chamar bytes decrescentes de HP sem validação causal.
+2. Completar animações, armas e movimentos E75 com upgrade e inimigos exclusivos; os 366 estados antigos têm intervalo usual de 300 quadros e não cobrem toda animação. Novos fluxos são quadro a quadro.
+3. Identificar e isolar músicas exclusivas/loops. Os seis WAVs são referências curtas de execução.
+4. Expandir a captura só onde houver lacuna; não depender de derrotar SUIJO YOSAI para alcançar os outros alvos. Preservar seus 98 ensaios, sem repetir varreduras longas por tentativa.
+
+O seletor NES U já foi confirmado em `nes_u/fase_23_reval_01` (quadro 937, 0715=2C; no 2400, fase 2C/estado FF). O colega iniciou partidas nas missões 1–24 U/J e estendeu `pce_core.py` para 2P. Isso foi continuidade real, não partida do zero. Consulte `REVISAO_CONTINUIDADE.md` para distinguir o que avançou de campanha concluída. Fontes novos do colega e desta retomada ainda não têm novo commit/push.
+
+## Passagem histórica — conservar como referência, não como fila atual
+
 ## Objetivo e limites atuais
 
 Colher gráficos, paletas, mapas, animações, comportamento por quadro, inimigos, chefes, tiros e diferenças regionais para o port Sega do 1943 híbrido. Trabalhar em **F:\mame-src**; ler as ROMs e ferramentas existentes em E. Não baixar recursos sem autorização. Não alterar originais, saves pessoais ou as outras frentes Sega.

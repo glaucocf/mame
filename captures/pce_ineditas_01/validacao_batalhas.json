@@ -1,0 +1,49 @@
+{
+  "ship_original_parts": 17,
+  "ship_kai_parts": 28,
+  "shared_positions": 17,
+  "additional_kai_positions": 11,
+  "initial_direct_collision_targets": [
+    16,
+    27
+  ],
+  "central_gate": "unlocks at remaining-part counter1; artificial counter test confirmed",
+  "body_I_III_same_transparency_outline": true,
+  "body_I_III_same_size": true,
+  "body_I_III_identical_indexed_paint": false,
+  "functional_body_selectors": [
+    0,
+    1
+  ],
+  "auxiliary_selectors": [
+    2,
+    3
+  ],
+  "ayako_cycles": [
+    {
+      "model": "ayako_I",
+      "bars": 3,
+      "minimum_damage": 6144,
+      "phase_end": 3
+    },
+    {
+      "model": "ayako_III",
+      "bars": 3,
+      "minimum_damage": 6144,
+      "phase_end": 6
+    },
+    {
+      "model": "ayako_KAI",
+      "bars": 3,
+      "minimum_damage": 5632,
+      "phase_end": 10
+    }
+  ],
+  "cpu": "all new workers launched through tarefa_limitada.py, one at a time; nominal total cap2.08% on this notebook",
+  "limits": [
+    "no exhaustive extraction of unreferenced ROM graphics",
+    "not every projectile pattern/velocity has been mapped to a named weapon",
+    "ship shot intervals are opportunities with native probability gates, not guaranteed emissions",
+    "artificial constructor and counter tests are separated from native HP observations"
+  ]
+}

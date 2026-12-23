@@ -1,4 +1,37 @@
-# Passagem de trabalho — 1943 híbrido, arcade, NES e PC Engine
+# Memória de trabalho — 1943 híbrido, arcade, NES e PC Engine
+
+## Continuação concluída — navios e Ayakoes PCE
+
+Pranchas acrescentadas a pedido do usuário: `captures/pce_ineditas_01/comparacao_totaku/totakus_lado_a_lado.png` e `totakus_11_extras.png`, com as 11 peças extras numeradas. Reconstrução a partir da BAT e metasprites existentes; nenhum novo teste/emulação. O trecho de casco disponível não deve ser descrito como uma captura integral nativa. Commit/push autorizado para apenas nossos fontes, memórias e resultados selecionados; os experimentos do colega e a alteração dele em `pce_core.py` ficam fora.
+
+Entrega atual: [navios_ayakos.html](captures/pce_ineditas_01/navios_ayakos.html), [levantamento completo](captures/pce_ineditas_01/NAVIOS_E_AYAKOES.md), [CSV das28partes](captures/pce_ineditas_01/partes_totaku.csv). Evidências, condições e pendências em [PCE_PESQUISA_EM_CURSO.md](capture_scripts/console_refs/PCE_PESQUISA_EM_CURSO.md). Esta atualização prevalece sobre as pendências do primeiro lote abaixo.
+
+- TOTAKU/TOTAKU KAI reutilizam casco, suas cores principais e paleta7 de armamento nas amostras. Original17partes, Kai28, com11posições extras. Alvo central só ganha colisão quando contadorRAM1566==1. CSV conserva HP/posições/caixas e diferencia os contextos nativos0084=2/1.
+- Ayako PCE I/III: contorno192×128 idêntico, mesmo descritor de9entradas SAT, quatro hélices auxiliares. Pintura interna/índices não são idênticos: preservar os dois conjuntos. Kai tem10entradas e duas hélices. Corpos grandes são sprites no PCE. Canhões visuais integram o corpo, sem HP lógico individual identificado.
+- Três combates concluídos: I eIII **3 barras de2048**, totalmínimo6144; Kai **1536+2048+2048**, totalmínimo5632. Não comparar unidade bruta com arcade. Contador3 e passagem para fases3/6/10 validados; recarga terminal não é quarta barra. Arcade continua3/4/5ciclos com64ou72porciclo conformeengine.
+- Nenhuma AyakoII funcional encontrada no construtor13: seletorvalidado0=I,1=III,2/3=auxiliares. Não alegar ausência de qualquer gráfico avulso na ROM. A hipótese do usuário de omissão daII é compatível com as rotas encontradas.
+- **Correção importante:** libretro id0 dispara; id8 aciona especial. Coletor antigo chamava id8 de tiro. `pce_trecho_curto.py --fire` corrigido. Dados históricos preservados com ressalva. Posição1P X éRAM1089/10F9, nãoC99/D09.
+
+Todos os novos trabalhadores passaram pelo limite de CPU e execução sequencial. Nenhum processo foi deixado ativo. Ainda falta catalogar exaustivamente gráficos/velocidades de todos os projéteis e músicas isoladas; não reiniciar lotes longos para isso. Não houve novo commit/push nesta continuação.
+
+## Retomada atual — 23/12/2026, após revisão da continuidade
+
+O usuário autorizou retomar o material do colega, **uma tarefa por vez, limitando CPU**, pois as execuções anteriores saturaram e superaqueceram o notebook. Prioridade atual: **quatro missões inéditas do PCE**, E75 com jatos, cenários e músicas próprias. Autorizou a campanha PCE inteira se necessária e pediu comparar **TOTAKU/Yamato com TOTAKU KAI**. NES fica em segundo plano. Não repetir longas tentativas da fortaleza só para chegar às fases seguintes: já existem seleções diretas e estados posteriores.
+
+Resultado desta retomada: [índice local](captures/pce_ineditas_01/index.html), [instruções e limites](captures/pce_ineditas_01/LEIA-ME.md), [validação](captures/pce_ineditas_01/validacao.json). Foram extraídos **366 estados existentes**, dos índices 7–12, em mapas BAT, padrões BG 8×8, padrões sprite 16×16, paletas, SAT e relações por quadro. Seis trechos novos de 900 quadros somam **5400 quadros consecutivos**, com estado completo por quadro e áudio estéreo. Áudio é a mistura nativa com efeitos, não música isolada/loop completo. Fontes antigos preservados.
+
+- Índice 7: cartão TOTAKU original. 8: SUIJO YOSAI. 9: AYAKO KAI. 10: SENTO RESSHA. 11: cartão TOTAKU KAI/aproximação. 12: combate final. A execução antiga `fase_11/invenc_mega_k12_01` registra 11→12 no quadro 19770. Quatro missões inéditas não equivalem a quatro valores internos; esta seleção direta não comprova uma campanha contínua.
+- E75 com upgrade confirmado visualmente: [prancha antes/depois](captures/pce_ineditas_01/comparacao_totaku/e75_antes_depois.png), peças isoladas com origem SAT/paleta.
+- Comparação preliminar TOTAKU × TOTAKU KAI: nos estados 7/f18000 e 12/f6000, alinhando a BAT em 16 linhas, **704/704 tiles das colunas 11–21 têm bytes de desenho idênticos**. A faixa inclui água e casco. Cores desenhadas coincidem em 459/704 tiles. Isso confirma reaproveitamento nessa amostra, **não igualdade de ataques, HP ou colisões**. [Resultado](captures/pce_ineditas_01/comparacao_totaku/resultado.json).
+- Novos scripts: `tarefa_limitada.py`, `pce_inventario_final.py`, `pce_catalogo.py`, `pce_trecho_curto.py`, `pce_comparacao_totaku.py`, `pce_fecha_entrega.py`, em `capture_scripts/console_refs`.
+
+**Execução obrigatória nesta frente:** usar `tarefa_limitada.py`, que prepara o trabalhador suspenso, aplica Job Object antes de retomá-lo, limita a um núcleo lógico, prioridade ociosa, teto nominal de 25% de um núcleo (2,08% do CPU total neste notebook de 12 lógicos), rejeita segunda tarefa e encerra no prazo. Não mede temperatura nem garante condição térmica. Logs e consumo medido em `captures/pce_ineditas_01/execucoes`. Os trechos novos têm teto de 120 segundos por execução. Nenhum emulador/coletor ficou em execução ao encerrar esta etapa.
+
+Pendências: comparar partes atingíveis, armas, resistência e condição de término dos dois navios; completar animações e tiros do E75 com upgrade; identificar/isolar músicas e loops exclusivos; expandir coleta apenas para lacunas demonstradas. Os fontes novos desta retomada e do colega ainda não foram enviados em novo commit/push.
+
+A revisão anterior está em [REVISAO_CONTINUIDADE.md](capture_scripts/console_refs/REVISAO_CONTINUIDADE.md). Houve continuidade real, mas memórias antigas não acompanharam os experimentos. O seletor U do NES **já foi revalidado** pelo colega em `nes_u/fase_23_reval_01`: 0715=2C no quadro 937 e estado FF no 2400. Há partidas iniciadas nas missões 1–24 U/J; não há comprovação de todas concluídas. O wrapper PCE já aceita 2P. Não voltar a tratar essas etapas como nunca realizadas.
+
+## Histórico da passagem anterior
 
 Atualizado em 23/12/2026, America/Sao_Paulo. O usuário pediu esta passagem para outro colega continuar a análise. As duas capturas curtas que estavam em andamento terminaram. Não há captura deixada em execução por esta frente.
 
@@ -68,4 +101,4 @@ Antes de o usuário avisar que a cópia estava incompleta, esta frente já tinha
 
 ## Próxima ação
 
-Continuar por [capture_scripts/console_refs/MEMORIA.md](capture_scripts/console_refs/MEMORIA.md). O PCE já tem a coleta bruta de 12 fases; falta extrair/catalogar os recursos. O NES já sai do menu, mas a última correção de seleção de fase na versão U precisa ser revalidada. Não há análise completa das campanhas NES nem catálogo completo de tiros/inimigos destes consoles.
+Seguir a retomada atual no início deste documento e [capture_scripts/console_refs/MEMORIA.md](capture_scripts/console_refs/MEMORIA.md). O PCE tem agora a primeira extração/catalogação dos índices 7–12. Priorizar comparação TOTAKU/TOTAKU KAI e os recursos inéditos, sempre sob limite de CPU. Ainda não há análise completa de HP/ataques, músicas isoladas ou todas as animações; não reiniciar campanhas em lote. A validação do seletor NES U foi realizada pelo colega, conforme registrado acima.

@@ -1,0 +1,65 @@
+{
+  "label": "ayako_KAI",
+  "initial": {
+    "phase": 9,
+    "type": 28,
+    "hp": 1535,
+    "flags": 129,
+    "collision": 15,
+    "counter": 0
+  },
+  "frames": 3480,
+  "death_threshold_events": [
+    {
+      "cumulative_frame": 607,
+      "run": "ayako_kai_destruicao_01",
+      "local_frame": 7,
+      "hp_before": 15,
+      "hp_after_signed": -1,
+      "counter_before": 0
+    },
+    {
+      "cumulative_frame": 1379,
+      "run": "ayako_kai_ciclo_02_01",
+      "local_frame": 599,
+      "hp_before": 15,
+      "hp_after_signed": -1,
+      "counter_before": 1
+    },
+    {
+      "cumulative_frame": 2209,
+      "run": "ayako_kai_ciclo_03_01",
+      "local_frame": 529,
+      "hp_before": 15,
+      "hp_after_signed": -1,
+      "counter_before": 2
+    }
+  ],
+  "counter_events": [
+    {
+      "frame": 608,
+      "before": 0,
+      "after": 1
+    },
+    {
+      "frame": 1380,
+      "before": 1,
+      "after": 2
+    },
+    {
+      "frame": 2210,
+      "before": 2,
+      "after": 3
+    }
+  ],
+  "final": {
+    "phase": 10,
+    "type": 28,
+    "hp": 2047,
+    "flags": 1,
+    "collision": 0,
+    "counter": 3
+  },
+  "minimum_damage_to_exhaust": 5632,
+  "caveat": "minimum arithmetic threshold; excess damage on the lethal hit can be discarded; terminal HP reset is not another live bar"
+}

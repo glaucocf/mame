@@ -1,0 +1,2151 @@
+{
+  "selected": {
+    "7": {
+      "path": "F:\\mame-src\\captures\\referencias_consoles_01\\pce\\fase_07\\coleta_01\\f010500.state",
+      "phase": 7,
+      "substate_84": 2,
+      "parts": [
+        {
+          "slot": 8,
+          "type": 16,
+          "flags": 33,
+          "hp": 1535,
+          "x": 127,
+          "y": 65295,
+          "script": 44697,
+          "attack_script": 31853,
+          "attack_reload": 31,
+          "attack_timer": 21,
+          "collision_mask": 12,
+          "collision_offsets": [
+            252,
+            4,
+            252,
+            4
+          ],
+          "family": "bateria_principal",
+          "dx": -1,
+          "dy": -103
+        },
+        {
+          "slot": 34,
+          "type": 16,
+          "flags": 161,
+          "hp": 383,
+          "x": 104,
+          "y": 65317,
+          "script": 44382,
+          "attack_script": 31853,
+          "attack_reload": 15,
+          "attack_timer": 3,
+          "collision_mask": 12,
+          "collision_offsets": [
+            254,
+            2,
+            254,
+            2
+          ],
+          "family": "canhao_medio",
+          "dx": -24,
+          "dy": -81
+        },
+        {
+          "slot": 35,
+          "type": 16,
+          "flags": 161,
+          "hp": 383,
+          "x": 152,
+          "y": 65317,
+          "script": 44382,
+          "attack_script": 31853,
+          "attack_reload": 15,
+          "attack_timer": 3,
+          "collision_mask": 12,
+          "collision_offsets": [
+            254,
+            2,
+            254,
+            2
+          ],
+          "family": "canhao_medio",
+          "dx": 24,
+          "dy": -81
+        },
+        {
+          "slot": 4,
+          "type": 16,
+          "flags": 33,
+          "hp": 1535,
+          "x": 127,
+          "y": 65343,
+          "script": 44697,
+          "attack_script": 31853,
+          "attack_reload": 31,
+          "attack_timer": 13,
+          "collision_mask": 12,
+          "collision_offsets": [
+            252,
+            4,
+            252,
+            4
+          ],
+          "family": "bateria_principal",
+          "dx": -1,
+          "dy": -55
+        },
+        {
+          "slot": 23,
+          "type": 16,
+          "flags": 161,
+          "hp": 383,
+          "x": 104,
+          "y": 65346,
+          "script": 44382,
+          "attack_script": 31853,
+          "attack_reload": 15,
+          "attack_timer": 3,
+          "collision_mask": 12,
+          "collision_offsets": [
+            254,
+            2,
+            254,
+            2
+          ],
+          "family": "canhao_medio",
+          "dx": -24,
+          "dy": -52
+        },
+        {
+          "slot": 33,
+          "type": 16,
+          "flags": 161,
+          "hp": 383,
+          "x": 152,
+          "y": 65346,
+          "script": 44382,
+          "attack_script": 31853,
+          "attack_reload": 15,
+          "attack_timer": 3,
+          "collision_mask": 12,
+          "collision_offsets": [
+            254,
+            2,
+            254,
+            2
+          ],
+          "family": "canhao_medio",
+          "dx": 24,
+          "dy": -52
+        },
+        {
+          "slot": 9,
+          "type": 16,
+          "flags": 33,
+          "hp": 255,
+          "x": 128,
+          "y": 65398,
+          "script": 44845,
+          "attack_script": 31853,
+          "attack_reload": 31,
+          "attack_timer": 22,
+          "collision_mask": 0,
+          "collision_offsets": [
+            254,
+            2,
+            254,
+            2
+          ],
+          "family": "estrutura_central",
+          "dx": 0,
+          "dy": 0
+        },
+        {
+          "slot": 45,
+          "type": 16,
+          "flags": 161,
+          "hp": 383,
+          "x": 104,
+          "y": 65406,
+          "script": 44382,
+          "attack_script": 31853,
+          "attack_reload": 15,
+          "attack_timer": 3,
+          "collision_mask": 12,
+          "collision_offsets": [
+            254,
+            2,
+            254,
+            2
+          ],
+          "family": "canhao_medio",
+          "dx": -24,
+          "dy": 8
+        },
+        {
+          "slot": 47,
+          "type": 16,
+          "flags": 161,
+          "hp": 383,
+          "x": 152,
+          "y": 65406,
+          "script": 44382,
+          "attack_script": 31853,
+          "attack_reload": 15,
+          "attack_timer": 3,
+          "collision_mask": 12,
+          "collision_offsets": [
+            254,
+            2,
+            254,
+            2
+          ],
+          "family": "canhao_medio",
+          "dx": 24,
+          "dy": 8
+        },
+        {
+          "slot": 42,
+          "type": 16,
+          "flags": 161,
+          "hp": 255,
+          "x": 96,
+          "y": 65418,
+          "script": 44335,
+          "attack_script": 31853,
+          "attack_reload": 15,
+          "attack_timer": 3,
+          "collision_mask": 12,
+          "collision_offsets": [
+            254,
+            2,
+            254,
+            2
+          ],
+          "family": "canhao_pequeno",
+          "dx": -32,
+          "dy": 20
+        },
+        {
+          "slot": 43,
+          "type": 16,
+          "flags": 161,
+          "hp": 255,
+          "x": 160,
+          "y": 65418,
+          "script": 44335,
+          "attack_script": 31853,
+          "attack_reload": 15,
+          "attack_timer": 3,
+          "collision_mask": 12,
+          "collision_offsets": [
+            254,
+            2,
+            254,
+            2
+          ],
+          "family": "canhao_pequeno",
+          "dx": 32,
+          "dy": 20
+        },
+        {
+          "slot": 39,
+          "type": 16,
+          "flags": 161,
+          "hp": 255,
+          "x": 112,
+          "y": 65426,
+          "script": 44335,
+          "attack_script": 31853,
+          "attack_reload": 15,
+          "attack_timer": 3,
+          "collision_mask": 12,
+          "collision_offsets": [
+            254,
+            2,
+            254,
+            2
+          ],
+          "family": "canhao_pequeno",
+          "dx": -16,
+          "dy": 28
+        },
+        {
+          "slot": 41,
+          "type": 16,
+          "flags": 161,
+          "hp": 255,
+          "x": 144,
+          "y": 65426,
+          "script": 44335,
+          "attack_script": 31853,
+          "attack_reload": 15,
+          "attack_timer": 3,
+          "collision_mask": 12,
+          "collision_offsets": [
+            254,
+            2,
+            254,
+            2
+          ],
+          "family": "canhao_pequeno",
+          "dx": 16,
+          "dy": 28
+        },
+        {
+          "slot": 37,
+          "type": 16,
+          "flags": 161,
+          "hp": 255,
+          "x": 104,
+          "y": 65442,
+          "script": 44335,
+          "attack_script": 31853,
+          "attack_reload": 15,
+          "attack_timer": 3,
+          "collision_mask": 12,
+          "collision_offsets": [
+            254,
+            2,
+            254,
+            2
+          ],
+          "family": "canhao_pequeno",
+          "dx": -24,
+          "dy": 44
+        },
+        {
+          "slot": 38,
+          "type": 16,
+          "flags": 161,
+          "hp": 255,
+          "x": 152,
+          "y": 65442,
+          "script": 44335,
+          "attack_script": 31853,
+          "attack_reload": 15,
+          "attack_timer": 3,
+          "collision_mask": 12,
+          "collision_offsets": [
+            254,
+            2,
+            254,
+            2
+          ],
+          "family": "canhao_pequeno",
+          "dx": 24,
+          "dy": 44
+        },
+        {
+          "slot": 36,
+          "type": 16,
+          "flags": 161,
+          "hp": 767,
+          "x": 128,
+          "y": 65446,
+          "script": 44429,
+          "attack_script": 44516,
+          "attack_reload": 15,
+          "attack_timer": 3,
+          "collision_mask": 12,
+          "collision_offsets": [
+            252,
+            4,
+            252,
+            4
+          ],
+          "family": "canhao_grande",
+          "dx": 0,
+          "dy": 48
+        },
+        {
+          "slot": 0,
+          "type": 16,
+          "flags": 33,
+          "hp": 1535,
+          "x": 127,
+          "y": 65496,
+          "script": 44697,
+          "attack_script": 31853,
+          "attack_reload": 31,
+          "attack_timer": 19,
+          "collision_mask": 12,
+          "collision_offsets": [
+            252,
+            4,
+            252,
+            4
+          ],
+          "family": "bateria_principal",
+          "dx": -1,
+          "dy": 98
+        }
+      ]
+    },
+    "12": {
+      "path": "F:\\mame-src\\captures\\referencias_consoles_01\\pce\\fase_12\\coleta_01\\f005100.state",
+      "phase": 12,
+      "substate_84": 1,
+      "parts": [
+        {
+          "slot": 2,
+          "type": 16,
+          "flags": 33,
+          "hp": 1535,
+          "x": 107,
+          "y": 65327,
+          "script": 44697,
+          "attack_script": 37617,
+          "attack_reload": 7,
+          "attack_timer": 4,
+          "collision_mask": 12,
+          "collision_offsets": [
+            252,
+            4,
+            252,
+            4
+          ],
+          "family": "bateria_principal",
+          "dx": -1,
+          "dy": -103
+        },
+        {
+          "slot": 6,
+          "type": 16,
+          "flags": 161,
+          "hp": 191,
+          "x": 84,
+          "y": 65349,
+          "script": 44382,
+          "attack_script": 31853,
+          "attack_reload": 15,
+          "attack_timer": 5,
+          "collision_mask": 12,
+          "collision_offsets": [
+            254,
+            2,
+            254,
+            2
+          ],
+          "family": "canhao_medio",
+          "dx": -24,
+          "dy": -81
+        },
+        {
+          "slot": 7,
+          "type": 16,
+          "flags": 161,
+          "hp": 191,
+          "x": 132,
+          "y": 65349,
+          "script": 44382,
+          "attack_script": 31853,
+          "attack_reload": 15,
+          "attack_timer": 5,
+          "collision_mask": 12,
+          "collision_offsets": [
+            254,
+            2,
+            254,
+            2
+          ],
+          "family": "canhao_medio",
+          "dx": 24,
+          "dy": -81
+        },
+        {
+          "slot": 1,
+          "type": 16,
+          "flags": 33,
+          "hp": 1535,
+          "x": 107,
+          "y": 65375,
+          "script": 44697,
+          "attack_script": 37617,
+          "attack_reload": 3,
+          "attack_timer": 2,
+          "collision_mask": 12,
+          "collision_offsets": [
+            252,
+            4,
+            252,
+            4
+          ],
+          "family": "bateria_principal",
+          "dx": -1,
+          "dy": -55
+        },
+        {
+          "slot": 4,
+          "type": 16,
+          "flags": 161,
+          "hp": 191,
+          "x": 84,
+          "y": 65378,
+          "script": 44382,
+          "attack_script": 31853,
+          "attack_reload": 15,
+          "attack_timer": 5,
+          "collision_mask": 12,
+          "collision_offsets": [
+            254,
+            2,
+            254,
+            2
+          ],
+          "family": "canhao_medio",
+          "dx": -24,
+          "dy": -52
+        },
+        {
+          "slot": 5,
+          "type": 16,
+          "flags": 161,
+          "hp": 191,
+          "x": 132,
+          "y": 65378,
+          "script": 44382,
+          "attack_script": 31853,
+          "attack_reload": 15,
+          "attack_timer": 5,
+          "collision_mask": 12,
+          "collision_offsets": [
+            254,
+            2,
+            254,
+            2
+          ],
+          "family": "canhao_medio",
+          "dx": 24,
+          "dy": -52
+        },
+        {
+          "slot": 27,
+          "type": 16,
+          "flags": 161,
+          "hp": 255,
+          "x": 108,
+          "y": 65390,
+          "script": 44429,
+          "attack_script": 44516,
+          "attack_reload": 15,
+          "attack_timer": 5,
+          "collision_mask": 12,
+          "collision_offsets": [
+            252,
+            4,
+            252,
+            4
+          ],
+          "family": "canhao_grande",
+          "dx": 0,
+          "dy": -40
+        },
+        {
+          "slot": 23,
+          "type": 16,
+          "flags": 161,
+          "hp": 191,
+          "x": 84,
+          "y": 65406,
+          "script": 44382,
+          "attack_script": 31853,
+          "attack_reload": 15,
+          "attack_timer": 5,
+          "collision_mask": 12,
+          "collision_offsets": [
+            254,
+            2,
+            254,
+            2
+          ],
+          "family": "canhao_medio",
+          "dx": -24,
+          "dy": -24
+        },
+        {
+          "slot": 24,
+          "type": 16,
+          "flags": 161,
+          "hp": 191,
+          "x": 132,
+          "y": 65406,
+          "script": 44382,
+          "attack_script": 31853,
+          "attack_reload": 15,
+          "attack_timer": 5,
+          "collision_mask": 12,
+          "collision_offsets": [
+            254,
+            2,
+            254,
+            2
+          ],
+          "family": "canhao_medio",
+          "dx": 24,
+          "dy": -24
+        },
+        {
+          "slot": 25,
+          "type": 16,
+          "flags": 161,
+          "hp": 127,
+          "x": 68,
+          "y": 65407,
+          "script": 44335,
+          "attack_script": 31853,
+          "attack_reload": 15,
+          "attack_timer": 5,
+          "collision_mask": 12,
+          "collision_offsets": [
+            254,
+            2,
+            254,
+            2
+          ],
+          "family": "canhao_pequeno",
+          "dx": -40,
+          "dy": -23
+        },
+        {
+          "slot": 26,
+          "type": 16,
+          "flags": 161,
+          "hp": 127,
+          "x": 148,
+          "y": 65407,
+          "script": 44335,
+          "attack_script": 31853,
+          "attack_reload": 15,
+          "attack_timer": 5,
+          "collision_mask": 12,
+          "collision_offsets": [
+            254,
+            2,
+            254,
+            2
+          ],
+          "family": "canhao_pequeno",
+          "dx": 40,
+          "dy": -23
+        },
+        {
+          "slot": 19,
+          "type": 16,
+          "flags": 161,
+          "hp": 191,
+          "x": 84,
+          "y": 65422,
+          "script": 44382,
+          "attack_script": 31853,
+          "attack_reload": 15,
+          "attack_timer": 5,
+          "collision_mask": 12,
+          "collision_offsets": [
+            254,
+            2,
+            254,
+            2
+          ],
+          "family": "canhao_medio",
+          "dx": -24,
+          "dy": -8
+        },
+        {
+          "slot": 20,
+          "type": 16,
+          "flags": 161,
+          "hp": 191,
+          "x": 132,
+          "y": 65422,
+          "script": 44382,
+          "attack_script": 31853,
+          "attack_reload": 15,
+          "attack_timer": 5,
+          "collision_mask": 12,
+          "collision_offsets": [
+            254,
+            2,
+            254,
+            2
+          ],
+          "family": "canhao_medio",
+          "dx": 24,
+          "dy": -8
+        },
+        {
+          "slot": 21,
+          "type": 16,
+          "flags": 161,
+          "hp": 127,
+          "x": 68,
+          "y": 65423,
+          "script": 44335,
+          "attack_script": 31853,
+          "attack_reload": 15,
+          "attack_timer": 5,
+          "collision_mask": 12,
+          "collision_offsets": [
+            254,
+            2,
+            254,
+            2
+          ],
+          "family": "canhao_pequeno",
+          "dx": -40,
+          "dy": -7
+        },
+        {
+          "slot": 22,
+          "type": 16,
+          "flags": 161,
+          "hp": 127,
+          "x": 148,
+          "y": 65423,
+          "script": 44335,
+          "attack_script": 31853,
+          "attack_reload": 15,
+          "attack_timer": 5,
+          "collision_mask": 12,
+          "collision_offsets": [
+            254,
+            2,
+            254,
+            2
+          ],
+          "family": "canhao_pequeno",
+          "dx": 40,
+          "dy": -7
+        },
+        {
+          "slot": 3,
+          "type": 16,
+          "flags": 33,
+          "hp": 255,
+          "x": 108,
+          "y": 65430,
+          "script": 44845,
+          "attack_script": 31853,
+          "attack_reload": 31,
+          "attack_timer": 30,
+          "collision_mask": 0,
+          "collision_offsets": [
+            254,
+            2,
+            254,
+            2
+          ],
+          "family": "estrutura_central",
+          "dx": 0,
+          "dy": 0
+        },
+        {
+          "slot": 15,
+          "type": 16,
+          "flags": 161,
+          "hp": 191,
+          "x": 84,
+          "y": 65438,
+          "script": 44382,
+          "attack_script": 31853,
+          "attack_reload": 15,
+          "attack_timer": 5,
+          "collision_mask": 12,
+          "collision_offsets": [
+            254,
+            2,
+            254,
+            2
+          ],
+          "family": "canhao_medio",
+          "dx": -24,
+          "dy": 8
+        },
+        {
+          "slot": 16,
+          "type": 16,
+          "flags": 161,
+          "hp": 191,
+          "x": 132,
+          "y": 65438,
+          "script": 44382,
+          "attack_script": 31853,
+          "attack_reload": 15,
+          "attack_timer": 5,
+          "collision_mask": 12,
+          "collision_offsets": [
+            254,
+            2,
+            254,
+            2
+          ],
+          "family": "canhao_medio",
+          "dx": 24,
+          "dy": 8
+        },
+        {
+          "slot": 17,
+          "type": 16,
+          "flags": 161,
+          "hp": 127,
+          "x": 68,
+          "y": 65439,
+          "script": 44335,
+          "attack_script": 31853,
+          "attack_reload": 15,
+          "attack_timer": 5,
+          "collision_mask": 12,
+          "collision_offsets": [
+            254,
+            2,
+            254,
+            2
+          ],
+          "family": "canhao_pequeno",
+          "dx": -40,
+          "dy": 9
+        },
+        {
+          "slot": 18,
+          "type": 16,
+          "flags": 161,
+          "hp": 127,
+          "x": 148,
+          "y": 65439,
+          "script": 44335,
+          "attack_script": 31853,
+          "attack_reload": 15,
+          "attack_timer": 5,
+          "collision_mask": 12,
+          "collision_offsets": [
+            254,
+            2,
+            254,
+            2
+          ],
+          "family": "canhao_pequeno",
+          "dx": 40,
+          "dy": 9
+        },
+        {
+          "slot": 13,
+          "type": 16,
+          "flags": 161,
+          "hp": 127,
+          "x": 76,
+          "y": 65450,
+          "script": 44335,
+          "attack_script": 31853,
+          "attack_reload": 15,
+          "attack_timer": 5,
+          "collision_mask": 12,
+          "collision_offsets": [
+            254,
+            2,
+            254,
+            2
+          ],
+          "family": "canhao_pequeno",
+          "dx": -32,
+          "dy": 20
+        },
+        {
+          "slot": 14,
+          "type": 16,
+          "flags": 161,
+          "hp": 127,
+          "x": 140,
+          "y": 65450,
+          "script": 44335,
+          "attack_script": 31853,
+          "attack_reload": 15,
+          "attack_timer": 5,
+          "collision_mask": 12,
+          "collision_offsets": [
+            254,
+            2,
+            254,
+            2
+          ],
+          "family": "canhao_pequeno",
+          "dx": 32,
+          "dy": 20
+        },
+        {
+          "slot": 11,
+          "type": 16,
+          "flags": 161,
+          "hp": 127,
+          "x": 92,
+          "y": 65458,
+          "script": 44335,
+          "attack_script": 31853,
+          "attack_reload": 15,
+          "attack_timer": 5,
+          "collision_mask": 12,
+          "collision_offsets": [
+            254,
+            2,
+            254,
+            2
+          ],
+          "family": "canhao_pequeno",
+          "dx": -16,
+          "dy": 28
+        },
+        {
+          "slot": 12,
+          "type": 16,
+          "flags": 161,
+          "hp": 127,
+          "x": 124,
+          "y": 65458,
+          "script": 44335,
+          "attack_script": 31853,
+          "attack_reload": 15,
+          "attack_timer": 5,
+          "collision_mask": 12,
+          "collision_offsets": [
+            254,
+            2,
+            254,
+            2
+          ],
+          "family": "canhao_pequeno",
+          "dx": 16,
+          "dy": 28
+        },
+        {
+          "slot": 9,
+          "type": 16,
+          "flags": 161,
+          "hp": 127,
+          "x": 84,
+          "y": 65474,
+          "script": 44335,
+          "attack_script": 31853,
+          "attack_reload": 15,
+          "attack_timer": 5,
+          "collision_mask": 12,
+          "collision_offsets": [
+            254,
+            2,
+            254,
+            2
+          ],
+          "family": "canhao_pequeno",
+          "dx": -24,
+          "dy": 44
+        },
+        {
+          "slot": 10,
+          "type": 16,
+          "flags": 161,
+          "hp": 127,
+          "x": 132,
+          "y": 65474,
+          "script": 44335,
+          "attack_script": 31853,
+          "attack_reload": 15,
+          "attack_timer": 5,
+          "collision_mask": 12,
+          "collision_offsets": [
+            254,
+            2,
+            254,
+            2
+          ],
+          "family": "canhao_pequeno",
+          "dx": 24,
+          "dy": 44
+        },
+        {
+          "slot": 8,
+          "type": 16,
+          "flags": 161,
+          "hp": 255,
+          "x": 108,
+          "y": 65478,
+          "script": 44429,
+          "attack_script": 44516,
+          "attack_reload": 15,
+          "attack_timer": 5,
+          "collision_mask": 12,
+          "collision_offsets": [
+            252,
+            4,
+            252,
+            4
+          ],
+          "family": "canhao_grande",
+          "dx": 0,
+          "dy": 48
+        },
+        {
+          "slot": 0,
+          "type": 16,
+          "flags": 33,
+          "hp": 1535,
+          "x": 107,
+          "y": 65528,
+          "script": 44697,
+          "attack_script": 31853,
+          "attack_reload": 31,
+          "attack_timer": 31,
+          "collision_mask": 12,
+          "collision_offsets": [
+            252,
+            4,
+            252,
+            4
+          ],
+          "family": "bateria_principal",
+          "dx": -1,
+          "dy": 98
+        }
+      ]
+    }
+  },
+  "matches": [
+    {
+      "family": "bateria_principal",
+      "dx": -1,
+      "dy": -103,
+      "totaku": {
+        "slot": 8,
+        "type": 16,
+        "flags": 33,
+        "hp": 1535,
+        "x": 127,
+        "y": 65295,
+        "script": 44697,
+        "attack_script": 31853,
+        "attack_reload": 31,
+        "attack_timer": 21,
+        "collision_mask": 12,
+        "collision_offsets": [
+          252,
+          4,
+          252,
+          4
+        ],
+        "family": "bateria_principal",
+        "dx": -1,
+        "dy": -103
+      },
+      "kai": {
+        "slot": 2,
+        "type": 16,
+        "flags": 33,
+        "hp": 1535,
+        "x": 107,
+        "y": 65327,
+        "script": 44697,
+        "attack_script": 37617,
+        "attack_reload": 7,
+        "attack_timer": 4,
+        "collision_mask": 12,
+        "collision_offsets": [
+          252,
+          4,
+          252,
+          4
+        ],
+        "family": "bateria_principal",
+        "dx": -1,
+        "dy": -103
+      }
+    },
+    {
+      "family": "bateria_principal",
+      "dx": -1,
+      "dy": -55,
+      "totaku": {
+        "slot": 4,
+        "type": 16,
+        "flags": 33,
+        "hp": 1535,
+        "x": 127,
+        "y": 65343,
+        "script": 44697,
+        "attack_script": 31853,
+        "attack_reload": 31,
+        "attack_timer": 13,
+        "collision_mask": 12,
+        "collision_offsets": [
+          252,
+          4,
+          252,
+          4
+        ],
+        "family": "bateria_principal",
+        "dx": -1,
+        "dy": -55
+      },
+      "kai": {
+        "slot": 1,
+        "type": 16,
+        "flags": 33,
+        "hp": 1535,
+        "x": 107,
+        "y": 65375,
+        "script": 44697,
+        "attack_script": 37617,
+        "attack_reload": 3,
+        "attack_timer": 2,
+        "collision_mask": 12,
+        "collision_offsets": [
+          252,
+          4,
+          252,
+          4
+        ],
+        "family": "bateria_principal",
+        "dx": -1,
+        "dy": -55
+      }
+    },
+    {
+      "family": "bateria_principal",
+      "dx": -1,
+      "dy": 98,
+      "totaku": {
+        "slot": 0,
+        "type": 16,
+        "flags": 33,
+        "hp": 1535,
+        "x": 127,
+        "y": 65496,
+        "script": 44697,
+        "attack_script": 31853,
+        "attack_reload": 31,
+        "attack_timer": 19,
+        "collision_mask": 12,
+        "collision_offsets": [
+          252,
+          4,
+          252,
+          4
+        ],
+        "family": "bateria_principal",
+        "dx": -1,
+        "dy": 98
+      },
+      "kai": {
+        "slot": 0,
+        "type": 16,
+        "flags": 33,
+        "hp": 1535,
+        "x": 107,
+        "y": 65528,
+        "script": 44697,
+        "attack_script": 31853,
+        "attack_reload": 31,
+        "attack_timer": 31,
+        "collision_mask": 12,
+        "collision_offsets": [
+          252,
+          4,
+          252,
+          4
+        ],
+        "family": "bateria_principal",
+        "dx": -1,
+        "dy": 98
+      }
+    },
+    {
+      "family": "canhao_grande",
+      "dx": 0,
+      "dy": -40,
+      "totaku": null,
+      "kai": {
+        "slot": 27,
+        "type": 16,
+        "flags": 161,
+        "hp": 255,
+        "x": 108,
+        "y": 65390,
+        "script": 44429,
+        "attack_script": 44516,
+        "attack_reload": 15,
+        "attack_timer": 5,
+        "collision_mask": 12,
+        "collision_offsets": [
+          252,
+          4,
+          252,
+          4
+        ],
+        "family": "canhao_grande",
+        "dx": 0,
+        "dy": -40
+      }
+    },
+    {
+      "family": "canhao_grande",
+      "dx": 0,
+      "dy": 48,
+      "totaku": {
+        "slot": 36,
+        "type": 16,
+        "flags": 161,
+        "hp": 767,
+        "x": 128,
+        "y": 65446,
+        "script": 44429,
+        "attack_script": 44516,
+        "attack_reload": 15,
+        "attack_timer": 3,
+        "collision_mask": 12,
+        "collision_offsets": [
+          252,
+          4,
+          252,
+          4
+        ],
+        "family": "canhao_grande",
+        "dx": 0,
+        "dy": 48
+      },
+      "kai": {
+        "slot": 8,
+        "type": 16,
+        "flags": 161,
+        "hp": 255,
+        "x": 108,
+        "y": 65478,
+        "script": 44429,
+        "attack_script": 44516,
+        "attack_reload": 15,
+        "attack_timer": 5,
+        "collision_mask": 12,
+        "collision_offsets": [
+          252,
+          4,
+          252,
+          4
+        ],
+        "family": "canhao_grande",
+        "dx": 0,
+        "dy": 48
+      }
+    },
+    {
+      "family": "canhao_medio",
+      "dx": -24,
+      "dy": -81,
+      "totaku": {
+        "slot": 34,
+        "type": 16,
+        "flags": 161,
+        "hp": 383,
+        "x": 104,
+        "y": 65317,
+        "script": 44382,
+        "attack_script": 31853,
+        "attack_reload": 15,
+        "attack_timer": 3,
+        "collision_mask": 12,
+        "collision_offsets": [
+          254,
+          2,
+          254,
+          2
+        ],
+        "family": "canhao_medio",
+        "dx": -24,
+        "dy": -81
+      },
+      "kai": {
+        "slot": 6,
+        "type": 16,
+        "flags": 161,
+        "hp": 191,
+        "x": 84,
+        "y": 65349,
+        "script": 44382,
+        "attack_script": 31853,
+        "attack_reload": 15,
+        "attack_timer": 5,
+        "collision_mask": 12,
+        "collision_offsets": [
+          254,
+          2,
+          254,
+          2
+        ],
+        "family": "canhao_medio",
+        "dx": -24,
+        "dy": -81
+      }
+    },
+    {
+      "family": "canhao_medio",
+      "dx": -24,
+      "dy": -52,
+      "totaku": {
+        "slot": 23,
+        "type": 16,
+        "flags": 161,
+        "hp": 383,
+        "x": 104,
+        "y": 65346,
+        "script": 44382,
+        "attack_script": 31853,
+        "attack_reload": 15,
+        "attack_timer": 3,
+        "collision_mask": 12,
+        "collision_offsets": [
+          254,
+          2,
+          254,
+          2
+        ],
+        "family": "canhao_medio",
+        "dx": -24,
+        "dy": -52
+      },
+      "kai": {
+        "slot": 4,
+        "type": 16,
+        "flags": 161,
+        "hp": 191,
+        "x": 84,
+        "y": 65378,
+        "script": 44382,
+        "attack_script": 31853,
+        "attack_reload": 15,
+        "attack_timer": 5,
+        "collision_mask": 12,
+        "collision_offsets": [
+          254,
+          2,
+          254,
+          2
+        ],
+        "family": "canhao_medio",
+        "dx": -24,
+        "dy": -52
+      }
+    },
+    {
+      "family": "canhao_medio",
+      "dx": -24,
+      "dy": -24,
+      "totaku": null,
+      "kai": {
+        "slot": 23,
+        "type": 16,
+        "flags": 161,
+        "hp": 191,
+        "x": 84,
+        "y": 65406,
+        "script": 44382,
+        "attack_script": 31853,
+        "attack_reload": 15,
+        "attack_timer": 5,
+        "collision_mask": 12,
+        "collision_offsets": [
+          254,
+          2,
+          254,
+          2
+        ],
+        "family": "canhao_medio",
+        "dx": -24,
+        "dy": -24
+      }
+    },
+    {
+      "family": "canhao_medio",
+      "dx": -24,
+      "dy": -8,
+      "totaku": null,
+      "kai": {
+        "slot": 19,
+        "type": 16,
+        "flags": 161,
+        "hp": 191,
+        "x": 84,
+        "y": 65422,
+        "script": 44382,
+        "attack_script": 31853,
+        "attack_reload": 15,
+        "attack_timer": 5,
+        "collision_mask": 12,
+        "collision_offsets": [
+          254,
+          2,
+          254,
+          2
+        ],
+        "family": "canhao_medio",
+        "dx": -24,
+        "dy": -8
+      }
+    },
+    {
+      "family": "canhao_medio",
+      "dx": -24,
+      "dy": 8,
+      "totaku": {
+        "slot": 45,
+        "type": 16,
+        "flags": 161,
+        "hp": 383,
+        "x": 104,
+        "y": 65406,
+        "script": 44382,
+        "attack_script": 31853,
+        "attack_reload": 15,
+        "attack_timer": 3,
+        "collision_mask": 12,
+        "collision_offsets": [
+          254,
+          2,
+          254,
+          2
+        ],
+        "family": "canhao_medio",
+        "dx": -24,
+        "dy": 8
+      },
+      "kai": {
+        "slot": 15,
+        "type": 16,
+        "flags": 161,
+        "hp": 191,
+        "x": 84,
+        "y": 65438,
+        "script": 44382,
+        "attack_script": 31853,
+        "attack_reload": 15,
+        "attack_timer": 5,
+        "collision_mask": 12,
+        "collision_offsets": [
+          254,
+          2,
+          254,
+          2
+        ],
+        "family": "canhao_medio",
+        "dx": -24,
+        "dy": 8
+      }
+    },
+    {
+      "family": "canhao_medio",
+      "dx": 24,
+      "dy": -81,
+      "totaku": {
+        "slot": 35,
+        "type": 16,
+        "flags": 161,
+        "hp": 383,
+        "x": 152,
+        "y": 65317,
+        "script": 44382,
+        "attack_script": 31853,
+        "attack_reload": 15,
+        "attack_timer": 3,
+        "collision_mask": 12,
+        "collision_offsets": [
+          254,
+          2,
+          254,
+          2
+        ],
+        "family": "canhao_medio",
+        "dx": 24,
+        "dy": -81
+      },
+      "kai": {
+        "slot": 7,
+        "type": 16,
+        "flags": 161,
+        "hp": 191,
+        "x": 132,
+        "y": 65349,
+        "script": 44382,
+        "attack_script": 31853,
+        "attack_reload": 15,
+        "attack_timer": 5,
+        "collision_mask": 12,
+        "collision_offsets": [
+          254,
+          2,
+          254,
+          2
+        ],
+        "family": "canhao_medio",
+        "dx": 24,
+        "dy": -81
+      }
+    },
+    {
+      "family": "canhao_medio",
+      "dx": 24,
+      "dy": -52,
+      "totaku": {
+        "slot": 33,
+        "type": 16,
+        "flags": 161,
+        "hp": 383,
+        "x": 152,
+        "y": 65346,
+        "script": 44382,
+        "attack_script": 31853,
+        "attack_reload": 15,
+        "attack_timer": 3,
+        "collision_mask": 12,
+        "collision_offsets": [
+          254,
+          2,
+          254,
+          2
+        ],
+        "family": "canhao_medio",
+        "dx": 24,
+        "dy": -52
+      },
+      "kai": {
+        "slot": 5,
+        "type": 16,
+        "flags": 161,
+        "hp": 191,
+        "x": 132,
+        "y": 65378,
+        "script": 44382,
+        "attack_script": 31853,
+        "attack_reload": 15,
+        "attack_timer": 5,
+        "collision_mask": 12,
+        "collision_offsets": [
+          254,
+          2,
+          254,
+          2
+        ],
+        "family": "canhao_medio",
+        "dx": 24,
+        "dy": -52
+      }
+    },
+    {
+      "family": "canhao_medio",
+      "dx": 24,
+      "dy": -24,
+      "totaku": null,
+      "kai": {
+        "slot": 24,
+        "type": 16,
+        "flags": 161,
+        "hp": 191,
+        "x": 132,
+        "y": 65406,
+        "script": 44382,
+        "attack_script": 31853,
+        "attack_reload": 15,
+        "attack_timer": 5,
+        "collision_mask": 12,
+        "collision_offsets": [
+          254,
+          2,
+          254,
+          2
+        ],
+        "family": "canhao_medio",
+        "dx": 24,
+        "dy": -24
+      }
+    },
+    {
+      "family": "canhao_medio",
+      "dx": 24,
+      "dy": -8,
+      "totaku": null,
+      "kai": {
+        "slot": 20,
+        "type": 16,
+        "flags": 161,
+        "hp": 191,
+        "x": 132,
+        "y": 65422,
+        "script": 44382,
+        "attack_script": 31853,
+        "attack_reload": 15,
+        "attack_timer": 5,
+        "collision_mask": 12,
+        "collision_offsets": [
+          254,
+          2,
+          254,
+          2
+        ],
+        "family": "canhao_medio",
+        "dx": 24,
+        "dy": -8
+      }
+    },
+    {
+      "family": "canhao_medio",
+      "dx": 24,
+      "dy": 8,
+      "totaku": {
+        "slot": 47,
+        "type": 16,
+        "flags": 161,
+        "hp": 383,
+        "x": 152,
+        "y": 65406,
+        "script": 44382,
+        "attack_script": 31853,
+        "attack_reload": 15,
+        "attack_timer": 3,
+        "collision_mask": 12,
+        "collision_offsets": [
+          254,
+          2,
+          254,
+          2
+        ],
+        "family": "canhao_medio",
+        "dx": 24,
+        "dy": 8
+      },
+      "kai": {
+        "slot": 16,
+        "type": 16,
+        "flags": 161,
+        "hp": 191,
+        "x": 132,
+        "y": 65438,
+        "script": 44382,
+        "attack_script": 31853,
+        "attack_reload": 15,
+        "attack_timer": 5,
+        "collision_mask": 12,
+        "collision_offsets": [
+          254,
+          2,
+          254,
+          2
+        ],
+        "family": "canhao_medio",
+        "dx": 24,
+        "dy": 8
+      }
+    },
+    {
+      "family": "canhao_pequeno",
+      "dx": -40,
+      "dy": -23,
+      "totaku": null,
+      "kai": {
+        "slot": 25,
+        "type": 16,
+        "flags": 161,
+        "hp": 127,
+        "x": 68,
+        "y": 65407,
+        "script": 44335,
+        "attack_script": 31853,
+        "attack_reload": 15,
+        "attack_timer": 5,
+        "collision_mask": 12,
+        "collision_offsets": [
+          254,
+          2,
+          254,
+          2
+        ],
+        "family": "canhao_pequeno",
+        "dx": -40,
+        "dy": -23
+      }
+    },
+    {
+      "family": "canhao_pequeno",
+      "dx": -40,
+      "dy": -7,
+      "totaku": null,
+      "kai": {
+        "slot": 21,
+        "type": 16,
+        "flags": 161,
+        "hp": 127,
+        "x": 68,
+        "y": 65423,
+        "script": 44335,
+        "attack_script": 31853,
+        "attack_reload": 15,
+        "attack_timer": 5,
+        "collision_mask": 12,
+        "collision_offsets": [
+          254,
+          2,
+          254,
+          2
+        ],
+        "family": "canhao_pequeno",
+        "dx": -40,
+        "dy": -7
+      }
+    },
+    {
+      "family": "canhao_pequeno",
+      "dx": -40,
+      "dy": 9,
+      "totaku": null,
+      "kai": {
+        "slot": 17,
+        "type": 16,
+        "flags": 161,
+        "hp": 127,
+        "x": 68,
+        "y": 65439,
+        "script": 44335,
+        "attack_script": 31853,
+        "attack_reload": 15,
+        "attack_timer": 5,
+        "collision_mask": 12,
+        "collision_offsets": [
+          254,
+          2,
+          254,
+          2
+        ],
+        "family": "canhao_pequeno",
+        "dx": -40,
+        "dy": 9
+      }
+    },
+    {
+      "family": "canhao_pequeno",
+      "dx": -32,
+      "dy": 20,
+      "totaku": {
+        "slot": 42,
+        "type": 16,
+        "flags": 161,
+        "hp": 255,
+        "x": 96,
+        "y": 65418,
+        "script": 44335,
+        "attack_script": 31853,
+        "attack_reload": 15,
+        "attack_timer": 3,
+        "collision_mask": 12,
+        "collision_offsets": [
+          254,
+          2,
+          254,
+          2
+        ],
+        "family": "canhao_pequeno",
+        "dx": -32,
+        "dy": 20
+      },
+      "kai": {
+        "slot": 13,
+        "type": 16,
+        "flags": 161,
+        "hp": 127,
+        "x": 76,
+        "y": 65450,
+        "script": 44335,
+        "attack_script": 31853,
+        "attack_reload": 15,
+        "attack_timer": 5,
+        "collision_mask": 12,
+        "collision_offsets": [
+          254,
+          2,
+          254,
+          2
+        ],
+        "family": "canhao_pequeno",
+        "dx": -32,
+        "dy": 20
+      }
+    },
+    {
+      "family": "canhao_pequeno",
+      "dx": -24,
+      "dy": 44,
+      "totaku": {
+        "slot": 37,
+        "type": 16,
+        "flags": 161,
+        "hp": 255,
+        "x": 104,
+        "y": 65442,
+        "script": 44335,
+        "attack_script": 31853,
+        "attack_reload": 15,
+        "attack_timer": 3,
+        "collision_mask": 12,
+        "collision_offsets": [
+          254,
+          2,
+          254,
+          2
+        ],
+        "family": "canhao_pequeno",
+        "dx": -24,
+        "dy": 44
+      },
+      "kai": {
+        "slot": 9,
+        "type": 16,
+        "flags": 161,
+        "hp": 127,
+        "x": 84,
+        "y": 65474,
+        "script": 44335,
+        "attack_script": 31853,
+        "attack_reload": 15,
+        "attack_timer": 5,
+        "collision_mask": 12,
+        "collision_offsets": [
+          254,
+          2,
+          254,
+          2
+        ],
+        "family": "canhao_pequeno",
+        "dx": -24,
+        "dy": 44
+      }
+    },
+    {
+      "family": "canhao_pequeno",
+      "dx": -16,
+      "dy": 28,
+      "totaku": {
+        "slot": 39,
+        "type": 16,
+        "flags": 161,
+        "hp": 255,
+        "x": 112,
+        "y": 65426,
+        "script": 44335,
+        "attack_script": 31853,
+        "attack_reload": 15,
+        "attack_timer": 3,
+        "collision_mask": 12,
+        "collision_offsets": [
+          254,
+          2,
+          254,
+          2
+        ],
+        "family": "canhao_pequeno",
+        "dx": -16,
+        "dy": 28
+      },
+      "kai": {
+        "slot": 11,
+        "type": 16,
+        "flags": 161,
+        "hp": 127,
+        "x": 92,
+        "y": 65458,
+        "script": 44335,
+        "attack_script": 31853,
+        "attack_reload": 15,
+        "attack_timer": 5,
+        "collision_mask": 12,
+        "collision_offsets": [
+          254,
+          2,
+          254,
+          2
+        ],
+        "family": "canhao_pequeno",
+        "dx": -16,
+        "dy": 28
+      }
+    },
+    {
+      "family": "canhao_pequeno",
+      "dx": 16,
+      "dy": 28,
+      "totaku": {
+        "slot": 41,
+        "type": 16,
+        "flags": 161,
+        "hp": 255,
+        "x": 144,
+        "y": 65426,
+        "script": 44335,
+        "attack_script": 31853,
+        "attack_reload": 15,
+        "attack_timer": 3,
+        "collision_mask": 12,
+        "collision_offsets": [
+          254,
+          2,
+          254,
+          2
+        ],
+        "family": "canhao_pequeno",
+        "dx": 16,
+        "dy": 28
+      },
+      "kai": {
+        "slot": 12,
+        "type": 16,
+        "flags": 161,
+        "hp": 127,
+        "x": 124,
+        "y": 65458,
+        "script": 44335,
+        "attack_script": 31853,
+        "attack_reload": 15,
+        "attack_timer": 5,
+        "collision_mask": 12,
+        "collision_offsets": [
+          254,
+          2,
+          254,
+          2
+        ],
+        "family": "canhao_pequeno",
+        "dx": 16,
+        "dy": 28
+      }
+    },
+    {
+      "family": "canhao_pequeno",
+      "dx": 24,
+      "dy": 44,
+      "totaku": {
+        "slot": 38,
+        "type": 16,
+        "flags": 161,
+        "hp": 255,
+        "x": 152,
+        "y": 65442,
+        "script": 44335,
+        "attack_script": 31853,
+        "attack_reload": 15,
+        "attack_timer": 3,
+        "collision_mask": 12,
+        "collision_offsets": [
+          254,
+          2,
+          254,
+          2
+        ],
+        "family": "canhao_pequeno",
+        "dx": 24,
+        "dy": 44
+      },
+      "kai": {
+        "slot": 10,
+        "type": 16,
+        "flags": 161,
+        "hp": 127,
+        "x": 132,
+        "y": 65474,
+        "script": 44335,
+        "attack_script": 31853,
+        "attack_reload": 15,
+        "attack_timer": 5,
+        "collision_mask": 12,
+        "collision_offsets": [
+          254,
+          2,
+          254,
+          2
+        ],
+        "family": "canhao_pequeno",
+        "dx": 24,
+        "dy": 44
+      }
+    },
+    {
+      "family": "canhao_pequeno",
+      "dx": 32,
+      "dy": 20,
+      "totaku": {
+        "slot": 43,
+        "type": 16,
+        "flags": 161,
+        "hp": 255,
+        "x": 160,
+        "y": 65418,
+        "script": 44335,
+        "attack_script": 31853,
+        "attack_reload": 15,
+        "attack_timer": 3,
+        "collision_mask": 12,
+        "collision_offsets": [
+          254,
+          2,
+          254,
+          2
+        ],
+        "family": "canhao_pequeno",
+        "dx": 32,
+        "dy": 20
+      },
+      "kai": {
+        "slot": 14,
+        "type": 16,
+        "flags": 161,
+        "hp": 127,
+        "x": 140,
+        "y": 65450,
+        "script": 44335,
+        "attack_script": 31853,
+        "attack_reload": 15,
+        "attack_timer": 5,
+        "collision_mask": 12,
+        "collision_offsets": [
+          254,
+          2,
+          254,
+          2
+        ],
+        "family": "canhao_pequeno",
+        "dx": 32,
+        "dy": 20
+      }
+    },
+    {
+      "family": "canhao_pequeno",
+      "dx": 40,
+      "dy": -23,
+      "totaku": null,
+      "kai": {
+        "slot": 26,
+        "type": 16,
+        "flags": 161,
+        "hp": 127,
+        "x": 148,
+        "y": 65407,
+        "script": 44335,
+        "attack_script": 31853,
+        "attack_reload": 15,
+        "attack_timer": 5,
+        "collision_mask": 12,
+        "collision_offsets": [
+          254,
+          2,
+          254,
+          2
+        ],
+        "family": "canhao_pequeno",
+        "dx": 40,
+        "dy": -23
+      }
+    },
+    {
+      "family": "canhao_pequeno",
+      "dx": 40,
+      "dy": -7,
+      "totaku": null,
+      "kai": {
+        "slot": 22,
+        "type": 16,
+        "flags": 161,
+        "hp": 127,
+        "x": 148,
+        "y": 65423,
+        "script": 44335,
+        "attack_script": 31853,
+        "attack_reload": 15,
+        "attack_timer": 5,
+        "collision_mask": 12,
+        "collision_offsets": [
+          254,
+          2,
+          254,
+          2
+        ],
+        "family": "canhao_pequeno",
+        "dx": 40,
+        "dy": -7
+      }
+    },
+    {
+      "family": "canhao_pequeno",
+      "dx": 40,
+      "dy": 9,
+      "totaku": null,
+      "kai": {
+        "slot": 18,
+        "type": 16,
+        "flags": 161,
+        "hp": 127,
+        "x": 148,
+        "y": 65439,
+        "script": 44335,
+        "attack_script": 31853,
+        "attack_reload": 15,
+        "attack_timer": 5,
+        "collision_mask": 12,
+        "collision_offsets": [
+          254,
+          2,
+          254,
+          2
+        ],
+        "family": "canhao_pequeno",
+        "dx": 40,
+        "dy": 9
+      }
+    },
+    {
+      "family": "estrutura_central",
+      "dx": 0,
+      "dy": 0,
+      "totaku": {
+        "slot": 9,
+        "type": 16,
+        "flags": 33,
+        "hp": 255,
+        "x": 128,
+        "y": 65398,
+        "script": 44845,
+        "attack_script": 31853,
+        "attack_reload": 31,
+        "attack_timer": 22,
+        "collision_mask": 0,
+        "collision_offsets": [
+          254,
+          2,
+          254,
+          2
+        ],
+        "family": "estrutura_central",
+        "dx": 0,
+        "dy": 0
+      },
+      "kai": {
+        "slot": 3,
+        "type": 16,
+        "flags": 33,
+        "hp": 255,
+        "x": 108,
+        "y": 65430,
+        "script": 44845,
+        "attack_script": 31853,
+        "attack_reload": 31,
+        "attack_timer": 30,
+        "collision_mask": 0,
+        "collision_offsets": [
+          254,
+          2,
+          254,
+          2
+        ],
+        "family": "estrutura_central",
+        "dx": 0,
+        "dy": 0
+      }
+    }
+  ]
+}

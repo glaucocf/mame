@@ -1,0 +1,65 @@
+{
+  "label": "ayako_III",
+  "initial": {
+    "phase": 5,
+    "type": 19,
+    "hp": 2047,
+    "flags": 129,
+    "collision": 15,
+    "counter": 0
+  },
+  "frames": 1461,
+  "death_threshold_events": [
+    {
+      "cumulative_frame": 145,
+      "run": "ayako_III_laser_01",
+      "local_frame": 145,
+      "hp_before": 31,
+      "hp_after_signed": -1,
+      "counter_before": 0
+    },
+    {
+      "cumulative_frame": 277,
+      "run": "ayako_III_laser_01",
+      "local_frame": 277,
+      "hp_before": 31,
+      "hp_after_signed": -1,
+      "counter_before": 1
+    },
+    {
+      "cumulative_frame": 413,
+      "run": "ayako_III_laser_01",
+      "local_frame": 413,
+      "hp_before": 31,
+      "hp_after_signed": -1,
+      "counter_before": 2
+    }
+  ],
+  "counter_events": [
+    {
+      "frame": 146,
+      "before": 0,
+      "after": 1
+    },
+    {
+      "frame": 278,
+      "before": 1,
+      "after": 2
+    },
+    {
+      "frame": 414,
+      "before": 2,
+      "after": 3
+    }
+  ],
+  "final": {
+    "phase": 6,
+    "type": 0,
+    "hp": 65535,
+    "flags": 0,
+    "collision": 0,
+    "counter": 6
+  },
+  "minimum_damage_to_exhaust": 6144,
+  "caveat": "minimum arithmetic threshold; excess damage on the lethal hit can be discarded; terminal HP reset is not another live bar"
+}

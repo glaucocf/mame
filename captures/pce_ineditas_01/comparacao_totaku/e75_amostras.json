@@ -1,0 +1,542 @@
+[
+  {
+    "stage": 7,
+    "frame": 2400,
+    "sat": {
+      "slot": 6,
+      "x": 86,
+      "y": 160,
+      "pattern": 192,
+      "attr": 4480,
+      "width_cells": 2,
+      "height_cells": 2,
+      "palette": 0,
+      "in_plane": true,
+      "cells": [
+        {
+          "x": 0,
+          "y": 0,
+          "pattern_id": 129,
+          "variant": 131,
+          "vram_pattern": 96
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "pattern_id": 130,
+          "variant": 132,
+          "vram_pattern": 97
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "pattern_id": 131,
+          "variant": 133,
+          "vram_pattern": 98
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "pattern_id": 132,
+          "variant": 134,
+          "vram_pattern": 99
+        }
+      ]
+    }
+  },
+  {
+    "stage": 7,
+    "frame": 3000,
+    "sat": {
+      "slot": 6,
+      "x": 86,
+      "y": 160,
+      "pattern": 128,
+      "attr": 6528,
+      "width_cells": 2,
+      "height_cells": 2,
+      "palette": 0,
+      "in_plane": true,
+      "cells": [
+        {
+          "x": 0,
+          "y": 0,
+          "pattern_id": 183,
+          "variant": 187,
+          "vram_pattern": 64
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "pattern_id": 184,
+          "variant": 188,
+          "vram_pattern": 65
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "pattern_id": 185,
+          "variant": 189,
+          "vram_pattern": 66
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "pattern_id": 186,
+          "variant": 190,
+          "vram_pattern": 67
+        }
+      ]
+    }
+  },
+  {
+    "stage": 7,
+    "frame": 3600,
+    "sat": {
+      "slot": 6,
+      "x": 86,
+      "y": 160,
+      "pattern": 128,
+      "attr": 6528,
+      "width_cells": 2,
+      "height_cells": 2,
+      "palette": 0,
+      "in_plane": true,
+      "cells": [
+        {
+          "x": 0,
+          "y": 0,
+          "pattern_id": 183,
+          "variant": 187,
+          "vram_pattern": 64
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "pattern_id": 184,
+          "variant": 188,
+          "vram_pattern": 65
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "pattern_id": 185,
+          "variant": 189,
+          "vram_pattern": 66
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "pattern_id": 186,
+          "variant": 190,
+          "vram_pattern": 67
+        }
+      ]
+    }
+  },
+  {
+    "stage": 7,
+    "frame": 4200,
+    "sat": {
+      "slot": 6,
+      "x": 86,
+      "y": 160,
+      "pattern": 160,
+      "attr": 6528,
+      "width_cells": 2,
+      "height_cells": 2,
+      "palette": 0,
+      "in_plane": true,
+      "cells": [
+        {
+          "x": 0,
+          "y": 0,
+          "pattern_id": 203,
+          "variant": 208,
+          "vram_pattern": 80
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "pattern_id": 204,
+          "variant": 209,
+          "vram_pattern": 81
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "pattern_id": 205,
+          "variant": 210,
+          "vram_pattern": 82
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "pattern_id": 206,
+          "variant": 211,
+          "vram_pattern": 83
+        }
+      ]
+    }
+  },
+  {
+    "stage": 7,
+    "frame": 4800,
+    "sat": {
+      "slot": 6,
+      "x": 86,
+      "y": 160,
+      "pattern": 160,
+      "attr": 6528,
+      "width_cells": 2,
+      "height_cells": 2,
+      "palette": 0,
+      "in_plane": true,
+      "cells": [
+        {
+          "x": 0,
+          "y": 0,
+          "pattern_id": 203,
+          "variant": 208,
+          "vram_pattern": 80
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "pattern_id": 204,
+          "variant": 209,
+          "vram_pattern": 81
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "pattern_id": 205,
+          "variant": 210,
+          "vram_pattern": 82
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "pattern_id": 206,
+          "variant": 211,
+          "vram_pattern": 83
+        }
+      ]
+    }
+  },
+  {
+    "stage": 7,
+    "frame": 6000,
+    "sat": {
+      "slot": 6,
+      "x": 86,
+      "y": 160,
+      "pattern": 192,
+      "attr": 4480,
+      "width_cells": 2,
+      "height_cells": 2,
+      "palette": 0,
+      "in_plane": true,
+      "cells": [
+        {
+          "x": 0,
+          "y": 0,
+          "pattern_id": 129,
+          "variant": 131,
+          "vram_pattern": 96
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "pattern_id": 130,
+          "variant": 132,
+          "vram_pattern": 97
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "pattern_id": 131,
+          "variant": 133,
+          "vram_pattern": 98
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "pattern_id": 132,
+          "variant": 134,
+          "vram_pattern": 99
+        }
+      ]
+    }
+  },
+  {
+    "stage": 8,
+    "frame": 2400,
+    "sat": {
+      "slot": 6,
+      "x": 103,
+      "y": 167,
+      "pattern": 192,
+      "attr": 4480,
+      "width_cells": 2,
+      "height_cells": 2,
+      "palette": 0,
+      "in_plane": true,
+      "cells": [
+        {
+          "x": 0,
+          "y": 0,
+          "pattern_id": 134,
+          "variant": 135,
+          "vram_pattern": 96
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "pattern_id": 135,
+          "variant": 136,
+          "vram_pattern": 97
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "pattern_id": 136,
+          "variant": 137,
+          "vram_pattern": 98
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "pattern_id": 137,
+          "variant": 138,
+          "vram_pattern": 99
+        }
+      ]
+    }
+  },
+  {
+    "stage": 8,
+    "frame": 3000,
+    "sat": {
+      "slot": 6,
+      "x": 103,
+      "y": 167,
+      "pattern": 160,
+      "attr": 6528,
+      "width_cells": 2,
+      "height_cells": 2,
+      "palette": 0,
+      "in_plane": true,
+      "cells": [
+        {
+          "x": 0,
+          "y": 0,
+          "pattern_id": 123,
+          "variant": 124,
+          "vram_pattern": 80
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "pattern_id": 124,
+          "variant": 125,
+          "vram_pattern": 81
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "pattern_id": 125,
+          "variant": 126,
+          "vram_pattern": 82
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "pattern_id": 126,
+          "variant": 127,
+          "vram_pattern": 83
+        }
+      ]
+    }
+  },
+  {
+    "stage": 8,
+    "frame": 3600,
+    "sat": {
+      "slot": 6,
+      "x": 103,
+      "y": 167,
+      "pattern": 160,
+      "attr": 6528,
+      "width_cells": 2,
+      "height_cells": 2,
+      "palette": 0,
+      "in_plane": true,
+      "cells": [
+        {
+          "x": 0,
+          "y": 0,
+          "pattern_id": 123,
+          "variant": 124,
+          "vram_pattern": 80
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "pattern_id": 124,
+          "variant": 125,
+          "vram_pattern": 81
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "pattern_id": 125,
+          "variant": 126,
+          "vram_pattern": 82
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "pattern_id": 126,
+          "variant": 127,
+          "vram_pattern": 83
+        }
+      ]
+    }
+  },
+  {
+    "stage": 8,
+    "frame": 4200,
+    "sat": {
+      "slot": 6,
+      "x": 103,
+      "y": 167,
+      "pattern": 192,
+      "attr": 4480,
+      "width_cells": 2,
+      "height_cells": 2,
+      "palette": 0,
+      "in_plane": true,
+      "cells": [
+        {
+          "x": 0,
+          "y": 0,
+          "pattern_id": 134,
+          "variant": 135,
+          "vram_pattern": 96
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "pattern_id": 135,
+          "variant": 136,
+          "vram_pattern": 97
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "pattern_id": 136,
+          "variant": 137,
+          "vram_pattern": 98
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "pattern_id": 137,
+          "variant": 138,
+          "vram_pattern": 99
+        }
+      ]
+    }
+  },
+  {
+    "stage": 8,
+    "frame": 4800,
+    "sat": {
+      "slot": 6,
+      "x": 103,
+      "y": 167,
+      "pattern": 192,
+      "attr": 4480,
+      "width_cells": 2,
+      "height_cells": 2,
+      "palette": 0,
+      "in_plane": true,
+      "cells": [
+        {
+          "x": 0,
+          "y": 0,
+          "pattern_id": 134,
+          "variant": 135,
+          "vram_pattern": 96
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "pattern_id": 135,
+          "variant": 136,
+          "vram_pattern": 97
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "pattern_id": 136,
+          "variant": 137,
+          "vram_pattern": 98
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "pattern_id": 137,
+          "variant": 138,
+          "vram_pattern": 99
+        }
+      ]
+    }
+  },
+  {
+    "stage": 8,
+    "frame": 6000,
+    "sat": {
+      "slot": 6,
+      "x": 103,
+      "y": 167,
+      "pattern": 160,
+      "attr": 4480,
+      "width_cells": 2,
+      "height_cells": 2,
+      "palette": 0,
+      "in_plane": true,
+      "cells": [
+        {
+          "x": 0,
+          "y": 0,
+          "pattern_id": 123,
+          "variant": 124,
+          "vram_pattern": 80
+        },
+        {
+          "x": 1,
+          "y": 0,
+          "pattern_id": 124,
+          "variant": 125,
+          "vram_pattern": 81
+        },
+        {
+          "x": 0,
+          "y": 1,
+          "pattern_id": 125,
+          "variant": 126,
+          "vram_pattern": 82
+        },
+        {
+          "x": 1,
+          "y": 1,
+          "pattern_id": 126,
+          "variant": 127,
+          "vram_pattern": 83
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,88 @@
+{
+  "mode": "offline reconstruction, no emulation or new game tests",
+  "body_sources": [
+    "fase_07/coleta_01/f018000.state",
+    "fase_12/coleta_01/f006000.state"
+  ],
+  "weapon_sources": [
+    "F:\\mame-src\\captures\\referencias_consoles_01\\pce\\fase_07\\coleta_01\\f010500.state",
+    "F:\\mame-src\\captures\\referencias_consoles_01\\pce\\fase_12\\coleta_01\\f005100.state"
+  ],
+  "canonical_anchor_y": [
+    414,
+    30
+  ],
+  "bat_cyclic_shift": 128,
+  "extra_positions": [
+    {
+      "number": 1,
+      "family": "canhao_grande",
+      "dx": 0,
+      "dy": -40
+    },
+    {
+      "number": 2,
+      "family": "canhao_medio",
+      "dx": -24,
+      "dy": -24
+    },
+    {
+      "number": 3,
+      "family": "canhao_medio",
+      "dx": 24,
+      "dy": -24
+    },
+    {
+      "number": 4,
+      "family": "canhao_pequeno",
+      "dx": -40,
+      "dy": -23
+    },
+    {
+      "number": 5,
+      "family": "canhao_pequeno",
+      "dx": 40,
+      "dy": -23
+    },
+    {
+      "number": 6,
+      "family": "canhao_medio",
+      "dx": -24,
+      "dy": -8
+    },
+    {
+      "number": 7,
+      "family": "canhao_medio",
+      "dx": 24,
+      "dy": -8
+    },
+    {
+      "number": 8,
+      "family": "canhao_pequeno",
+      "dx": -40,
+      "dy": -7
+    },
+    {
+      "number": 9,
+      "family": "canhao_pequeno",
+      "dx": 40,
+      "dy": -7
+    },
+    {
+      "number": 10,
+      "family": "canhao_pequeno",
+      "dx": -40,
+      "dy": 9
+    },
+    {
+      "number": 11,
+      "family": "canhao_pequeno",
+      "dx": 40,
+      "dy": 9
+    }
+  ],
+  "limitations": [
+    "available BAT hull segment assembled beyond the viewport; not a single native frame",
+    "barrel orientations are those present in the previously catalogued source states"
+  ]
+}

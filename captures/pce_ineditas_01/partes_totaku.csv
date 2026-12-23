@@ -1,0 +1,29 @@
+﻿id,family,dx,dy,original_present,kai_present,original_raw_hp,kai_raw_hp,original_minimum_damage,kai_minimum_damage,collision_width,collision_height,collision_condition,source_original_slot,source_kai_slot
+TK01,Bateria principal,-1,-103,True,True,1535,1535,1536,1536,16,16,native mask0C,8,2
+TK02,Canhão médio,-24,-81,True,True,383,191,384,192,8,8,native mask0C,34,6
+TK03,Canhão médio,24,-81,True,True,383,191,384,192,8,8,native mask0C,35,7
+TK04,Bateria principal,-1,-55,True,True,1535,1535,1536,1536,16,16,native mask0C,4,1
+TK05,Canhão médio,-24,-52,True,True,383,191,384,192,8,8,native mask0C,23,4
+TK06,Canhão médio,24,-52,True,True,383,191,384,192,8,8,native mask0C,33,5
+TK07,Canhão grande,0,-40,False,True,,255,,256,16,16,native mask0C,,27
+TK08,Canhão médio,-24,-24,False,True,,191,,192,8,8,native mask0C,,23
+TK09,Canhão médio,24,-24,False,True,,191,,192,8,8,native mask0C,,24
+TK10,Canhão pequeno,-40,-23,False,True,,127,,128,8,8,native mask0C,,25
+TK11,Canhão pequeno,40,-23,False,True,,127,,128,8,8,native mask0C,,26
+TK12,Canhão médio,-24,-8,False,True,,191,,192,8,8,native mask0C,,19
+TK13,Canhão médio,24,-8,False,True,,191,,192,8,8,native mask0C,,20
+TK14,Canhão pequeno,-40,-7,False,True,,127,,128,8,8,native mask0C,,21
+TK15,Canhão pequeno,40,-7,False,True,,127,,128,8,8,native mask0C,,22
+TK16,Alvo central final,0,0,True,True,255,255,256,256,8,8,only when RAM1566 == 1,9,3
+TK17,Canhão médio,-24,8,True,True,383,191,384,192,8,8,native mask0C,45,15
+TK18,Canhão médio,24,8,True,True,383,191,384,192,8,8,native mask0C,47,16
+TK19,Canhão pequeno,-40,9,False,True,,127,,128,8,8,native mask0C,,17
+TK20,Canhão pequeno,40,9,False,True,,127,,128,8,8,native mask0C,,18
+TK21,Canhão pequeno,-32,20,True,True,255,127,256,128,8,8,native mask0C,42,13
+TK22,Canhão pequeno,32,20,True,True,255,127,256,128,8,8,native mask0C,43,14
+TK23,Canhão pequeno,-16,28,True,True,255,127,256,128,8,8,native mask0C,39,11
+TK24,Canhão pequeno,16,28,True,True,255,127,256,128,8,8,native mask0C,41,12
+TK25,Canhão pequeno,-24,44,True,True,255,127,256,128,8,8,native mask0C,37,9
+TK26,Canhão pequeno,24,44,True,True,255,127,256,128,8,8,native mask0C,38,10
+TK27,Canhão grande,0,48,True,True,767,255,768,256,16,16,native mask0C,36,8
+TK28,Bateria principal,-1,98,True,True,1535,1535,1536,1536,16,16,native mask0C,0,0

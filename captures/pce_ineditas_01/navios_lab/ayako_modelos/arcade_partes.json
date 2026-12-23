@@ -1,0 +1,1088 @@
+[
+  {
+    "rom": "1943h10111",
+    "model": "I",
+    "source": "F:\\mame-src\\captures\\ayako_02\\1943h10111\\observe",
+    "actors": [
+      {
+        "address": "F5C0",
+        "role": "helice",
+        "x": 72,
+        "y": 194,
+        "field_0b": 1,
+        "cycles": 0,
+        "code": 390
+      },
+      {
+        "address": "F5E0",
+        "role": "helice",
+        "x": 96,
+        "y": 194,
+        "field_0b": 1,
+        "cycles": 0,
+        "code": 390
+      },
+      {
+        "address": "F600",
+        "role": "helice",
+        "x": 145,
+        "y": 194,
+        "field_0b": 1,
+        "cycles": 0,
+        "code": 390
+      },
+      {
+        "address": "F640",
+        "role": "helice",
+        "x": 169,
+        "y": 194,
+        "field_0b": 1,
+        "cycles": 0,
+        "code": 390
+      },
+      {
+        "address": "FDC0",
+        "role": "canhao",
+        "x": 120,
+        "y": 176,
+        "field_0b": 1,
+        "cycles": 18,
+        "code": 1273
+      },
+      {
+        "address": "FDE0",
+        "role": "canhao",
+        "x": 120,
+        "y": 190,
+        "field_0b": 1,
+        "cycles": 18,
+        "code": 1273
+      },
+      {
+        "address": "FE00",
+        "role": "canhao",
+        "x": 120,
+        "y": 203,
+        "field_0b": 1,
+        "cycles": 16,
+        "code": 1272
+      },
+      {
+        "address": "FE20",
+        "role": "controlador",
+        "x": 120,
+        "y": 192,
+        "field_0b": 64,
+        "cycles": 3,
+        "code": 0
+      }
+    ],
+    "linked": [
+      {
+        "address": "F5C0",
+        "code": 390,
+        "x": 72,
+        "y": 194,
+        "flags9": 4,
+        "flags10": 64,
+        "palette": 7,
+        "role": "helice"
+      },
+      {
+        "address": "F5E0",
+        "code": 390,
+        "x": 96,
+        "y": 194,
+        "flags9": 4,
+        "flags10": 64,
+        "palette": 7,
+        "role": "helice"
+      },
+      {
+        "address": "F600",
+        "code": 390,
+        "x": 145,
+        "y": 194,
+        "flags9": 4,
+        "flags10": 64,
+        "palette": 7,
+        "role": "helice"
+      },
+      {
+        "address": "F620",
+        "code": 552,
+        "x": 23,
+        "y": 107,
+        "flags9": 3,
+        "flags10": 0,
+        "palette": 6,
+        "role": "outro"
+      },
+      {
+        "address": "F640",
+        "code": 390,
+        "x": 169,
+        "y": 194,
+        "flags9": 4,
+        "flags10": 64,
+        "palette": 7,
+        "role": "helice"
+      },
+      {
+        "address": "F740",
+        "code": 558,
+        "x": 157,
+        "y": 58,
+        "flags9": 3,
+        "flags10": 0,
+        "palette": 6,
+        "role": "outro"
+      },
+      {
+        "address": "FDC0",
+        "code": 1273,
+        "x": 120,
+        "y": 176,
+        "flags9": 4,
+        "flags10": 0,
+        "palette": 15,
+        "role": "canhao"
+      },
+      {
+        "address": "FDE0",
+        "code": 1273,
+        "x": 120,
+        "y": 190,
+        "flags9": 4,
+        "flags10": 0,
+        "palette": 15,
+        "role": "canhao"
+      },
+      {
+        "address": "FE00",
+        "code": 1272,
+        "x": 120,
+        "y": 203,
+        "flags9": 4,
+        "flags10": 0,
+        "palette": 15,
+        "role": "canhao"
+      }
+    ],
+    "counts": {
+      "helice": 4,
+      "canhao": 3,
+      "controlador": 1
+    }
+  },
+  {
+    "rom": "1943h10111",
+    "model": "II",
+    "source": "F:\\mame-src\\captures\\ayako_02\\1943h10111\\fase_09\\observe",
+    "actors": [
+      {
+        "address": "F5C0",
+        "role": "helice",
+        "x": 55,
+        "y": 144,
+        "field_0b": 1,
+        "cycles": 0,
+        "code": 390
+      },
+      {
+        "address": "F5E0",
+        "role": "helice",
+        "x": 71,
+        "y": 144,
+        "field_0b": 1,
+        "cycles": 0,
+        "code": 390
+      },
+      {
+        "address": "F620",
+        "role": "helice",
+        "x": 87,
+        "y": 144,
+        "field_0b": 1,
+        "cycles": 0,
+        "code": 390
+      },
+      {
+        "address": "F660",
+        "role": "helice",
+        "x": 135,
+        "y": 144,
+        "field_0b": 1,
+        "cycles": 0,
+        "code": 390
+      },
+      {
+        "address": "F680",
+        "role": "helice",
+        "x": 151,
+        "y": 144,
+        "field_0b": 1,
+        "cycles": 0,
+        "code": 390
+      },
+      {
+        "address": "F6A0",
+        "role": "helice",
+        "x": 167,
+        "y": 144,
+        "field_0b": 1,
+        "cycles": 0,
+        "code": 390
+      },
+      {
+        "address": "FDC0",
+        "role": "canhao",
+        "x": 111,
+        "y": 116,
+        "field_0b": 1,
+        "cycles": 22,
+        "code": 1275
+      },
+      {
+        "address": "FDE0",
+        "role": "canhao",
+        "x": 111,
+        "y": 130,
+        "field_0b": 1,
+        "cycles": 20,
+        "code": 1274
+      },
+      {
+        "address": "FE00",
+        "role": "canhao",
+        "x": 111,
+        "y": 143,
+        "field_0b": 1,
+        "cycles": 20,
+        "code": 1274
+      },
+      {
+        "address": "FE20",
+        "role": "controlador",
+        "x": 111,
+        "y": 116,
+        "field_0b": 64,
+        "cycles": 4,
+        "code": 0
+      }
+    ],
+    "linked": [
+      {
+        "address": "F5C0",
+        "code": 390,
+        "x": 55,
+        "y": 144,
+        "flags9": 4,
+        "flags10": 64,
+        "palette": 7,
+        "role": "helice"
+      },
+      {
+        "address": "F5E0",
+        "code": 390,
+        "x": 71,
+        "y": 144,
+        "flags9": 4,
+        "flags10": 64,
+        "palette": 7,
+        "role": "helice"
+      },
+      {
+        "address": "F600",
+        "code": 548,
+        "x": 124,
+        "y": 253,
+        "flags9": 3,
+        "flags10": 0,
+        "palette": 7,
+        "role": "outro"
+      },
+      {
+        "address": "F620",
+        "code": 390,
+        "x": 87,
+        "y": 144,
+        "flags9": 4,
+        "flags10": 64,
+        "palette": 7,
+        "role": "helice"
+      },
+      {
+        "address": "F640",
+        "code": 550,
+        "x": 87,
+        "y": 17,
+        "flags9": 3,
+        "flags10": 0,
+        "palette": 6,
+        "role": "outro"
+      },
+      {
+        "address": "F660",
+        "code": 390,
+        "x": 135,
+        "y": 144,
+        "flags9": 4,
+        "flags10": 64,
+        "palette": 7,
+        "role": "helice"
+      },
+      {
+        "address": "F680",
+        "code": 390,
+        "x": 151,
+        "y": 144,
+        "flags9": 4,
+        "flags10": 64,
+        "palette": 7,
+        "role": "helice"
+      },
+      {
+        "address": "F6A0",
+        "code": 390,
+        "x": 167,
+        "y": 144,
+        "flags9": 4,
+        "flags10": 64,
+        "palette": 7,
+        "role": "helice"
+      },
+      {
+        "address": "FDC0",
+        "code": 1275,
+        "x": 111,
+        "y": 116,
+        "flags9": 4,
+        "flags10": 0,
+        "palette": 15,
+        "role": "canhao"
+      },
+      {
+        "address": "FDE0",
+        "code": 1274,
+        "x": 111,
+        "y": 130,
+        "flags9": 4,
+        "flags10": 0,
+        "palette": 15,
+        "role": "canhao"
+      },
+      {
+        "address": "FE00",
+        "code": 1274,
+        "x": 111,
+        "y": 143,
+        "flags9": 4,
+        "flags10": 0,
+        "palette": 15,
+        "role": "canhao"
+      }
+    ],
+    "counts": {
+      "helice": 6,
+      "canhao": 3,
+      "controlador": 1
+    }
+  },
+  {
+    "rom": "1943h10111",
+    "model": "III",
+    "source": "F:\\mame-src\\captures\\ayako_02\\1943h10111\\fase_14\\observe",
+    "actors": [
+      {
+        "address": "F5C0",
+        "role": "helice",
+        "x": 64,
+        "y": 196,
+        "field_0b": 1,
+        "cycles": 0,
+        "code": 390
+      },
+      {
+        "address": "F600",
+        "role": "helice",
+        "x": 80,
+        "y": 196,
+        "field_0b": 1,
+        "cycles": 0,
+        "code": 390
+      },
+      {
+        "address": "F640",
+        "role": "helice",
+        "x": 96,
+        "y": 196,
+        "field_0b": 1,
+        "cycles": 0,
+        "code": 390
+      },
+      {
+        "address": "FDC0",
+        "role": "canhao",
+        "x": 120,
+        "y": 176,
+        "field_0b": 1,
+        "cycles": 18,
+        "code": 1273
+      },
+      {
+        "address": "FDE0",
+        "role": "canhao",
+        "x": 120,
+        "y": 190,
+        "field_0b": 1,
+        "cycles": 18,
+        "code": 1273
+      },
+      {
+        "address": "FE00",
+        "role": "canhao",
+        "x": 120,
+        "y": 203,
+        "field_0b": 1,
+        "cycles": 16,
+        "code": 1272
+      },
+      {
+        "address": "FE20",
+        "role": "controlador",
+        "x": 120,
+        "y": 176,
+        "field_0b": 64,
+        "cycles": 5,
+        "code": 0
+      }
+    ],
+    "linked": [
+      {
+        "address": "F5C0",
+        "code": 390,
+        "x": 64,
+        "y": 196,
+        "flags9": 4,
+        "flags10": 64,
+        "palette": 7,
+        "role": "helice"
+      },
+      {
+        "address": "F5E0",
+        "code": 555,
+        "x": 50,
+        "y": 145,
+        "flags9": 3,
+        "flags10": 0,
+        "palette": 6,
+        "role": "outro"
+      },
+      {
+        "address": "F600",
+        "code": 390,
+        "x": 80,
+        "y": 196,
+        "flags9": 4,
+        "flags10": 64,
+        "palette": 7,
+        "role": "helice"
+      },
+      {
+        "address": "F620",
+        "code": 546,
+        "x": 153,
+        "y": 12,
+        "flags9": 3,
+        "flags10": 0,
+        "palette": 7,
+        "role": "outro"
+      },
+      {
+        "address": "F640",
+        "code": 390,
+        "x": 96,
+        "y": 196,
+        "flags9": 4,
+        "flags10": 64,
+        "palette": 7,
+        "role": "helice"
+      },
+      {
+        "address": "F660",
+        "code": 546,
+        "x": 153,
+        "y": 12,
+        "flags9": 3,
+        "flags10": 0,
+        "palette": 7,
+        "role": "outro"
+      },
+      {
+        "address": "F680",
+        "code": 556,
+        "x": 125,
+        "y": 111,
+        "flags9": 3,
+        "flags10": 0,
+        "palette": 7,
+        "role": "outro"
+      },
+      {
+        "address": "F6A0",
+        "code": 558,
+        "x": 77,
+        "y": 234,
+        "flags9": 3,
+        "flags10": 0,
+        "palette": 7,
+        "role": "outro"
+      },
+      {
+        "address": "FDC0",
+        "code": 1273,
+        "x": 120,
+        "y": 176,
+        "flags9": 4,
+        "flags10": 0,
+        "palette": 15,
+        "role": "canhao"
+      },
+      {
+        "address": "FDE0",
+        "code": 1273,
+        "x": 120,
+        "y": 190,
+        "flags9": 4,
+        "flags10": 0,
+        "palette": 15,
+        "role": "canhao"
+      },
+      {
+        "address": "FE00",
+        "code": 1272,
+        "x": 120,
+        "y": 203,
+        "flags9": 4,
+        "flags10": 0,
+        "palette": 15,
+        "role": "canhao"
+      }
+    ],
+    "counts": {
+      "helice": 3,
+      "canhao": 3,
+      "controlador": 1
+    }
+  },
+  {
+    "rom": "1943h11000",
+    "model": "I",
+    "source": "F:\\mame-src\\captures\\ayako_02\\1943h11000\\observe",
+    "actors": [
+      {
+        "address": "F5C0",
+        "role": "helice",
+        "x": 72,
+        "y": 194,
+        "field_0b": 1,
+        "cycles": 0,
+        "code": 390
+      },
+      {
+        "address": "F5E0",
+        "role": "helice",
+        "x": 96,
+        "y": 194,
+        "field_0b": 1,
+        "cycles": 0,
+        "code": 390
+      },
+      {
+        "address": "F600",
+        "role": "helice",
+        "x": 145,
+        "y": 194,
+        "field_0b": 1,
+        "cycles": 0,
+        "code": 390
+      },
+      {
+        "address": "F620",
+        "role": "helice",
+        "x": 169,
+        "y": 194,
+        "field_0b": 1,
+        "cycles": 0,
+        "code": 390
+      },
+      {
+        "address": "FDC0",
+        "role": "canhao",
+        "x": 120,
+        "y": 136,
+        "field_0b": 1,
+        "cycles": 20,
+        "code": 1274
+      },
+      {
+        "address": "FDE0",
+        "role": "canhao",
+        "x": 120,
+        "y": 150,
+        "field_0b": 1,
+        "cycles": 18,
+        "code": 1273
+      },
+      {
+        "address": "FE00",
+        "role": "canhao",
+        "x": 120,
+        "y": 163,
+        "field_0b": 1,
+        "cycles": 18,
+        "code": 1273
+      },
+      {
+        "address": "FE20",
+        "role": "controlador",
+        "x": 120,
+        "y": 192,
+        "field_0b": 72,
+        "cycles": 3,
+        "code": 0
+      }
+    ],
+    "linked": [
+      {
+        "address": "F5C0",
+        "code": 390,
+        "x": 72,
+        "y": 194,
+        "flags9": 4,
+        "flags10": 64,
+        "palette": 7,
+        "role": "helice"
+      },
+      {
+        "address": "F5E0",
+        "code": 390,
+        "x": 96,
+        "y": 194,
+        "flags9": 4,
+        "flags10": 64,
+        "palette": 7,
+        "role": "helice"
+      },
+      {
+        "address": "F600",
+        "code": 390,
+        "x": 145,
+        "y": 194,
+        "flags9": 4,
+        "flags10": 64,
+        "palette": 7,
+        "role": "helice"
+      },
+      {
+        "address": "F620",
+        "code": 390,
+        "x": 169,
+        "y": 194,
+        "flags9": 4,
+        "flags10": 64,
+        "palette": 7,
+        "role": "helice"
+      },
+      {
+        "address": "FDC0",
+        "code": 1274,
+        "x": 120,
+        "y": 136,
+        "flags9": 4,
+        "flags10": 0,
+        "palette": 15,
+        "role": "canhao"
+      },
+      {
+        "address": "FDE0",
+        "code": 1273,
+        "x": 120,
+        "y": 150,
+        "flags9": 4,
+        "flags10": 0,
+        "palette": 15,
+        "role": "canhao"
+      },
+      {
+        "address": "FE00",
+        "code": 1273,
+        "x": 120,
+        "y": 163,
+        "flags9": 4,
+        "flags10": 0,
+        "palette": 15,
+        "role": "canhao"
+      }
+    ],
+    "counts": {
+      "helice": 4,
+      "canhao": 3,
+      "controlador": 1
+    }
+  },
+  {
+    "rom": "1943h11000",
+    "model": "II",
+    "source": "F:\\mame-src\\captures\\ayako_02\\1943h11000\\fase_09\\observe",
+    "actors": [
+      {
+        "address": "F5C0",
+        "role": "helice",
+        "x": 64,
+        "y": 212,
+        "field_0b": 1,
+        "cycles": 0,
+        "code": 390
+      },
+      {
+        "address": "F5E0",
+        "role": "helice",
+        "x": 80,
+        "y": 212,
+        "field_0b": 1,
+        "cycles": 0,
+        "code": 390
+      },
+      {
+        "address": "F620",
+        "role": "helice",
+        "x": 96,
+        "y": 212,
+        "field_0b": 1,
+        "cycles": 0,
+        "code": 390
+      },
+      {
+        "address": "F660",
+        "role": "helice",
+        "x": 144,
+        "y": 212,
+        "field_0b": 1,
+        "cycles": 0,
+        "code": 390
+      },
+      {
+        "address": "FDC0",
+        "role": "controlador",
+        "x": 120,
+        "y": 192,
+        "field_0b": 72,
+        "cycles": 4,
+        "code": 0
+      },
+      {
+        "address": "FE00",
+        "role": "canhao",
+        "x": 120,
+        "y": 144,
+        "field_0b": 1,
+        "cycles": 18,
+        "code": 1273
+      },
+      {
+        "address": "FE20",
+        "role": "canhao",
+        "x": 120,
+        "y": 158,
+        "field_0b": 1,
+        "cycles": 18,
+        "code": 1273
+      },
+      {
+        "address": "FE40",
+        "role": "canhao",
+        "x": 120,
+        "y": 171,
+        "field_0b": 1,
+        "cycles": 18,
+        "code": 1273
+      }
+    ],
+    "linked": [
+      {
+        "address": "F5C0",
+        "code": 390,
+        "x": 64,
+        "y": 212,
+        "flags9": 4,
+        "flags10": 64,
+        "palette": 6,
+        "role": "helice"
+      },
+      {
+        "address": "F5E0",
+        "code": 390,
+        "x": 80,
+        "y": 212,
+        "flags9": 4,
+        "flags10": 64,
+        "palette": 6,
+        "role": "helice"
+      },
+      {
+        "address": "F600",
+        "code": 552,
+        "x": 81,
+        "y": 33,
+        "flags9": 3,
+        "flags10": 0,
+        "palette": 7,
+        "role": "outro"
+      },
+      {
+        "address": "F620",
+        "code": 390,
+        "x": 96,
+        "y": 212,
+        "flags9": 4,
+        "flags10": 64,
+        "palette": 6,
+        "role": "helice"
+      },
+      {
+        "address": "F640",
+        "code": 555,
+        "x": 99,
+        "y": 71,
+        "flags9": 3,
+        "flags10": 0,
+        "palette": 6,
+        "role": "outro"
+      },
+      {
+        "address": "F660",
+        "code": 390,
+        "x": 144,
+        "y": 212,
+        "flags9": 4,
+        "flags10": 64,
+        "palette": 6,
+        "role": "helice"
+      },
+      {
+        "address": "FE00",
+        "code": 1273,
+        "x": 120,
+        "y": 144,
+        "flags9": 4,
+        "flags10": 0,
+        "palette": 15,
+        "role": "canhao"
+      },
+      {
+        "address": "FE20",
+        "code": 1273,
+        "x": 120,
+        "y": 158,
+        "flags9": 4,
+        "flags10": 0,
+        "palette": 15,
+        "role": "canhao"
+      },
+      {
+        "address": "FE40",
+        "code": 1273,
+        "x": 120,
+        "y": 171,
+        "flags9": 4,
+        "flags10": 0,
+        "palette": 15,
+        "role": "canhao"
+      }
+    ],
+    "counts": {
+      "helice": 4,
+      "controlador": 1,
+      "canhao": 3
+    }
+  },
+  {
+    "rom": "1943h11000",
+    "model": "III",
+    "source": "F:\\mame-src\\captures\\ayako_02\\1943h11000\\fase_14\\observe",
+    "actors": [
+      {
+        "address": "F5C0",
+        "role": "helice",
+        "x": 78,
+        "y": 147,
+        "field_0b": 1,
+        "cycles": 0,
+        "code": 390
+      },
+      {
+        "address": "F600",
+        "role": "helice",
+        "x": 94,
+        "y": 147,
+        "field_0b": 1,
+        "cycles": 0,
+        "code": 390
+      },
+      {
+        "address": "F640",
+        "role": "helice",
+        "x": 110,
+        "y": 147,
+        "field_0b": 1,
+        "cycles": 0,
+        "code": 390
+      },
+      {
+        "address": "FDC0",
+        "role": "canhao",
+        "x": 134,
+        "y": 87,
+        "field_0b": 1,
+        "cycles": 26,
+        "code": 1277
+      },
+      {
+        "address": "FDE0",
+        "role": "canhao",
+        "x": 134,
+        "y": 101,
+        "field_0b": 1,
+        "cycles": 24,
+        "code": 1276
+      },
+      {
+        "address": "FE00",
+        "role": "canhao",
+        "x": 134,
+        "y": 114,
+        "field_0b": 1,
+        "cycles": 24,
+        "code": 1276
+      },
+      {
+        "address": "FE20",
+        "role": "controlador",
+        "x": 134,
+        "y": 127,
+        "field_0b": 72,
+        "cycles": 5,
+        "code": 0
+      }
+    ],
+    "linked": [
+      {
+        "address": "F5C0",
+        "code": 390,
+        "x": 78,
+        "y": 147,
+        "flags9": 4,
+        "flags10": 64,
+        "palette": 6,
+        "role": "helice"
+      },
+      {
+        "address": "F5E0",
+        "code": 559,
+        "x": 100,
+        "y": 124,
+        "flags9": 3,
+        "flags10": 0,
+        "palette": 7,
+        "role": "outro"
+      },
+      {
+        "address": "F600",
+        "code": 390,
+        "x": 94,
+        "y": 147,
+        "flags9": 4,
+        "flags10": 64,
+        "palette": 6,
+        "role": "helice"
+      },
+      {
+        "address": "F620",
+        "code": 550,
+        "x": 99,
+        "y": 4,
+        "flags9": 3,
+        "flags10": 0,
+        "palette": 6,
+        "role": "outro"
+      },
+      {
+        "address": "F640",
+        "code": 390,
+        "x": 110,
+        "y": 147,
+        "flags9": 4,
+        "flags10": 64,
+        "palette": 6,
+        "role": "helice"
+      },
+      {
+        "address": "F660",
+        "code": 550,
+        "x": 99,
+        "y": 4,
+        "flags9": 3,
+        "flags10": 0,
+        "palette": 6,
+        "role": "outro"
+      },
+      {
+        "address": "F6A0",
+        "code": 556,
+        "x": 184,
+        "y": 119,
+        "flags9": 3,
+        "flags10": 0,
+        "palette": 6,
+        "role": "outro"
+      },
+      {
+        "address": "FDC0",
+        "code": 1277,
+        "x": 134,
+        "y": 87,
+        "flags9": 4,
+        "flags10": 0,
+        "palette": 15,
+        "role": "canhao"
+      },
+      {
+        "address": "FDE0",
+        "code": 1276,
+        "x": 134,
+        "y": 101,
+        "flags9": 4,
+        "flags10": 0,
+        "palette": 15,
+        "role": "canhao"
+      },
+      {
+        "address": "FE00",
+        "code": 1276,
+        "x": 134,
+        "y": 114,
+        "flags9": 4,
+        "flags10": 0,
+        "palette": 15,
+        "role": "canhao"
+      }
+    ],
+    "counts": {
+      "helice": 3,
+      "canhao": 3,
+      "controlador": 1
+    }
+  }
+]

@@ -1,0 +1,224 @@
+[
+  {
+    "stage": 7,
+    "slot": 9,
+    "source": "F:\\mame-src\\captures\\referencias_consoles_01\\pce\\fase_07\\coleta_01\\f010500.state",
+    "forced_counter": false,
+    "before_counter": 17,
+    "initial": {
+      "slot": 9,
+      "type": 16,
+      "flags": 33,
+      "hp": 255,
+      "x": 128,
+      "y": 65398,
+      "script": 44845,
+      "attack_script": 31853,
+      "attack_reload": 31,
+      "attack_timer": 22,
+      "collision_mask": 0,
+      "collision_offsets": [
+        254,
+        2,
+        254,
+        2
+      ]
+    },
+    "transitions": [
+      {
+        "frame": 1,
+        "mask": 0,
+        "counter": 17
+      }
+    ],
+    "final": {
+      "slot": 9,
+      "type": 16,
+      "flags": 33,
+      "hp": 255,
+      "x": 128,
+      "y": 65410,
+      "script": 44845,
+      "attack_script": 31853,
+      "attack_reload": 31,
+      "attack_timer": 22,
+      "collision_mask": 0,
+      "collision_offsets": [
+        254,
+        2,
+        254,
+        2
+      ]
+    },
+    "warning": "counter forced only in this artificial branch; not a native defeat or damage test"
+  },
+  {
+    "stage": 7,
+    "slot": 9,
+    "source": "F:\\mame-src\\captures\\referencias_consoles_01\\pce\\fase_07\\coleta_01\\f010500.state",
+    "forced_counter": true,
+    "before_counter": 17,
+    "initial": {
+      "slot": 9,
+      "type": 16,
+      "flags": 33,
+      "hp": 255,
+      "x": 128,
+      "y": 65398,
+      "script": 44845,
+      "attack_script": 31853,
+      "attack_reload": 31,
+      "attack_timer": 22,
+      "collision_mask": 0,
+      "collision_offsets": [
+        254,
+        2,
+        254,
+        2
+      ]
+    },
+    "transitions": [
+      {
+        "frame": 1,
+        "mask": 0,
+        "counter": 1
+      },
+      {
+        "frame": 4,
+        "mask": 12,
+        "counter": 1
+      }
+    ],
+    "final": {
+      "slot": 9,
+      "type": 16,
+      "flags": 33,
+      "hp": 255,
+      "x": 128,
+      "y": 65410,
+      "script": 44854,
+      "attack_script": 31853,
+      "attack_reload": 31,
+      "attack_timer": 22,
+      "collision_mask": 12,
+      "collision_offsets": [
+        254,
+        2,
+        254,
+        2
+      ]
+    },
+    "warning": "counter forced only in this artificial branch; not a native defeat or damage test"
+  },
+  {
+    "stage": 12,
+    "slot": 3,
+    "source": "F:\\mame-src\\captures\\referencias_consoles_01\\pce\\fase_12\\coleta_01\\f005100.state",
+    "forced_counter": false,
+    "before_counter": 28,
+    "initial": {
+      "slot": 3,
+      "type": 16,
+      "flags": 33,
+      "hp": 255,
+      "x": 108,
+      "y": 65430,
+      "script": 44845,
+      "attack_script": 31853,
+      "attack_reload": 31,
+      "attack_timer": 30,
+      "collision_mask": 0,
+      "collision_offsets": [
+        254,
+        2,
+        254,
+        2
+      ]
+    },
+    "transitions": [
+      {
+        "frame": 1,
+        "mask": 0,
+        "counter": 28
+      }
+    ],
+    "final": {
+      "slot": 3,
+      "type": 16,
+      "flags": 33,
+      "hp": 255,
+      "x": 104,
+      "y": 65435,
+      "script": 44845,
+      "attack_script": 31853,
+      "attack_reload": 31,
+      "attack_timer": 30,
+      "collision_mask": 0,
+      "collision_offsets": [
+        254,
+        2,
+        254,
+        2
+      ]
+    },
+    "warning": "counter forced only in this artificial branch; not a native defeat or damage test"
+  },
+  {
+    "stage": 12,
+    "slot": 3,
+    "source": "F:\\mame-src\\captures\\referencias_consoles_01\\pce\\fase_12\\coleta_01\\f005100.state",
+    "forced_counter": true,
+    "before_counter": 28,
+    "initial": {
+      "slot": 3,
+      "type": 16,
+      "flags": 33,
+      "hp": 255,
+      "x": 108,
+      "y": 65430,
+      "script": 44845,
+      "attack_script": 31853,
+      "attack_reload": 31,
+      "attack_timer": 30,
+      "collision_mask": 0,
+      "collision_offsets": [
+        254,
+        2,
+        254,
+        2
+      ]
+    },
+    "transitions": [
+      {
+        "frame": 1,
+        "mask": 0,
+        "counter": 1
+      },
+      {
+        "frame": 6,
+        "mask": 12,
+        "counter": 1
+      }
+    ],
+    "final": {
+      "slot": 3,
+      "type": 16,
+      "flags": 33,
+      "hp": 255,
+      "x": 104,
+      "y": 65435,
+      "script": 44854,
+      "attack_script": 31853,
+      "attack_reload": 31,
+      "attack_timer": 30,
+      "collision_mask": 12,
+      "collision_offsets": [
+        254,
+        2,
+        254,
+        2
+      ]
+    },
+    "warning": "counter forced only in this artificial branch; not a native defeat or damage test"
+  }
+]
