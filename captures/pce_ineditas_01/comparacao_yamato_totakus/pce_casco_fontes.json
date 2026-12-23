@@ -1,0 +1,12 @@
+{
+  "normal": "fase_07/coleta_01/f012000.state",
+  "kai": "captures\\referencias_consoles_01\\pce\\fase_12\\coleta_01\\f006600.state",
+  "planar_comparison": {
+    "compared_tiles": 704,
+    "unequal_tiles": 15,
+    "equal_tiles": 689,
+    "cyclic_row_shift": 16
+  },
+  "anchor_normal": 408,
+  "anchor_kai": 24
+}

@@ -1,6 +1,16 @@
 # NES/PCE — passagem técnica de 23/12/2026
 
+## Atualização posterior: prancha tripla e 24 fases NES
+
+Armas NES, observação posterior do usuário: Shot Gun da P38 já tem **gráfico de1943Kai**; pode disparar **armas diferentes simultaneamente**, exemplo Laser1943 + Shot Gun1943 com gráficoKai. Ver seção própria em `NES_PCE_MAPA_FASES.md`. Conservar a distinção gráfico/comportamento; não assumir seleção mutuamente exclusiva no NES nem transferir valores de dano/limites do arcade sem evidência. Registro documental, nenhum novo teste.
+
+Entrega offline: `captures/pce_ineditas_01/comparacao_yamato_totakus/index.html`, `tres_navios_marcados.png`, `tres_navios_limpos.png`, `COMPARACAO.md` e `marcacoes.json`. Gerador `pce_yamato_totakus.py`. Nenhuma emulação/teste; sempre tarefa limitada sequencial. Arcade arte Kai, ROM1943h10111: 31 canhões localizados pelo scroll UPPER e RAM antiga. PCE16/27 armamentos + AF2D condicional =17/28. Vermelho F1–F4 popa omitida; amarelo1–11 diferenças PCE normal/Kai; 1/TK07 presente também no arcade. Faixa externa4pares→3, sem inventar fila individual removida. N1/N2 é diferença de disposição dianteira, sem prova de novos tipos programados. Casco PCE normal f012000, Kai f006600 com popa de f006000; âncoras medidas408/24, corrigindo estimativa414/30 da prancha anterior. Pixels2× e mar azul suprimido; dados brutos preservados.
+
+**Usuário corrigiu: 24 fases NES, não 26, e apenas parte da sequência Kai depois das16 iniciais.** [NES_PCE_MAPA_FASES.md](NES_PCE_MAPA_FASES.md) contém as oito correspondências e a lista de chefes finais. NES17–24 →Kai1,2,5,6,7,9,similar8,similar10 →1943 2,3,7,9,12,15,similar14,similar16. NES23 Ayako I/II/III; NES24 oito modelos únicos de navio. Fonte histórica do próprio usuário lida em `C:\Users\glauc\OneDrive\Imagens\Games\194x\Bosses\z-index.html`. NES fornece referência de restrições SMS/GG; PCE prioriza quatro missões inéditas, E75 melhorado e músicas. Usuário confirma AKAGI na primeira fase PCE e música não tocada no arcade na superfície da ISE; manter a distinção entre essa referência e uma futura associação medida de IDs. Sem novos testes. Notas posteriores aos commits publicados.
+
 ## Atualização: combates PCE e procura da Ayako II
+
+Correção de referência visual após a publicação: o usuário reconheceu no arcade o **TK07/número1 da prancha**, canhão grande central entre segunda bateria gigante e centro de controle. Presente na Kai, ausente na TOTAKU PCE: restauração, não invenção do port. Ele identificou quatro canhões de popa do arcade ausentes no PCE e chegou a31partes visuais, coerente com o cadastro arcade de31registros. As11 posições extras são relativas à TOTAKU reduzida do PCE; não chamar todas de inéditas frente ao arcade. Falta fechar toda a correspondência por posição. Sem nova emulação/teste; nota posterior aos commits já enviados.
 
 Pedido posterior de commit/push e prancha das TOTAKUs: gerada por `pce_totaku_prancha.py`, offline, sob o mesmo limite de CPU. Imagens `comparacao_totaku/totakus_lado_a_lado.png` e `totakus_11_extras.png`; a segunda marca 6 pequenos, 4 médios e 1 grande adicionais. É montagem do trecho disponível da BAT com todos os armamentos catalogados, não um novo quadro nem garantia de casco integral. **Commit `3c10015a`, branch `1943hybrid`, enviado com push.** Inclui apenas nossos fontes, memórias e resultados selecionados; fontes do colega, `pce_core.py` modificado por ele e coletas brutas ficaram fora. Sem novos testes.
 
@@ -232,11 +242,11 @@ O coletor tinha testado F3E6/F3E9: por isso J funcionava e U não. **Foi corrigi
 
 Seleção ocorre no write tap de 0715, no reset após a distribuição dos atributos. Não forçar o valor continuamente: isso pode bloquear avanço ou carregar textos/mapas inconsistentes.
 
-### Contagem de missões NES: questão aberta
+### Contagem de missões NES: relato corrigido para 24
 
-O usuário descreveu 26 fases e explicou os chefes múltiplos das duas últimas. Os cheats fornecidos enumeram 24, com valores iniciais pares 00–2E e dois trechos por missão; o bit baixo distingue os trechos. A ROM contém tratamento de término para **2F**, e o piloto J aceita 2F.
+O usuário corrigiu expressamente a descrição anterior de 26: são **24 fases**, com chefes múltiplos nas duas últimas, conforme a pesquisa histórica recuperada. As oito fases finais reaproveitam parte do Kai, não todas as suas fases. Ver `NES_PCE_MAPA_FASES.md`. Os cheats enumeram 24, com valores iniciais pares 00–2E e dois trechos por missão; o bit baixo distingue os trechos. A ROM contém tratamento de término para **2F**, e o piloto J aceita 2F.
 
-Antes de fixar o catálogo, conferir a sequência real de progressão, o caminho de créditos e se há trechos extras que o usuário conta separadamente. Não afirmar que já foram identificadas/capturadas 24 ou 26 fases completas. Ainda não há essa coleta.
+A divergência do relato está resolvida pela correção do autor e é compatível com os dados já lidos. A progressão completa, o caminho de créditos e todos os combates ainda não foram medidos integralmente; não afirmar que a coleta já concluiu as 24 fases.
 
 Desmontagens dos oito bancos de cada região: `captures/referencias_consoles_01/disasm_nes/`. Banco 7 mapeado em C000, demais em 8000. Ao usar unidasm, passar basepc como **hex(0x8000)** ou **hex(0xC000)**: uma string decimal nesse parâmetro foi interpretada como hexadecimal e produziu rótulos errados numa primeira tentativa, já substituída.
 
@@ -279,7 +289,7 @@ Melhor primeiro processar a coleta PCE já existente do que repetir tudo. Não l
 3. Conferir por que o piloto J chega a GAME OVER: seleção direta do trecho final, inicialização de energia, acertos letais e condição de resgate. Não generalizar energia infinita do cheat nem prendê-la em bônus/transições.
 4. Extrair PCE por seções serializadas: paletas preservadas, padrões 8x8/16x16, SAT e BAT. Fazer deduplicação sem perder referências por quadro e a identidade das paletas.
 5. Relacionar o E75 com jatos e os quatro alvos exclusivos às fases e amostras. Não inferir objetos lógicos só pelo número de peças SAT.
-6. Completar coleta NES U/J por missão/trecho, com os chefes múltiplos finais individualizados e a contagem de fases resolvida pela execução.
+6. Completar coleta NES U/J por missão/trecho, com os chefes múltiplos finais individualizados, usando o catálogo corrigido de 24 fases em `NES_PCE_MAPA_FASES.md`.
 7. Só depois importar dados no port Sega, em demos de gráfico separadas das de áudio, conforme decisões do usuário.
 
 O pacote atual é uma base de oráculo e coleta. Não foi concluído um catálogo de todos os movimentos, tiros, inimigos, HP ou mapas dos três jogos de console.

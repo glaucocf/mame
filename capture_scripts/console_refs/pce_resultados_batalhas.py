@@ -129,6 +129,14 @@ As quatro entradas foram validadas em cópias de estado, sob limite de CPU. O co
 
 ## Fontes, limites e continuação
 
+### Identificações visuais posteriores fornecidas pelo usuário
+
+O usuário localizou no arcade o canhão grande entre a segunda bateria gigante e o centro de controle. Ele corresponde à posição **TK07** do catálogo PCE, **número 1** na prancha, deslocamento relativo X=0/Y=-40. Existe na TOTAKU KAI e foi omitido na TOTAKU normal do PCE. Sua presença no arcade foi identificada visualmente pelo usuário, sem nova execução desta frente.
+
+O usuário também identificou quatro canhões na popa do arcade ausentes no PCE. A contagem visual dele chegou a31 após encontrar o canhão central, compatível com os31 registros de partes do cadastro arcade existente. A associação completa, posição por posição, entre esses registros e o PCE ainda precisa ser fechada; contagens brutas de registros não substituem essa associação.
+
+**As11 posições adicionais publicadas são adicionais em relação à TOTAKU reduzida do PCE. Não foram classificadas como11 armamentos inéditos em relação à YAMATO do arcade.** O TK07 já é um exemplo identificado de restauração. A hipótese sobre o par ao lado da segunda bateria deve ser conferida no confronto completo, separando omissões do port e possíveis adições.
+
 - `validacao_batalhas.json`: invariantes conferidas desta entrega.
 - `navios_lab/relacoes`: partes, posições, cores e pranchas dos navios.
 - `navios_lab/porta_central`: controle e teste artificial do contador de vulnerabilidade.

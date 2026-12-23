@@ -1,5 +1,11 @@
 # Retomada PCE — caderno de evidências em curso
 
+## Comparação tripla posterior, sem novos testes
+
+`captures/pce_ineditas_01/comparacao_yamato_totakus/` contém `index.html`, duas pranchas, fontes/posições e `COMPARACAO.md`. Script offline `pce_yamato_totakus.py`: amostras antigas de RAM arcade localizam31armamentos; F1–F4 são os quatro da popa; 1/TK07 encontra equivalente arcade. Proa PCE recuperada dos estados7/f012000 e12/f006600, popaKai de12/f006000; registro por Y+BYR=408/24, seis pixels diferente da estimativa anterior414/30. Faixa externa4pares arcade/3Kai sem associação individual de uma fila omitida. N1/N2 identifica diferença de disposição, não prova novos tipos de entidades. PCE17/28 inclui AF2D não desenhado:16/27armamentos. Nenhum jogo/teste executado. Gerador sob tarefa_limitada, sequencial.
+
+**Correção do usuário: NES24fases, não26; segunda parte é seleção parcial do Kai.** Tabela e pesquisa histórica em [NES_PCE_MAPA_FASES.md](NES_PCE_MAPA_FASES.md). Também registradas AKAGI na fase1PCE e música não tocada do arcade na superfície da ISE, como referência fornecida pelo usuário, sem nova medição de áudio.
+
 Atualização de trabalho em 23/12/2026. Esta nota complementa as duas memórias e deve ser lida antes de continuar. Usuário ampliou o pedido: comparar TOTAKU/TOTAKU KAI; Ayako I/III PCE contra arcade; procurar Ayako II funcional/escondida e colher HP/canhões/ataques. **Uma tarefa por vez, sempre `tarefa_limitada.py`, nominal 2,08% CPU total/um núcleo/prioridade ociosa.** Nunca lançar lotes paralelos. Trabalho só F. Originais E e capturas antigas preservados.
 
 ## Resultados consolidados desta etapa

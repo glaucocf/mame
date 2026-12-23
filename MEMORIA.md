@@ -1,6 +1,16 @@
 # Memória de trabalho — 1943 híbrido, arcade, NES e PC Engine
 
+## Atualização posterior: três navios e correção das fases NES
+
+Observação adicional do usuário sobre armas NES: **Shot Gun da P38 com gráfico do Kai, mas identificada como Shot Gun de 1943; disparos simultâneos de armas diferentes**, exemplo Laser1943 + Shot Gun1943 com arteKai. Registrado em `capture_scripts/console_refs/NES_PCE_MAPA_FASES.md`. Não presumir seleção exclusiva de arma no NES, nem deduzir HP/dano/cadência/limites apenas da aparência. Informação fornecida pelo usuário, sem novos testes.
+
+Prancha nova: [YAMATO, TOTAKU e TOTAKU KAI](captures/pce_ineditas_01/comparacao_yamato_totakus/index.html), PNGs marcados/limpos e fontes na mesma pasta. **Somente material existente, nenhum emulador ou teste novo**, uma tarefa limitada por vez. Arcade com arte Kai (`1943h10111`), 31 armamentos. PCE 16/27 armamentos + alvo AF2D = 17/28 registros. F1–F4 marcam os quatro canhões da popa omitidos; amarelo 1–11 compara as duas TOTAKUs; 1 é TK07 e aparece também no arcade. Faixa externa tem quatro pares no arcade e três na KAI; a fila equivalente omitida continua incerta. N1/N2 marcam o par entre baterias dianteiras no PCE, diferença de disposição sem prova de entidade inédita. Proa PCE recuperada de estados antigos, popa KAI completada de outro; registro medido do casco 408/24 substitui a estimativa anterior 414/30.
+
+**Correção expressa do usuário: NES tem 24 fases, não 26; não cobre toda a campanha Kai depois das primeiras 16.** Pesquisa histórica recuperada em `C:\Users\glauc\OneDrive\Imagens\Games\194x\Bosses\z-index.html`, lida sem alterar os originais. Tabela completa e objetivos: [NES_PCE_MAPA_FASES.md](capture_scripts/console_refs/NES_PCE_MAPA_FASES.md). NES17–24 → Kai1,2,5,6,7,9,similar8,similar10; →1943 2,3,7,9,12,15,similar14,similar16. NES23 reúne Ayako I/II/III; NES24 reúne oito modelos de navio em série. NES é referência de limitações para SMS/GG; PCE prioritário pelo conteúdo inédito. Usuário identifica AKAGI na primeira fase PCE, substituindo KAGA, e a música não tocada do arcade na batalha de superfície da ISE; associação exata de IDs de áudio ainda pendente. Estas notas são posteriores aos commits publicados.
+
 ## Continuação concluída — navios e Ayakoes PCE
+
+Identificação posterior do usuário: o canhão grande central **TK07/número1 da prancha**, entre a segunda bateria gigante e o centro de controle, existe no arcade; foi omitido na TOTAKU PCE e restaurado na Kai. Ele encontrou também quatro canhões da popa do arcade ausentes no PCE e fechou a contagem visual em31, compatível com o cadastro de31registros arcade. **As11 adições da prancha são em relação à TOTAKU reduzida do PCE, não11 inovações frente ao arcade.** A correspondência completa de posições ainda está em aberto. Anotação posterior aos commits de publicação, sem nova captura/teste.
 
 Pranchas acrescentadas a pedido do usuário: `captures/pce_ineditas_01/comparacao_totaku/totakus_lado_a_lado.png` e `totakus_11_extras.png`, com as 11 peças extras numeradas. Reconstrução a partir da BAT e metasprites existentes; nenhum novo teste/emulação. O trecho de casco disponível não deve ser descrito como uma captura integral nativa. **Publicado no commit `3c10015a`, branch `1943hybrid`, com push concluído.** Foram enviados apenas nossos fontes, memórias e resultados selecionados; os experimentos do colega, a alteração dele em `pce_core.py` e as coletas brutas ficam fora.
 
@@ -87,7 +97,7 @@ Commit e push feitos: **`0b34d673`**, branch `1943hybrid`, remoto `https://githu
 - PCE: `E:\Users\glauc\Emulador\PCE\HuCard\1943_Kai_(J).pce`.
 - NES: `E:\Users\glauc\Emulador\NES\Roms\1943 (U).nes` e `1943 (J).nes`.
 - O usuário informou extras no PCE: E75 com jatos sob as asas e tiros diferentes; SUIJO YOSAI, AYAKO KAI, SENTO RESSHA e TOTAKU KAI. Incluir essas identidades no catálogo, não apenas os equivalentes do arcade.
-- O usuário informou 16 fases mais 10 extras no NES, com as três Ayakoes na penúltima e os navios únicos na última. **Há divergência a investigar:** os cheats locais enumeram 24 missões, e o código tem término especial para índice 0x2F. Ainda não encerrar a questão com base somente no relato ou nos rótulos de cheats.
+- O usuário corrigiu o relato anterior: **24 fases NES, 16 iniciais + 8**, com reaproveitamento parcial de Kai e chefes em série nas duas últimas. Ver `capture_scripts/console_refs/NES_PCE_MAPA_FASES.md`. A correção é compatível com os cheats de 24 missões e o término especial em 0x2F; não confundir isso com uma campanha inteira já concluída na coleta.
 
 ## Migração para F
 

@@ -1,0 +1,591 @@
+[
+  {
+    "index": 1,
+    "hp": 4,
+    "ref": "5AE3",
+    "address": "FDC0",
+    "code": "448",
+    "frame": 205979,
+    "source_frame": 206247,
+    "world": 32042,
+    "lateral": 168,
+    "sample_actor": {
+      "index": 1,
+      "address": "FDC0",
+      "code": "44C",
+      "sx": 120,
+      "sy": 168,
+      "bytes": "4c8fa87803000000110600040707000118060016000018270000ff00e35a88ae"
+    }
+  },
+  {
+    "index": 2,
+    "hp": 4,
+    "ref": "5AE3",
+    "address": "FDE0",
+    "code": "448",
+    "frame": 205981,
+    "source_frame": 206249,
+    "world": 32043,
+    "lateral": 103,
+    "sample_actor": {
+      "index": 2,
+      "address": "FDE0",
+      "code": "44C",
+      "sx": 120,
+      "sy": 103,
+      "bytes": "4c8f677803000000110600040707000218040014000018270000ff00e35a88ae"
+    }
+  },
+  {
+    "index": 3,
+    "hp": 4,
+    "ref": "5AE3",
+    "address": "FE00",
+    "code": "448",
+    "frame": 206003,
+    "source_frame": 206271,
+    "world": 32054,
+    "lateral": 174,
+    "sample_actor": {
+      "index": 3,
+      "address": "FE00",
+      "code": "44C",
+      "sx": 120,
+      "sy": 174,
+      "bytes": "4c8fae7803000000110600040707000318060016000018270000ff00e35a88ae"
+    }
+  },
+  {
+    "index": 4,
+    "hp": 4,
+    "ref": "5AE3",
+    "address": "FE20",
+    "code": "448",
+    "frame": 206005,
+    "source_frame": 206273,
+    "world": 32055,
+    "lateral": 96,
+    "sample_actor": {
+      "index": 4,
+      "address": "FE20",
+      "code": "44C",
+      "sx": 120,
+      "sy": 96,
+      "bytes": "4c8f607803000000110600040707000418040014000018270000ff00e35a88ae"
+    }
+  },
+  {
+    "index": 5,
+    "hp": 20,
+    "ref": "5F39",
+    "address": "FAC0",
+    "code": "5D6",
+    "frame": 206097,
+    "source_frame": 206399,
+    "world": 32118,
+    "lateral": 127,
+    "sample_actor": {
+      "index": 5,
+      "address": "FAC0",
+      "code": "5E0",
+      "sx": 120,
+      "sy": 98,
+      "bytes": "e0af627807000000210660140a0a00050202000000001867ff00ff00395fe586"
+    }
+  },
+  {
+    "index": 6,
+    "hp": 13,
+    "ref": "5F39",
+    "address": "FB40",
+    "code": "5A0",
+    "frame": 206169,
+    "source_frame": 206540,
+    "world": 32155,
+    "lateral": 128,
+    "sample_actor": {
+      "index": 6,
+      "address": "FB40",
+      "code": "5B0",
+      "sx": 118,
+      "sy": 100,
+      "bytes": "b0af6476040000002106600d0a0a0006180900000000185f00000000395fae85"
+    }
+  },
+  {
+    "index": 7,
+    "hp": 4,
+    "ref": "5AE3",
+    "address": "FE40",
+    "code": "448",
+    "frame": 206195,
+    "source_frame": 206520,
+    "world": 32151,
+    "lateral": 165,
+    "sample_actor": {
+      "index": 7,
+      "address": "FE40",
+      "code": "44C",
+      "sx": 124,
+      "sy": 127,
+      "bytes": "4c8f7f7c020000001106000407070007180b01160000182700000000e35a88ae"
+    }
+  },
+  {
+    "index": 8,
+    "hp": 4,
+    "ref": "5AE3",
+    "address": "FE60",
+    "code": "448",
+    "frame": 206197,
+    "source_frame": 206520,
+    "world": 32152,
+    "lateral": 106,
+    "sample_actor": {
+      "index": 8,
+      "address": "FE60",
+      "code": "44A",
+      "sx": 125,
+      "sy": 68,
+      "bytes": "4a8f447d040000001106000407070008140000140000152700000000e35a74ae"
+    }
+  },
+  {
+    "index": 9,
+    "hp": 4,
+    "ref": "5AE3",
+    "address": "FE80",
+    "code": "448",
+    "frame": 206235,
+    "source_frame": 206563,
+    "world": 32170,
+    "lateral": 153,
+    "sample_actor": {
+      "index": 9,
+      "address": "FE80",
+      "code": "44C",
+      "sx": 122,
+      "sy": 136,
+      "bytes": "4c8f887a07000000110600040707000918090016000018270100ff00e35a88ae"
+    }
+  },
+  {
+    "index": 10,
+    "hp": 4,
+    "ref": "5AE3",
+    "address": "FEA0",
+    "code": "448",
+    "frame": 206237,
+    "source_frame": 206563,
+    "world": 32171,
+    "lateral": 120,
+    "sample_actor": {
+      "index": 10,
+      "address": "FEA0",
+      "code": "44B",
+      "sx": 123,
+      "sy": 103,
+      "bytes": "4b8f677b01000000110600040707000a160b0116000017270100ff00e35a7eae"
+    }
+  },
+  {
+    "index": 11,
+    "hp": 4,
+    "ref": "5AE3",
+    "address": "FEC0",
+    "code": "448",
+    "frame": 206255,
+    "source_frame": 206580,
+    "world": 32181,
+    "lateral": 170,
+    "sample_actor": {
+      "index": 11,
+      "address": "FEC0",
+      "code": "44C",
+      "sx": 124,
+      "sy": 162,
+      "bytes": "4c8fa27c02000000110600040707000b180c02180000182700000000e35a88ae"
+    }
+  },
+  {
+    "index": 12,
+    "hp": 4,
+    "ref": "5AE3",
+    "address": "FEE0",
+    "code": "448",
+    "frame": 206257,
+    "source_frame": 206580,
+    "world": 32182,
+    "lateral": 101,
+    "sample_actor": {
+      "index": 12,
+      "address": "FEE0",
+      "code": "44B",
+      "sx": 125,
+      "sy": 93,
+      "bytes": "4b8f5d7d04000000110600040707000c160900140000172700000000e35a7eae"
+    }
+  },
+  {
+    "index": 13,
+    "hp": 8,
+    "ref": "5F39",
+    "address": "FBC0",
+    "code": "560",
+    "frame": 206259,
+    "source_frame": 206620,
+    "world": 32200,
+    "lateral": 154,
+    "sample_actor": {
+      "index": 13,
+      "address": "FBC0",
+      "code": "570",
+      "sx": 123,
+      "sy": 166,
+      "bytes": "70afa67b06000000210660080a0a000d180600000000185700000000395f4784"
+    }
+  },
+  {
+    "index": 14,
+    "hp": 8,
+    "ref": "5F39",
+    "address": "FC40",
+    "code": "560",
+    "frame": 206261,
+    "source_frame": 206620,
+    "world": 32201,
+    "lateral": 101,
+    "sample_actor": {
+      "index": 14,
+      "address": "FC40",
+      "code": "566",
+      "sx": 124,
+      "sy": 113,
+      "bytes": "66af717c00000000210660080a0a000e160400000000175700000000395f3d84"
+    }
+  },
+  {
+    "index": 15,
+    "hp": 8,
+    "ref": "5AE3",
+    "address": "FF00",
+    "code": "488",
+    "frame": 206273,
+    "source_frame": 206603,
+    "world": 32189,
+    "lateral": 179,
+    "sample_actor": {
+      "index": 15,
+      "address": "FF00",
+      "code": "48C",
+      "sx": 121,
+      "sy": 182,
+      "bytes": "8c8fb67901000000110600080707000f180b0018000018470100ff00e35a0bb6"
+    }
+  },
+  {
+    "index": 16,
+    "hp": 8,
+    "ref": "5AE3",
+    "address": "FF20",
+    "code": "488",
+    "frame": 206275,
+    "source_frame": 206603,
+    "world": 32190,
+    "lateral": 93,
+    "sample_actor": {
+      "index": 16,
+      "address": "FF20",
+      "code": "48C",
+      "sx": 122,
+      "sy": 96,
+      "bytes": "8c8f607a03000000110600080707001018090012000018470100ff00e35a0bb6"
+    }
+  },
+  {
+    "index": 17,
+    "hp": 8,
+    "ref": "5F39",
+    "address": "FCC0",
+    "code": "560",
+    "frame": 206301,
+    "source_frame": 206725,
+    "world": 32220,
+    "lateral": 153,
+    "sample_actor": {
+      "index": 17,
+      "address": "FCC0",
+      "code": "570",
+      "sx": 123,
+      "sy": 185,
+      "bytes": "70afb97b07000000210660080a0a00111804000000001857ff00ff00395f4784"
+    }
+  },
+  {
+    "index": 18,
+    "hp": 8,
+    "ref": "5F39",
+    "address": "FD40",
+    "code": "560",
+    "frame": 206303,
+    "source_frame": 206737,
+    "world": 32221,
+    "lateral": 100,
+    "sample_actor": {
+      "index": 18,
+      "address": "FD40",
+      "code": "570",
+      "sx": 118,
+      "sy": 126,
+      "bytes": "70af7e7605000000210660080a0a00121806000000001857ff00ff00395f4784"
+    }
+  },
+  {
+    "index": 19,
+    "hp": 8,
+    "ref": "5AE3",
+    "address": "FF40",
+    "code": "488",
+    "frame": 206305,
+    "source_frame": 206640,
+    "world": 32206,
+    "lateral": 178,
+    "sample_actor": {
+      "index": 19,
+      "address": "FF40",
+      "code": "48C",
+      "sx": 119,
+      "sy": 200,
+      "bytes": "8c8fc877000000001106000807070013180a00180000184700000000e35a0bb6"
+    }
+  },
+  {
+    "index": 20,
+    "hp": 8,
+    "ref": "5AE3",
+    "address": "FF60",
+    "code": "488",
+    "frame": 206307,
+    "source_frame": 206640,
+    "world": 32207,
+    "lateral": 92,
+    "sample_actor": {
+      "index": 20,
+      "address": "FF60",
+      "code": "48C",
+      "sx": 120,
+      "sy": 114,
+      "bytes": "8c8f7278020000001106000807070014180800130000184700000000e35a0bb6"
+    }
+  },
+  {
+    "index": 21,
+    "hp": 8,
+    "ref": "5AE3",
+    "address": "FF80",
+    "code": "488",
+    "frame": 206331,
+    "source_frame": 206725,
+    "world": 32218,
+    "lateral": 177,
+    "sample_actor": {
+      "index": 21,
+      "address": "FF80",
+      "code": "48C",
+      "sx": 121,
+      "sy": 209,
+      "bytes": "8c8fd1790100000011060008070700151819001a00001847ff00ff00e35a0bb6"
+    }
+  },
+  {
+    "index": 22,
+    "hp": 8,
+    "ref": "5AE3",
+    "address": "FFA0",
+    "code": "488",
+    "frame": 206333,
+    "source_frame": 206725,
+    "world": 32219,
+    "lateral": 91,
+    "sample_actor": {
+      "index": 22,
+      "address": "FFA0",
+      "code": "48C",
+      "sx": 122,
+      "sy": 123,
+      "bytes": "8c8f7b7a0300000011060008070700161817001a00001847ff00ff00e35a0bb6"
+    }
+  },
+  {
+    "index": 23,
+    "hp": 8,
+    "ref": "5F39",
+    "address": "FA40",
+    "code": "560",
+    "frame": 206335,
+    "source_frame": 206765,
+    "world": 32237,
+    "lateral": 153,
+    "sample_actor": {
+      "index": 23,
+      "address": "FA40",
+      "code": "570",
+      "sx": 120,
+      "sy": 165,
+      "bytes": "70afa57801000000210660080a0a00171805000000001857ff00ff00395f4784"
+    }
+  },
+  {
+    "index": 24,
+    "hp": 8,
+    "ref": "5F39",
+    "address": "F9C0",
+    "code": "560",
+    "frame": 206337,
+    "source_frame": 206765,
+    "world": 32238,
+    "lateral": 100,
+    "sample_actor": {
+      "index": 24,
+      "address": "F9C0",
+      "code": "570",
+      "sx": 121,
+      "sy": 112,
+      "bytes": "70af707903000000210660080a0a00181801000000001857ff00ff00395f4784"
+    }
+  },
+  {
+    "index": 25,
+    "hp": 8,
+    "ref": "5AE3",
+    "address": "FFC0",
+    "code": "488",
+    "frame": 206361,
+    "source_frame": 206760,
+    "world": 32234,
+    "lateral": 177,
+    "sample_actor": {
+      "index": 25,
+      "address": "FFC0",
+      "code": "48C",
+      "sx": 119,
+      "sy": 191,
+      "bytes": "8c8fbf770000000011060008070700191817001a0000184700000000e35a0bb6"
+    }
+  },
+  {
+    "index": 26,
+    "hp": 8,
+    "ref": "5AE3",
+    "address": "F780",
+    "code": "488",
+    "frame": 206363,
+    "source_frame": 206760,
+    "world": 32235,
+    "lateral": 91,
+    "sample_actor": {
+      "index": 26,
+      "address": "F780",
+      "code": "48C",
+      "sx": 120,
+      "sy": 105,
+      "bytes": "8c8f697802000000110600080707001a181600190000184700000000e35a0bb6"
+    }
+  },
+  {
+    "index": 27,
+    "hp": 4,
+    "ref": "5AE3",
+    "address": "F760",
+    "code": "448",
+    "frame": 206387,
+    "source_frame": 206780,
+    "world": 32247,
+    "lateral": 164,
+    "sample_actor": {
+      "index": 27,
+      "address": "F760",
+      "code": "44C",
+      "sx": 122,
+      "sy": 168,
+      "bytes": "4c8fa87a06000000110600040707001b180200160000182700000000e35a88ae"
+    }
+  },
+  {
+    "index": 28,
+    "hp": 4,
+    "ref": "5AE3",
+    "address": "F6E0",
+    "code": "448",
+    "frame": 206389,
+    "source_frame": 206780,
+    "world": 32248,
+    "lateral": 105,
+    "sample_actor": {
+      "index": 28,
+      "address": "F6E0",
+      "code": "44C",
+      "sx": 123,
+      "sy": 109,
+      "bytes": "4c8f6d7b00000000110600040707001c180100160000182700000000e35a88ae"
+    }
+  },
+  {
+    "index": 29,
+    "hp": 13,
+    "ref": "5F39",
+    "address": "F940",
+    "code": "5A0",
+    "frame": 206425,
+    "source_frame": 206860,
+    "world": 32283,
+    "lateral": 127,
+    "sample_actor": {
+      "index": 29,
+      "address": "F940",
+      "code": "5B0",
+      "sx": 118,
+      "sy": 91,
+      "bytes": "b0af5b76040000002106600d0a0a001d180100000000185f00000000395fae85"
+    }
+  },
+  {
+    "index": 30,
+    "hp": 20,
+    "ref": "5F39",
+    "address": "F8C0",
+    "code": "5D6",
+    "frame": 206563,
+    "source_frame": 206900,
+    "world": 32320,
+    "lateral": 129,
+    "sample_actor": {
+      "index": 30,
+      "address": "F8C0",
+      "code": "5E0",
+      "sx": 143,
+      "sy": 73,
+      "bytes": "e0af498f02000000210660140a0a001e020400000000146700000000395fe586"
+    }
+  },
+  {
+    "index": 31,
+    "hp": 20,
+    "ref": "5F39",
+    "address": "F840",
+    "code": "5D6",
+    "frame": 206725,
+    "source_frame": 206900,
+    "world": 32369,
+    "lateral": 127,
+    "sample_actor": {
+      "index": 31,
+      "address": "F840",
+      "code": "5D6",
+      "sx": 192,
+      "sy": 71,
+      "bytes": "d6af47c004000000210660140a0a001f010500000000116700000000395fdb86"
+    }
+  }
+]

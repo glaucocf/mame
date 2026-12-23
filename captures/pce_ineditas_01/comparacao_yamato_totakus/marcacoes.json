@@ -1,0 +1,319 @@
+{
+  "mode": "offline only, no emulator or new tests",
+  "arcade_rom": "1943h10111",
+  "arcade_trace": "F:\\mame-src\\captures\\1943h10111\\catalogacao_01\\ram.zlib",
+  "arcade_world_interval": [
+    31968,
+    32512
+  ],
+  "pce_body_sources": {
+    "normal": "fase_07/coleta_01/f012000.state",
+    "kai": "captures\\referencias_consoles_01\\pce\\fase_12\\coleta_01\\f006600.state",
+    "planar_comparison": {
+      "compared_tiles": 704,
+      "unequal_tiles": 15,
+      "equal_tiles": 689,
+      "cyclic_row_shift": 16
+    },
+    "anchor_normal": 408,
+    "anchor_kai": 24
+  },
+  "pce_stern_kai": "fase_12/coleta_01/f006000.state; reconstruction rows >=480",
+  "pce_weapon_sources": [
+    "F:\\mame-src\\captures\\referencias_consoles_01\\pce\\fase_07\\coleta_01\\f010500.state",
+    "F:\\mame-src\\captures\\referencias_consoles_01\\pce\\fase_12\\coleta_01\\f005100.state"
+  ],
+  "markers": [
+    {
+      "column": 0,
+      "label": "F1",
+      "x": 128,
+      "y": 462,
+      "empty": false
+    },
+    {
+      "column": 0,
+      "label": "F2",
+      "x": 63,
+      "y": 461,
+      "empty": false
+    },
+    {
+      "column": 0,
+      "label": "F3",
+      "x": 134,
+      "y": 450,
+      "empty": false
+    },
+    {
+      "column": 0,
+      "label": "F4",
+      "x": 56,
+      "y": 449,
+      "empty": false
+    },
+    {
+      "column": 0,
+      "label": "1",
+      "x": 95,
+      "y": 229,
+      "empty": false
+    },
+    {
+      "column": 1,
+      "label": "1",
+      "x": 88.0,
+      "y": 263.0,
+      "empty": true
+    },
+    {
+      "column": 2,
+      "label": "1",
+      "x": 88.0,
+      "y": 263.0,
+      "empty": false
+    },
+    {
+      "column": 1,
+      "label": "2",
+      "x": 64.0,
+      "y": 278.0,
+      "empty": true
+    },
+    {
+      "column": 2,
+      "label": "2",
+      "x": 64.0,
+      "y": 278.0,
+      "empty": false
+    },
+    {
+      "column": 1,
+      "label": "3",
+      "x": 112.0,
+      "y": 278.0,
+      "empty": true
+    },
+    {
+      "column": 2,
+      "label": "3",
+      "x": 112.0,
+      "y": 278.0,
+      "empty": false
+    },
+    {
+      "column": 1,
+      "label": "4",
+      "x": 48.0,
+      "y": 279.0,
+      "empty": true
+    },
+    {
+      "column": 2,
+      "label": "4",
+      "x": 48.0,
+      "y": 279.0,
+      "empty": false
+    },
+    {
+      "column": 1,
+      "label": "5",
+      "x": 128.0,
+      "y": 279.0,
+      "empty": true
+    },
+    {
+      "column": 2,
+      "label": "5",
+      "x": 128.0,
+      "y": 279.0,
+      "empty": false
+    },
+    {
+      "column": 1,
+      "label": "6",
+      "x": 64.0,
+      "y": 294.0,
+      "empty": true
+    },
+    {
+      "column": 2,
+      "label": "6",
+      "x": 64.0,
+      "y": 294.0,
+      "empty": false
+    },
+    {
+      "column": 1,
+      "label": "7",
+      "x": 112.0,
+      "y": 294.0,
+      "empty": true
+    },
+    {
+      "column": 2,
+      "label": "7",
+      "x": 112.0,
+      "y": 294.0,
+      "empty": false
+    },
+    {
+      "column": 1,
+      "label": "8",
+      "x": 48.0,
+      "y": 295.0,
+      "empty": true
+    },
+    {
+      "column": 2,
+      "label": "8",
+      "x": 48.0,
+      "y": 295.0,
+      "empty": false
+    },
+    {
+      "column": 1,
+      "label": "9",
+      "x": 128.0,
+      "y": 295.0,
+      "empty": true
+    },
+    {
+      "column": 2,
+      "label": "9",
+      "x": 128.0,
+      "y": 295.0,
+      "empty": false
+    },
+    {
+      "column": 1,
+      "label": "10",
+      "x": 48.0,
+      "y": 311.0,
+      "empty": true
+    },
+    {
+      "column": 2,
+      "label": "10",
+      "x": 48.0,
+      "y": 311.0,
+      "empty": false
+    },
+    {
+      "column": 1,
+      "label": "11",
+      "x": 128.0,
+      "y": 311.0,
+      "empty": true
+    },
+    {
+      "column": 2,
+      "label": "11",
+      "x": 128.0,
+      "y": 311.0,
+      "empty": false
+    },
+    {
+      "column": 1,
+      "label": "N1",
+      "x": 62.0,
+      "y": 221.0,
+      "empty": false
+    },
+    {
+      "column": 1,
+      "label": "N2",
+      "x": 112.0,
+      "y": 221.0,
+      "empty": false
+    },
+    {
+      "column": 2,
+      "label": "N1",
+      "x": 64.0,
+      "y": 221.0,
+      "empty": false
+    },
+    {
+      "column": 2,
+      "label": "N2",
+      "x": 112.0,
+      "y": 221.0,
+      "empty": false
+    }
+  ],
+  "extra_positions": [
+    {
+      "number": 1,
+      "family": "canhao_grande",
+      "dx": 0,
+      "dy": -40
+    },
+    {
+      "number": 2,
+      "family": "canhao_medio",
+      "dx": -24,
+      "dy": -24
+    },
+    {
+      "number": 3,
+      "family": "canhao_medio",
+      "dx": 24,
+      "dy": -24
+    },
+    {
+      "number": 4,
+      "family": "canhao_pequeno",
+      "dx": -40,
+      "dy": -23
+    },
+    {
+      "number": 5,
+      "family": "canhao_pequeno",
+      "dx": 40,
+      "dy": -23
+    },
+    {
+      "number": 6,
+      "family": "canhao_medio",
+      "dx": -24,
+      "dy": -8
+    },
+    {
+      "number": 7,
+      "family": "canhao_medio",
+      "dx": 24,
+      "dy": -8
+    },
+    {
+      "number": 8,
+      "family": "canhao_pequeno",
+      "dx": -40,
+      "dy": -7
+    },
+    {
+      "number": 9,
+      "family": "canhao_pequeno",
+      "dx": 40,
+      "dy": -7
+    },
+    {
+      "number": 10,
+      "family": "canhao_pequeno",
+      "dx": -40,
+      "dy": 9
+    },
+    {
+      "number": 11,
+      "family": "canhao_pequeno",
+      "dx": 40,
+      "dy": 9
+    }
+  ],
+  "limits": [
+    "lateral arcade rows 4 vs KAI 3; individual correspondence unresolved",
+    "N1/N2 denote a different layout, not proof of newly programmed entity types",
+    "different barrel orientations combined from native existing states",
+    "blue sea colors replaced by uniform navy; hull/weapon colors retained"
+  ]
+}

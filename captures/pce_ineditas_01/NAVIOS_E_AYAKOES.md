@@ -77,6 +77,14 @@ As quatro entradas foram validadas em cópias de estado, sob limite de CPU. O co
 
 ## Fontes, limites e continuação
 
+### Identificações visuais posteriores fornecidas pelo usuário
+
+O usuário localizou no arcade o canhão grande entre a segunda bateria gigante e o centro de controle. Ele corresponde à posição **TK07** do catálogo PCE, **número 1** na prancha, deslocamento relativo X=0/Y=-40. Existe na TOTAKU KAI e foi omitido na TOTAKU normal do PCE. Sua presença no arcade foi identificada visualmente pelo usuário, sem nova execução desta frente.
+
+O usuário também identificou quatro canhões na popa do arcade ausentes no PCE. A contagem visual dele chegou a31 após encontrar o canhão central, compatível com os31 registros de partes do cadastro arcade existente. A associação completa, posição por posição, entre esses registros e o PCE ainda precisa ser fechada; contagens brutas de registros não substituem essa associação.
+
+**As11 posições adicionais publicadas são adicionais em relação à TOTAKU reduzida do PCE. Não foram classificadas como11 armamentos inéditos em relação à YAMATO do arcade.** O TK07 já é um exemplo identificado de restauração. A hipótese sobre o par ao lado da segunda bateria deve ser conferida no confronto completo, separando omissões do port e possíveis adições.
+
 - `validacao_batalhas.json`: invariantes conferidas desta entrega.
 - `navios_lab/relacoes`: partes, posições, cores e pranchas dos navios.
 - `navios_lab/porta_central`: controle e teste artificial do contador de vulnerabilidade.
@@ -89,5 +97,7 @@ A fortaleza e o trem permanecem catalogados como conteúdo próprio do PCE, sem 
 
 
 ## TOTAKUs lado a lado, com as posições de armamento
+
+**Comparação mais recente:** [YAMATO arcade, TOTAKU e TOTAKU KAI lado a lado](comparacao_yamato_totakus/index.html), com [prancha marcada](comparacao_yamato_totakus/tres_navios_marcados.png), [limpa](comparacao_yamato_totakus/tres_navios_limpos.png) e [notas/fontes](comparacao_yamato_totakus/COMPARACAO.md). Aproveita outros estados antigos para completar a proa PCE e a popa KAI. Marca os quatro canhões da popa, as11 diferenças entre as TOTAKUs e o par dianteiro PCE. A faixa lateral4pares→3permanece indicada como grupo, sem inventar a identidade de uma fila removida. Nenhuma nova execução dos jogos. As contagens PCE17/28incluem o alvo AF2D: são16/27armamentos, enquanto o cadastro arcade reúne31armamentos.
 
 Veja [comparação limpa](comparacao_totaku/totakus_lado_a_lado.png) e [11 posições extras marcadas](comparacao_totaku/totakus_11_extras.png). As peças adicionais têm gráficos visíveis: 6 canhões pequenos, 4 médios e 1 grande. A prancha combina o trecho do casco conservado na BAT com os sprites dos armamentos, incluindo todas as posições catalogadas, mesmo as que estavam fora da tela. É uma reconstrução dos dados já coletados, não um novo quadro de jogo nem uma prova de que toda a extremidade do casco está conservada nessa BAT. Os números amarelos correspondem às posições em `comparacao_totaku/prancha_fontes.json`.
