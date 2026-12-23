@@ -9,6 +9,18 @@ def decorate(row,rom):
     row['funcao_na_engine']='A confirmar: pode ser inimigo, componente, destroco ou efeito'
     row['evidencia_funcao']='Triagem pela aparencia dos graficos; nao comprova funcao'
     key=(str(row['banco']),row['modelo_ROM'],row['referencia_1C'])
+    ayako={
+        ('1943h10111','0','BC95','5A59'):('Ayako I/II/III - canhao','Canhao: emite projeteis; sem colisao direta propria'),
+        ('1943h10111','4','81C6','5A59'):('Ayako I/II/III - helice visual','Helice sem disparo; dano da regiao registrado no controlador compartilhado'),
+        ('1943h10111','0','AA74','ABA5'):('Ayako I/II/III - controlador','Controlador de dano e ataque: 64 HP por ciclo; 3/4/5 ciclos; duas caixas alternadas; sequencia por quadro registrada'),
+        ('1943h11000','0','BD98','5B6A'):('Ayako I/II/III - canhao','Canhao: emite projeteis; sem colisao direta propria'),
+        ('1943h11000','4','81C6','5B6A'):('Ayako I/II/III - helice visual','Helice sem disparo; dano da regiao registrado no controlador compartilhado'),
+        ('1943h11000','0','AB3D','AC71'):('Ayako I/II/III - controlador','Controlador de dano e ataque: 72 HP por ciclo; 3/4/5 ciclos; duas caixas alternadas; sequencia por quadro registrada'),
+    }.get((rom,*key))
+    if ayako:
+        row['rotulo'],row['funcao_na_engine']=ayako
+        row['evidencia_funcao']='60 ensaios nativos; captures/ayako_02/resultados.json e capture_scripts/AYAKO.md'
+        return row
     confirmed=rom=='1943h10111' and key in [('0','88F4','5A59'),('6','9AB1','5A59')]
     if confirmed:
         row['funcao_na_engine']='Aviao inimigo pequeno em formacao'

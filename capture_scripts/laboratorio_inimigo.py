@@ -98,6 +98,13 @@ if __name__ == '__main__':
     parser.add_argument('--modelo')
     args = parser.parse_args()
     assert re.fullmatch(r'1943h[01]{5}', args.rom), args.rom
+    # The Ayako collision controller has multiple HP cycles and needs its peers.
+    # Keep the historical automated isolated assay; interactive sessions use the
+    # complete native boss so first HP zero is not presented as the whole kill.
+    if args.abrir and args.modelo and args.modelo == {'1943h10111':'M051','1943h11000':'M053'}.get(args.rom):
+        from ayako_probe import run
+        run(args.rom,manual=True,hide_bg=True)
+        raise SystemExit
     automatic = args.verificar or args.verificar_camadas
     dest, config = prepare(args.rom, automatic, args.modelo)
     env = dict(os.environ, LAB_CONFIG=str(config), DEST=str(dest).replace('\\', '/'))

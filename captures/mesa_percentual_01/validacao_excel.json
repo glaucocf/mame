@@ -1,0 +1,199 @@
+{
+  "excel": "16.0",
+  "alvos": 32,
+  "resultado": "ok",
+  "alvosConferidos": [
+    {
+      "alvo": "1943-01 TONE",
+      "percentual": 1.0,
+      "bonus": 50000.0,
+      "recarga": 48.0
+    },
+    {
+      "alvo": "1943-02 KAGA",
+      "percentual": 1.0,
+      "bonus": 50000.0,
+      "recarga": 50.0
+    },
+    {
+      "alvo": "1943-03 AYAKO I",
+      "percentual": 1.0,
+      "bonus": 50000.0,
+      "recarga": 52.0
+    },
+    {
+      "alvo": "1943-04 FUSO",
+      "percentual": 1.0,
+      "bonus": 50000.0,
+      "recarga": 54.0
+    },
+    {
+      "alvo": "1943-05 AKAGI",
+      "percentual": 1.0,
+      "bonus": 50000.0,
+      "recarga": 56.0
+    },
+    {
+      "alvo": "1943-06 DAIHIRYU I",
+      "percentual": 1.0,
+      "bonus": 50000.0,
+      "recarga": 58.0
+    },
+    {
+      "alvo": "1943-07 ISE",
+      "percentual": 1.0,
+      "bonus": 50000.0,
+      "recarga": 60.0
+    },
+    {
+      "alvo": "1943-08 HIRYU",
+      "percentual": 1.0,
+      "bonus": 50000.0,
+      "recarga": 62.0
+    },
+    {
+      "alvo": "1943-09 AYAKO II",
+      "percentual": 1.0,
+      "bonus": 50000.0,
+      "recarga": 64.0
+    },
+    {
+      "alvo": "1943-10 MUTSU",
+      "percentual": 1.0,
+      "bonus": 50000.0,
+      "recarga": 66.0
+    },
+    {
+      "alvo": "1943-11 DAIHIRYU II",
+      "percentual": 1.0,
+      "bonus": 50000.0,
+      "recarga": 68.0
+    },
+    {
+      "alvo": "1943-12 YAMASHIRO",
+      "percentual": 1.0,
+      "bonus": 50000.0,
+      "recarga": 70.0
+    },
+    {
+      "alvo": "1943-13 SORYU",
+      "percentual": 1.0,
+      "bonus": 50000.0,
+      "recarga": 72.0
+    },
+    {
+      "alvo": "1943-14 AYAKO III",
+      "percentual": 1.0,
+      "bonus": 50000.0,
+      "recarga": 74.0
+    },
+    {
+      "alvo": "1943-15 NAGATO",
+      "percentual": 1.0,
+      "bonus": 50000.0,
+      "recarga": 76.0
+    },
+    {
+      "alvo": "1943-16 YAMATO",
+      "percentual": 1.0,
+      "bonus": 0.0,
+      "recarga": 0.0
+    },
+    {
+      "alvo": "Kai-01 TONE",
+      "percentual": 1.0,
+      "bonus": 50000.0,
+      "recarga": 48.0
+    },
+    {
+      "alvo": "Kai-02 KAGA",
+      "percentual": 1.0,
+      "bonus": 50000.0,
+      "recarga": 50.0
+    },
+    {
+      "alvo": "Kai-03 AYAKO I",
+      "percentual": 1.0,
+      "bonus": 50000.0,
+      "recarga": 52.0
+    },
+    {
+      "alvo": "Kai-04 FUSO",
+      "percentual": 1.0,
+      "bonus": 50000.0,
+      "recarga": 54.0
+    },
+    {
+      "alvo": "Kai-05 AKAGI",
+      "percentual": 1.0,
+      "bonus": 50000.0,
+      "recarga": 56.0
+    },
+    {
+      "alvo": "Kai-06 DAIHIRYU I",
+      "percentual": 1.0,
+      "bonus": 50000.0,
+      "recarga": 58.0
+    },
+    {
+      "alvo": "Kai-07 ISE",
+      "percentual": 1.0,
+      "bonus": 50000.0,
+      "recarga": 60.0
+    },
+    {
+      "alvo": "Kai-08 HIRYU",
+      "percentual": 1.0,
+      "bonus": 50000.0,
+      "recarga": 62.0
+    },
+    {
+      "alvo": "Kai-09 AYAKO II",
+      "percentual": 1.0,
+      "bonus": 50000.0,
+      "recarga": 64.0
+    },
+    {
+      "alvo": "Kai-10 MUTSU",
+      "percentual": 1.0,
+      "bonus": 50000.0,
+      "recarga": 66.0
+    },
+    {
+      "alvo": "Kai-11 DAIHIRYU II",
+      "percentual": 1.0,
+      "bonus": 50000.0,
+      "recarga": 68.0
+    },
+    {
+      "alvo": "Kai-12 YAMASHIRO",
+      "percentual": 1.0,
+      "bonus": 50000.0,
+      "recarga": 70.0
+    },
+    {
+      "alvo": "Kai-13 SORYU",
+      "percentual": 1.0,
+      "bonus": 50000.0,
+      "recarga": 72.0
+    },
+    {
+      "alvo": "Kai-14 AYAKO III",
+      "percentual": 1.0,
+      "bonus": 50000.0,
+      "recarga": 74.0
+    },
+    {
+      "alvo": "Kai-15 NAGATO",
+      "percentual": 1.0,
+      "bonus": 50000.0,
+      "recarga": 76.0
+    },
+    {
+      "alvo": "Kai-16 YAMATO",
+      "percentual": 1.0,
+      "bonus": 0.0,
+      "recarga": 0.0
+    }
+  ]
+}

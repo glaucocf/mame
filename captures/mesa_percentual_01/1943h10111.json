@@ -1,0 +1,7508 @@
+{
+  "rom": "1943h10111",
+  "engine": "1943",
+  "constants": {
+    "energy": [
+      [
+        64,
+        48,
+        32
+      ],
+      [
+        64,
+        50,
+        32
+      ],
+      [
+        72,
+        52,
+        32
+      ],
+      [
+        72,
+        54,
+        36
+      ],
+      [
+        72,
+        56,
+        36
+      ],
+      [
+        80,
+        58,
+        36
+      ],
+      [
+        80,
+        60,
+        40
+      ],
+      [
+        80,
+        62,
+        40
+      ],
+      [
+        88,
+        64,
+        40
+      ],
+      [
+        88,
+        66,
+        44
+      ],
+      [
+        88,
+        68,
+        44
+      ],
+      [
+        96,
+        70,
+        44
+      ],
+      [
+        96,
+        72,
+        48
+      ],
+      [
+        96,
+        74,
+        48
+      ],
+      [
+        104,
+        76,
+        48
+      ],
+      [
+        104,
+        78,
+        52
+      ]
+    ],
+    "bonus": [
+      [
+        0,
+        2000,
+        3000,
+        5000,
+        10000,
+        50000
+      ],
+      [
+        0,
+        100,
+        1000,
+        2000,
+        5000,
+        20000
+      ]
+    ],
+    "overflow_points": 10,
+    "addresses": {
+      "energy": "4DD3",
+      "bonus": "4E11"
+    }
+  },
+  "stages": [
+    {
+      "stage": 1,
+      "name": "TONE",
+      "alias": "RIKAKU",
+      "family": "Navio",
+      "attempts": [
+        {
+          "frame": 7862,
+          "retry": 0,
+          "parts": {
+            "1": {
+              "index": 1,
+              "hp": 15,
+              "ref": "5F39",
+              "address": "FAC0",
+              "code": "420",
+              "frame": 7862
+            },
+            "2": {
+              "index": 2,
+              "hp": 15,
+              "ref": "5F39",
+              "address": "FB40",
+              "code": "420",
+              "frame": 7912
+            },
+            "3": {
+              "index": 3,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FDC0",
+              "code": "448",
+              "frame": 8038
+            },
+            "4": {
+              "index": 4,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FDE0",
+              "code": "448",
+              "frame": 8040
+            },
+            "5": {
+              "index": 5,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE00",
+              "code": "448",
+              "frame": 8112
+            },
+            "6": {
+              "index": 6,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE20",
+              "code": "448",
+              "frame": 8114
+            },
+            "7": {
+              "index": 7,
+              "hp": 15,
+              "ref": "5F39",
+              "address": "FBC0",
+              "code": "420",
+              "frame": 8180
+            },
+            "8": {
+              "index": 8,
+              "hp": 15,
+              "ref": "5F39",
+              "address": "FC40",
+              "code": "420",
+              "frame": 8216
+            },
+            "9": {
+              "index": 9,
+              "hp": 15,
+              "ref": "5F39",
+              "address": "FCC0",
+              "code": "420",
+              "frame": 8248
+            }
+          },
+          "max_total": 91,
+          "max_count": 9
+        },
+        {
+          "frame": 12170,
+          "retry": 1,
+          "parts": {
+            "1": {
+              "index": 1,
+              "hp": 15,
+              "ref": "5F39",
+              "address": "FAC0",
+              "code": "420",
+              "frame": 12170
+            },
+            "2": {
+              "index": 2,
+              "hp": 15,
+              "ref": "5F39",
+              "address": "FB40",
+              "code": "420",
+              "frame": 12220
+            },
+            "3": {
+              "index": 3,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FDC0",
+              "code": "448",
+              "frame": 12346
+            },
+            "4": {
+              "index": 4,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FDE0",
+              "code": "448",
+              "frame": 12348
+            },
+            "5": {
+              "index": 5,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE00",
+              "code": "448",
+              "frame": 12420
+            },
+            "6": {
+              "index": 6,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE20",
+              "code": "448",
+              "frame": 12422
+            },
+            "7": {
+              "index": 7,
+              "hp": 15,
+              "ref": "5F39",
+              "address": "FBC0",
+              "code": "420",
+              "frame": 12488
+            },
+            "8": {
+              "index": 8,
+              "hp": 15,
+              "ref": "5F39",
+              "address": "FC40",
+              "code": "420",
+              "frame": 12524
+            },
+            "9": {
+              "index": 9,
+              "hp": 15,
+              "ref": "5F39",
+              "address": "FCC0",
+              "code": "420",
+              "frame": 12556
+            }
+          },
+          "max_total": 91,
+          "max_count": 9
+        }
+      ],
+      "results": [
+        {
+          "frame": 9373,
+          "percent": 0,
+          "status": 1,
+          "retry": 0,
+          "total": 91,
+          "damage": 0,
+          "clock": 0,
+          "minimum": 70,
+          "complete": 0
+        },
+        {
+          "frame": 13681,
+          "percent": 0,
+          "status": 1,
+          "retry": 1,
+          "total": 91,
+          "damage": 0,
+          "clock": 0,
+          "minimum": 70,
+          "complete": 0
+        }
+      ],
+      "minimum": 70,
+      "carrier": [
+        {
+          "frame": 14071,
+          "percent": 0,
+          "status": 1,
+          "retry": 1,
+          "energy": 13,
+          "capacity": 64,
+          "refill": 0
+        }
+      ],
+      "parts": [
+        {
+          "index": 1,
+          "hp": 15,
+          "ref": "5F39",
+          "address": "FAC0",
+          "code": "420",
+          "frame": 7862
+        },
+        {
+          "index": 2,
+          "hp": 15,
+          "ref": "5F39",
+          "address": "FB40",
+          "code": "420",
+          "frame": 7912
+        },
+        {
+          "index": 3,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FDC0",
+          "code": "448",
+          "frame": 8038
+        },
+        {
+          "index": 4,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FDE0",
+          "code": "448",
+          "frame": 8040
+        },
+        {
+          "index": 5,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FE00",
+          "code": "448",
+          "frame": 8112
+        },
+        {
+          "index": 6,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FE20",
+          "code": "448",
+          "frame": 8114
+        },
+        {
+          "index": 7,
+          "hp": 15,
+          "ref": "5F39",
+          "address": "FBC0",
+          "code": "420",
+          "frame": 8180
+        },
+        {
+          "index": 8,
+          "hp": 15,
+          "ref": "5F39",
+          "address": "FC40",
+          "code": "420",
+          "frame": 8216
+        },
+        {
+          "index": 9,
+          "hp": 15,
+          "ref": "5F39",
+          "address": "FCC0",
+          "code": "420",
+          "frame": 8248
+        }
+      ],
+      "total_hp": 91,
+      "native_total": 91,
+      "native_count": 9,
+      "campaign_results": [
+        {
+          "frame": 9460,
+          "percent": 96,
+          "status": 0,
+          "retry": 0,
+          "total": 91,
+          "damage": 83,
+          "clock": 0,
+          "minimum": 70,
+          "complete": 0
+        }
+      ],
+      "campaign_carrier": [
+        {
+          "frame": 9820,
+          "percent": 96,
+          "status": 0,
+          "retry": 0,
+          "energy": 15,
+          "capacity": 64,
+          "refill": 48
+        }
+      ]
+    },
+    {
+      "stage": 2,
+      "name": "KAGA",
+      "alias": "KAKU",
+      "family": "Navio",
+      "attempts": [
+        {
+          "frame": 14431,
+          "retry": 1,
+          "parts": {},
+          "max_total": 91,
+          "max_count": 9
+        },
+        {
+          "frame": 21785,
+          "retry": 0,
+          "parts": {
+            "1": {
+              "index": 1,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FDC0",
+              "code": "468",
+              "frame": 21785
+            },
+            "2": {
+              "index": 2,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FDE0",
+              "code": "468",
+              "frame": 21791
+            },
+            "3": {
+              "index": 3,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE00",
+              "code": "468",
+              "frame": 21815
+            },
+            "4": {
+              "index": 4,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE20",
+              "code": "468",
+              "frame": 21817
+            },
+            "5": {
+              "index": 5,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE60",
+              "code": "468",
+              "frame": 21843
+            },
+            "6": {
+              "index": 6,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE80",
+              "code": "468",
+              "frame": 21845
+            },
+            "7": {
+              "index": 7,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FEA0",
+              "code": "468",
+              "frame": 21869
+            },
+            "8": {
+              "index": 8,
+              "hp": 8,
+              "ref": "5AE3",
+              "address": "FE40",
+              "code": "488",
+              "frame": 21915
+            },
+            "9": {
+              "index": 9,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "FEC0",
+              "code": "478",
+              "frame": 21917
+            },
+            "10": {
+              "index": 10,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "FEE0",
+              "code": "478",
+              "frame": 21985
+            },
+            "11": {
+              "index": 11,
+              "hp": 8,
+              "ref": "5AE3",
+              "address": "FF00",
+              "code": "488",
+              "frame": 21987
+            },
+            "12": {
+              "index": 12,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "FF20",
+              "code": "478",
+              "frame": 22131
+            },
+            "13": {
+              "index": 13,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FF40",
+              "code": "468",
+              "frame": 22191
+            },
+            "14": {
+              "index": 14,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FF60",
+              "code": "468",
+              "frame": 22195
+            },
+            "15": {
+              "index": 15,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FF80",
+              "code": "468",
+              "frame": 22303
+            },
+            "16": {
+              "index": 16,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FFA0",
+              "code": "468",
+              "frame": 22309
+            },
+            "17": {
+              "index": 17,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FFC0",
+              "code": "468",
+              "frame": 22361
+            },
+            "18": {
+              "index": 18,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "F7A0",
+              "code": "478",
+              "frame": 22481
+            },
+            "19": {
+              "index": 19,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "F780",
+              "code": "478",
+              "frame": 22489
+            },
+            "20": {
+              "index": 20,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "FDC0",
+              "code": "478",
+              "frame": 22543
+            }
+          },
+          "max_total": 100,
+          "max_count": 20
+        },
+        {
+          "frame": 26317,
+          "retry": 1,
+          "parts": {
+            "1": {
+              "index": 1,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FDC0",
+              "code": "468",
+              "frame": 26317
+            },
+            "2": {
+              "index": 2,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FDE0",
+              "code": "468",
+              "frame": 26323
+            },
+            "3": {
+              "index": 3,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE00",
+              "code": "468",
+              "frame": 26347
+            },
+            "4": {
+              "index": 4,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE20",
+              "code": "468",
+              "frame": 26349
+            },
+            "5": {
+              "index": 5,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE60",
+              "code": "468",
+              "frame": 26375
+            },
+            "6": {
+              "index": 6,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE80",
+              "code": "468",
+              "frame": 26377
+            },
+            "7": {
+              "index": 7,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FEA0",
+              "code": "468",
+              "frame": 26401
+            },
+            "8": {
+              "index": 8,
+              "hp": 8,
+              "ref": "5AE3",
+              "address": "FE40",
+              "code": "488",
+              "frame": 26447
+            },
+            "9": {
+              "index": 9,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "FEC0",
+              "code": "478",
+              "frame": 26449
+            },
+            "10": {
+              "index": 10,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "FEE0",
+              "code": "478",
+              "frame": 26517
+            },
+            "11": {
+              "index": 11,
+              "hp": 8,
+              "ref": "5AE3",
+              "address": "FF00",
+              "code": "488",
+              "frame": 26519
+            },
+            "12": {
+              "index": 12,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "FF20",
+              "code": "478",
+              "frame": 26663
+            },
+            "13": {
+              "index": 13,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FF40",
+              "code": "468",
+              "frame": 26723
+            },
+            "14": {
+              "index": 14,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FF60",
+              "code": "468",
+              "frame": 26727
+            },
+            "15": {
+              "index": 15,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FF80",
+              "code": "468",
+              "frame": 26835
+            },
+            "16": {
+              "index": 16,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FFA0",
+              "code": "468",
+              "frame": 26841
+            },
+            "17": {
+              "index": 17,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FFC0",
+              "code": "468",
+              "frame": 26893
+            },
+            "18": {
+              "index": 18,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "F7A0",
+              "code": "478",
+              "frame": 27013
+            },
+            "19": {
+              "index": 19,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "F780",
+              "code": "478",
+              "frame": 27021
+            },
+            "20": {
+              "index": 20,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "FDC0",
+              "code": "478",
+              "frame": 27075
+            }
+          },
+          "max_total": 100,
+          "max_count": 20
+        }
+      ],
+      "results": [
+        {
+          "frame": 23540,
+          "percent": 0,
+          "status": 1,
+          "retry": 0,
+          "total": 100,
+          "damage": 0,
+          "clock": 0,
+          "minimum": 70,
+          "complete": 0
+        },
+        {
+          "frame": 28072,
+          "percent": 0,
+          "status": 1,
+          "retry": 1,
+          "total": 100,
+          "damage": 0,
+          "clock": 0,
+          "minimum": 70,
+          "complete": 0
+        }
+      ],
+      "minimum": 70,
+      "carrier": [
+        {
+          "frame": 28462,
+          "percent": 0,
+          "status": 1,
+          "retry": 1,
+          "energy": 21,
+          "capacity": 64,
+          "refill": 0
+        }
+      ],
+      "parts": [
+        {
+          "index": 1,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FDC0",
+          "code": "468",
+          "frame": 21785
+        },
+        {
+          "index": 2,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FDE0",
+          "code": "468",
+          "frame": 21791
+        },
+        {
+          "index": 3,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FE00",
+          "code": "468",
+          "frame": 21815
+        },
+        {
+          "index": 4,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FE20",
+          "code": "468",
+          "frame": 21817
+        },
+        {
+          "index": 5,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FE60",
+          "code": "468",
+          "frame": 21843
+        },
+        {
+          "index": 6,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FE80",
+          "code": "468",
+          "frame": 21845
+        },
+        {
+          "index": 7,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FEA0",
+          "code": "468",
+          "frame": 21869
+        },
+        {
+          "index": 8,
+          "hp": 8,
+          "ref": "5AE3",
+          "address": "FE40",
+          "code": "488",
+          "frame": 21915
+        },
+        {
+          "index": 9,
+          "hp": 6,
+          "ref": "5AE3",
+          "address": "FEC0",
+          "code": "478",
+          "frame": 21917
+        },
+        {
+          "index": 10,
+          "hp": 6,
+          "ref": "5AE3",
+          "address": "FEE0",
+          "code": "478",
+          "frame": 21985
+        },
+        {
+          "index": 11,
+          "hp": 8,
+          "ref": "5AE3",
+          "address": "FF00",
+          "code": "488",
+          "frame": 21987
+        },
+        {
+          "index": 12,
+          "hp": 6,
+          "ref": "5AE3",
+          "address": "FF20",
+          "code": "478",
+          "frame": 22131
+        },
+        {
+          "index": 13,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FF40",
+          "code": "468",
+          "frame": 22191
+        },
+        {
+          "index": 14,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FF60",
+          "code": "468",
+          "frame": 22195
+        },
+        {
+          "index": 15,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FF80",
+          "code": "468",
+          "frame": 22303
+        },
+        {
+          "index": 16,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FFA0",
+          "code": "468",
+          "frame": 22309
+        },
+        {
+          "index": 17,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FFC0",
+          "code": "468",
+          "frame": 22361
+        },
+        {
+          "index": 18,
+          "hp": 6,
+          "ref": "5AE3",
+          "address": "F7A0",
+          "code": "478",
+          "frame": 22481
+        },
+        {
+          "index": 19,
+          "hp": 6,
+          "ref": "5AE3",
+          "address": "F780",
+          "code": "478",
+          "frame": 22489
+        },
+        {
+          "index": 20,
+          "hp": 6,
+          "ref": "5AE3",
+          "address": "FDC0",
+          "code": "478",
+          "frame": 22543
+        }
+      ],
+      "total_hp": 100,
+      "native_total": 100,
+      "native_count": 20,
+      "campaign_results": [
+        {
+          "frame": 19472,
+          "percent": 70,
+          "status": 0,
+          "retry": 0,
+          "total": 100,
+          "damage": 69,
+          "clock": 0,
+          "minimum": 70,
+          "complete": 0
+        }
+      ],
+      "campaign_carrier": [
+        {
+          "frame": 19832,
+          "percent": 70,
+          "status": 0,
+          "retry": 0,
+          "energy": 13,
+          "capacity": 64,
+          "refill": 50
+        }
+      ]
+    },
+    {
+      "stage": 3,
+      "name": "AYAKO I",
+      "alias": "AYAKO I",
+      "family": "Ayako",
+      "attempts": [],
+      "results": [
+        {
+          "frame": 38605,
+          "percent": 0,
+          "status": 3,
+          "retry": 0,
+          "total": 0,
+          "damage": 0,
+          "clock": 54,
+          "minimum": 70,
+          "complete": 0
+        }
+      ],
+      "minimum": 70,
+      "carrier": [
+        {
+          "frame": 38995,
+          "percent": 0,
+          "status": 3,
+          "retry": 0,
+          "energy": 27,
+          "capacity": 72,
+          "refill": 0
+        }
+      ],
+      "cycles": 3,
+      "hp_per_cycle": 64,
+      "campaign_results": [
+        {
+          "frame": 27448,
+          "percent": 100,
+          "status": 0,
+          "retry": 0,
+          "total": 0,
+          "damage": 0,
+          "clock": 8,
+          "minimum": 70,
+          "complete": 0
+        }
+      ],
+      "campaign_carrier": [
+        {
+          "frame": 27808,
+          "percent": 100,
+          "status": 0,
+          "retry": 0,
+          "energy": 22,
+          "capacity": 72,
+          "refill": 52
+        }
+      ]
+    },
+    {
+      "stage": 4,
+      "name": "FUSO",
+      "alias": "KAKUSHI",
+      "family": "Navio",
+      "attempts": [
+        {
+          "frame": 46779,
+          "retry": 0,
+          "parts": {
+            "1": {
+              "index": 1,
+              "hp": 12,
+              "ref": "5F39",
+              "address": "FAC0",
+              "code": "4C0",
+              "frame": 46779
+            },
+            "2": {
+              "index": 2,
+              "hp": 16,
+              "ref": "5F39",
+              "address": "FB40",
+              "code": "720",
+              "frame": 46837
+            },
+            "3": {
+              "index": 3,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "FDC0",
+              "code": "478",
+              "frame": 46903
+            },
+            "4": {
+              "index": 4,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "FDE0",
+              "code": "478",
+              "frame": 46905
+            },
+            "5": {
+              "index": 5,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE00",
+              "code": "498",
+              "frame": 46923
+            },
+            "6": {
+              "index": 6,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE20",
+              "code": "498",
+              "frame": 46925
+            },
+            "7": {
+              "index": 7,
+              "hp": 12,
+              "ref": "5F39",
+              "address": "FBC0",
+              "code": "4C0",
+              "frame": 46941
+            },
+            "8": {
+              "index": 8,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE40",
+              "code": "498",
+              "frame": 46953
+            },
+            "9": {
+              "index": 9,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE60",
+              "code": "498",
+              "frame": 46955
+            },
+            "10": {
+              "index": 10,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE80",
+              "code": "498",
+              "frame": 46997
+            },
+            "11": {
+              "index": 11,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FEA0",
+              "code": "498",
+              "frame": 46999
+            },
+            "12": {
+              "index": 12,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FEC0",
+              "code": "468",
+              "frame": 47017
+            },
+            "13": {
+              "index": 13,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FEE0",
+              "code": "468",
+              "frame": 47019
+            },
+            "14": {
+              "index": 14,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FF00",
+              "code": "498",
+              "frame": 47039
+            },
+            "15": {
+              "index": 15,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FF20",
+              "code": "498",
+              "frame": 47040
+            },
+            "16": {
+              "index": 16,
+              "hp": 12,
+              "ref": "5F39",
+              "address": "FC40",
+              "code": "4C0",
+              "frame": 47043
+            },
+            "17": {
+              "index": 17,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FF40",
+              "code": "498",
+              "frame": 47085
+            },
+            "18": {
+              "index": 18,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FF60",
+              "code": "498",
+              "frame": 47087
+            },
+            "19": {
+              "index": 19,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "FF80",
+              "code": "478",
+              "frame": 47191
+            },
+            "20": {
+              "index": 20,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "FFA0",
+              "code": "478",
+              "frame": 47193
+            },
+            "21": {
+              "index": 21,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FFC0",
+              "code": "498",
+              "frame": 47194
+            },
+            "22": {
+              "index": 22,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "F7A0",
+              "code": "498",
+              "frame": 47197
+            },
+            "23": {
+              "index": 23,
+              "hp": 16,
+              "ref": "5F39",
+              "address": "FCC0",
+              "code": "720",
+              "frame": 47221
+            },
+            "24": {
+              "index": 24,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "F780",
+              "code": "498",
+              "frame": 47235
+            },
+            "25": {
+              "index": 25,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "F760",
+              "code": "498",
+              "frame": 47237
+            },
+            "26": {
+              "index": 26,
+              "hp": 12,
+              "ref": "5F39",
+              "address": "FD40",
+              "code": "4C0",
+              "frame": 47265
+            }
+          },
+          "max_total": 168,
+          "max_count": 26
+        },
+        {
+          "frame": 51503,
+          "retry": 1,
+          "parts": {
+            "1": {
+              "index": 1,
+              "hp": 12,
+              "ref": "5F39",
+              "address": "FAC0",
+              "code": "4C0",
+              "frame": 51503
+            },
+            "2": {
+              "index": 2,
+              "hp": 16,
+              "ref": "5F39",
+              "address": "FB40",
+              "code": "720",
+              "frame": 51561
+            },
+            "3": {
+              "index": 3,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "FDC0",
+              "code": "478",
+              "frame": 51627
+            },
+            "4": {
+              "index": 4,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "FDE0",
+              "code": "478",
+              "frame": 51629
+            },
+            "5": {
+              "index": 5,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE00",
+              "code": "498",
+              "frame": 51647
+            },
+            "6": {
+              "index": 6,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE20",
+              "code": "498",
+              "frame": 51649
+            },
+            "7": {
+              "index": 7,
+              "hp": 12,
+              "ref": "5F39",
+              "address": "FBC0",
+              "code": "4C0",
+              "frame": 51665
+            },
+            "8": {
+              "index": 8,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE40",
+              "code": "498",
+              "frame": 51677
+            },
+            "9": {
+              "index": 9,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE60",
+              "code": "498",
+              "frame": 51679
+            },
+            "10": {
+              "index": 10,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE80",
+              "code": "498",
+              "frame": 51721
+            },
+            "11": {
+              "index": 11,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FEA0",
+              "code": "498",
+              "frame": 51723
+            },
+            "12": {
+              "index": 12,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FEC0",
+              "code": "468",
+              "frame": 51741
+            },
+            "13": {
+              "index": 13,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FEE0",
+              "code": "468",
+              "frame": 51743
+            },
+            "14": {
+              "index": 14,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FF00",
+              "code": "498",
+              "frame": 51763
+            },
+            "15": {
+              "index": 15,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FF20",
+              "code": "498",
+              "frame": 51764
+            },
+            "16": {
+              "index": 16,
+              "hp": 12,
+              "ref": "5F39",
+              "address": "FC40",
+              "code": "4C0",
+              "frame": 51767
+            },
+            "17": {
+              "index": 17,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FF40",
+              "code": "498",
+              "frame": 51809
+            },
+            "18": {
+              "index": 18,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FF60",
+              "code": "498",
+              "frame": 51811
+            },
+            "19": {
+              "index": 19,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "FF80",
+              "code": "478",
+              "frame": 51915
+            },
+            "20": {
+              "index": 20,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "FFA0",
+              "code": "478",
+              "frame": 51917
+            },
+            "21": {
+              "index": 21,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FFC0",
+              "code": "498",
+              "frame": 51918
+            },
+            "22": {
+              "index": 22,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "F7A0",
+              "code": "498",
+              "frame": 51921
+            },
+            "23": {
+              "index": 23,
+              "hp": 16,
+              "ref": "5F39",
+              "address": "FCC0",
+              "code": "720",
+              "frame": 51945
+            },
+            "24": {
+              "index": 24,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "F780",
+              "code": "498",
+              "frame": 51959
+            },
+            "25": {
+              "index": 25,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "F760",
+              "code": "498",
+              "frame": 51961
+            },
+            "26": {
+              "index": 26,
+              "hp": 12,
+              "ref": "5F39",
+              "address": "FD40",
+              "code": "4C0",
+              "frame": 51989
+            }
+          },
+          "max_total": 168,
+          "max_count": 26
+        }
+      ],
+      "results": [
+        {
+          "frame": 48656,
+          "percent": 0,
+          "status": 1,
+          "retry": 0,
+          "total": 168,
+          "damage": 0,
+          "clock": 54,
+          "minimum": 70,
+          "complete": 0
+        },
+        {
+          "frame": 53380,
+          "percent": 0,
+          "status": 1,
+          "retry": 1,
+          "total": 168,
+          "damage": 0,
+          "clock": 54,
+          "minimum": 70,
+          "complete": 0
+        }
+      ],
+      "minimum": 70,
+      "carrier": [
+        {
+          "frame": 53770,
+          "percent": 0,
+          "status": 1,
+          "retry": 1,
+          "energy": 12,
+          "capacity": 72,
+          "refill": 0
+        }
+      ],
+      "parts": [
+        {
+          "index": 1,
+          "hp": 12,
+          "ref": "5F39",
+          "address": "FAC0",
+          "code": "4C0",
+          "frame": 46779
+        },
+        {
+          "index": 2,
+          "hp": 16,
+          "ref": "5F39",
+          "address": "FB40",
+          "code": "720",
+          "frame": 46837
+        },
+        {
+          "index": 3,
+          "hp": 6,
+          "ref": "5AE3",
+          "address": "FDC0",
+          "code": "478",
+          "frame": 46903
+        },
+        {
+          "index": 4,
+          "hp": 6,
+          "ref": "5AE3",
+          "address": "FDE0",
+          "code": "478",
+          "frame": 46905
+        },
+        {
+          "index": 5,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FE00",
+          "code": "498",
+          "frame": 46923
+        },
+        {
+          "index": 6,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FE20",
+          "code": "498",
+          "frame": 46925
+        },
+        {
+          "index": 7,
+          "hp": 12,
+          "ref": "5F39",
+          "address": "FBC0",
+          "code": "4C0",
+          "frame": 46941
+        },
+        {
+          "index": 8,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FE40",
+          "code": "498",
+          "frame": 46953
+        },
+        {
+          "index": 9,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FE60",
+          "code": "498",
+          "frame": 46955
+        },
+        {
+          "index": 10,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FE80",
+          "code": "498",
+          "frame": 46997
+        },
+        {
+          "index": 11,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FEA0",
+          "code": "498",
+          "frame": 46999
+        },
+        {
+          "index": 12,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FEC0",
+          "code": "468",
+          "frame": 47017
+        },
+        {
+          "index": 13,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FEE0",
+          "code": "468",
+          "frame": 47019
+        },
+        {
+          "index": 14,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FF00",
+          "code": "498",
+          "frame": 47039
+        },
+        {
+          "index": 15,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FF20",
+          "code": "498",
+          "frame": 47040
+        },
+        {
+          "index": 16,
+          "hp": 12,
+          "ref": "5F39",
+          "address": "FC40",
+          "code": "4C0",
+          "frame": 47043
+        },
+        {
+          "index": 17,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FF40",
+          "code": "498",
+          "frame": 47085
+        },
+        {
+          "index": 18,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FF60",
+          "code": "498",
+          "frame": 47087
+        },
+        {
+          "index": 19,
+          "hp": 6,
+          "ref": "5AE3",
+          "address": "FF80",
+          "code": "478",
+          "frame": 47191
+        },
+        {
+          "index": 20,
+          "hp": 6,
+          "ref": "5AE3",
+          "address": "FFA0",
+          "code": "478",
+          "frame": 47193
+        },
+        {
+          "index": 21,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FFC0",
+          "code": "498",
+          "frame": 47194
+        },
+        {
+          "index": 22,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "F7A0",
+          "code": "498",
+          "frame": 47197
+        },
+        {
+          "index": 23,
+          "hp": 16,
+          "ref": "5F39",
+          "address": "FCC0",
+          "code": "720",
+          "frame": 47221
+        },
+        {
+          "index": 24,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "F780",
+          "code": "498",
+          "frame": 47235
+        },
+        {
+          "index": 25,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "F760",
+          "code": "498",
+          "frame": 47237
+        },
+        {
+          "index": 26,
+          "hp": 12,
+          "ref": "5F39",
+          "address": "FD40",
+          "code": "4C0",
+          "frame": 47265
+        }
+      ],
+      "total_hp": 168,
+      "native_total": 168,
+      "native_count": 26,
+      "campaign_results": [
+        {
+          "frame": 37660,
+          "percent": 94,
+          "status": 0,
+          "retry": 0,
+          "total": 168,
+          "damage": 151,
+          "clock": 8,
+          "minimum": 70,
+          "complete": 0
+        }
+      ],
+      "campaign_carrier": [
+        {
+          "frame": 38020,
+          "percent": 94,
+          "status": 0,
+          "retry": 0,
+          "energy": 21,
+          "capacity": 72,
+          "refill": 54
+        }
+      ]
+    },
+    {
+      "stage": 5,
+      "name": "AKAGI",
+      "alias": "KYOSHU",
+      "family": "Navio",
+      "attempts": [
+        {
+          "frame": 54130,
+          "retry": 1,
+          "parts": {},
+          "max_total": 168,
+          "max_count": 26
+        },
+        {
+          "frame": 61452,
+          "retry": 0,
+          "parts": {
+            "1": {
+              "index": 1,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FDC0",
+              "code": "468",
+              "frame": 61452
+            },
+            "2": {
+              "index": 2,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FDE0",
+              "code": "468",
+              "frame": 61478
+            },
+            "3": {
+              "index": 3,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE00",
+              "code": "468",
+              "frame": 61494
+            },
+            "4": {
+              "index": 4,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE20",
+              "code": "468",
+              "frame": 61500
+            },
+            "5": {
+              "index": 5,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE40",
+              "code": "468",
+              "frame": 61516
+            },
+            "6": {
+              "index": 6,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE60",
+              "code": "468",
+              "frame": 61520
+            },
+            "7": {
+              "index": 7,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE80",
+              "code": "468",
+              "frame": 61544
+            },
+            "8": {
+              "index": 8,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FEA0",
+              "code": "468",
+              "frame": 61908
+            },
+            "9": {
+              "index": 9,
+              "hp": 8,
+              "ref": "5AE3",
+              "address": "FEC0",
+              "code": "488",
+              "frame": 61936
+            },
+            "10": {
+              "index": 10,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FEE0",
+              "code": "468",
+              "frame": 61950
+            },
+            "11": {
+              "index": 11,
+              "hp": 8,
+              "ref": "5AE3",
+              "address": "FF00",
+              "code": "488",
+              "frame": 61994
+            },
+            "12": {
+              "index": 12,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FF20",
+              "code": "468",
+              "frame": 61996
+            },
+            "13": {
+              "index": 13,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FF40",
+              "code": "468",
+              "frame": 62180
+            },
+            "14": {
+              "index": 14,
+              "hp": 8,
+              "ref": "5AE3",
+              "address": "FF60",
+              "code": "488",
+              "frame": 62188
+            },
+            "15": {
+              "index": 15,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FF80",
+              "code": "468",
+              "frame": 62384
+            },
+            "16": {
+              "index": 16,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FFA0",
+              "code": "468",
+              "frame": 62386
+            },
+            "17": {
+              "index": 17,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FFC0",
+              "code": "468",
+              "frame": 62412
+            },
+            "18": {
+              "index": 18,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "F7A0",
+              "code": "468",
+              "frame": 62420
+            },
+            "19": {
+              "index": 19,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "F780",
+              "code": "468",
+              "frame": 62438
+            },
+            "20": {
+              "index": 20,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "F760",
+              "code": "468",
+              "frame": 62446
+            }
+          },
+          "max_total": 92,
+          "max_count": 20
+        },
+        {
+          "frame": 66528,
+          "retry": 1,
+          "parts": {
+            "1": {
+              "index": 1,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FDC0",
+              "code": "468",
+              "frame": 66528
+            },
+            "2": {
+              "index": 2,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FDE0",
+              "code": "468",
+              "frame": 66554
+            },
+            "3": {
+              "index": 3,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE00",
+              "code": "468",
+              "frame": 66570
+            },
+            "4": {
+              "index": 4,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE20",
+              "code": "468",
+              "frame": 66576
+            },
+            "5": {
+              "index": 5,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE40",
+              "code": "468",
+              "frame": 66592
+            },
+            "6": {
+              "index": 6,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE60",
+              "code": "468",
+              "frame": 66596
+            },
+            "7": {
+              "index": 7,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE80",
+              "code": "468",
+              "frame": 66620
+            },
+            "8": {
+              "index": 8,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FEA0",
+              "code": "468",
+              "frame": 66984
+            },
+            "9": {
+              "index": 9,
+              "hp": 8,
+              "ref": "5AE3",
+              "address": "FEC0",
+              "code": "488",
+              "frame": 67012
+            },
+            "10": {
+              "index": 10,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FEE0",
+              "code": "468",
+              "frame": 67026
+            },
+            "11": {
+              "index": 11,
+              "hp": 8,
+              "ref": "5AE3",
+              "address": "FF00",
+              "code": "488",
+              "frame": 67070
+            },
+            "12": {
+              "index": 12,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FF20",
+              "code": "468",
+              "frame": 67072
+            },
+            "13": {
+              "index": 13,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FF40",
+              "code": "468",
+              "frame": 67256
+            },
+            "14": {
+              "index": 14,
+              "hp": 8,
+              "ref": "5AE3",
+              "address": "FF60",
+              "code": "488",
+              "frame": 67264
+            },
+            "15": {
+              "index": 15,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FF80",
+              "code": "468",
+              "frame": 67460
+            },
+            "16": {
+              "index": 16,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FFA0",
+              "code": "468",
+              "frame": 67462
+            },
+            "17": {
+              "index": 17,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FFC0",
+              "code": "468",
+              "frame": 67488
+            },
+            "18": {
+              "index": 18,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "F7A0",
+              "code": "468",
+              "frame": 67496
+            },
+            "19": {
+              "index": 19,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "F780",
+              "code": "468",
+              "frame": 67514
+            },
+            "20": {
+              "index": 20,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "F760",
+              "code": "468",
+              "frame": 67522
+            }
+          },
+          "max_total": 92,
+          "max_count": 20
+        }
+      ],
+      "results": [
+        {
+          "frame": 63783,
+          "percent": 0,
+          "status": 1,
+          "retry": 0,
+          "total": 92,
+          "damage": 0,
+          "clock": 54,
+          "minimum": 70,
+          "complete": 0
+        },
+        {
+          "frame": 68859,
+          "percent": 0,
+          "status": 1,
+          "retry": 1,
+          "total": 92,
+          "damage": 0,
+          "clock": 54,
+          "minimum": 70,
+          "complete": 0
+        }
+      ],
+      "minimum": 70,
+      "carrier": [
+        {
+          "frame": 69249,
+          "percent": 0,
+          "status": 1,
+          "retry": 1,
+          "energy": 14,
+          "capacity": 72,
+          "refill": 0
+        }
+      ],
+      "parts": [
+        {
+          "index": 1,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FDC0",
+          "code": "468",
+          "frame": 61452
+        },
+        {
+          "index": 2,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FDE0",
+          "code": "468",
+          "frame": 61478
+        },
+        {
+          "index": 3,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FE00",
+          "code": "468",
+          "frame": 61494
+        },
+        {
+          "index": 4,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FE20",
+          "code": "468",
+          "frame": 61500
+        },
+        {
+          "index": 5,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FE40",
+          "code": "468",
+          "frame": 61516
+        },
+        {
+          "index": 6,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FE60",
+          "code": "468",
+          "frame": 61520
+        },
+        {
+          "index": 7,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FE80",
+          "code": "468",
+          "frame": 61544
+        },
+        {
+          "index": 8,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FEA0",
+          "code": "468",
+          "frame": 61908
+        },
+        {
+          "index": 9,
+          "hp": 8,
+          "ref": "5AE3",
+          "address": "FEC0",
+          "code": "488",
+          "frame": 61936
+        },
+        {
+          "index": 10,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FEE0",
+          "code": "468",
+          "frame": 61950
+        },
+        {
+          "index": 11,
+          "hp": 8,
+          "ref": "5AE3",
+          "address": "FF00",
+          "code": "488",
+          "frame": 61994
+        },
+        {
+          "index": 12,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FF20",
+          "code": "468",
+          "frame": 61996
+        },
+        {
+          "index": 13,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FF40",
+          "code": "468",
+          "frame": 62180
+        },
+        {
+          "index": 14,
+          "hp": 8,
+          "ref": "5AE3",
+          "address": "FF60",
+          "code": "488",
+          "frame": 62188
+        },
+        {
+          "index": 15,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FF80",
+          "code": "468",
+          "frame": 62384
+        },
+        {
+          "index": 16,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FFA0",
+          "code": "468",
+          "frame": 62386
+        },
+        {
+          "index": 17,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FFC0",
+          "code": "468",
+          "frame": 62412
+        },
+        {
+          "index": 18,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "F7A0",
+          "code": "468",
+          "frame": 62420
+        },
+        {
+          "index": 19,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "F780",
+          "code": "468",
+          "frame": 62438
+        },
+        {
+          "index": 20,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "F760",
+          "code": "468",
+          "frame": 62446
+        }
+      ],
+      "total_hp": 92,
+      "native_total": 92,
+      "native_count": 20,
+      "campaign_results": [
+        {
+          "frame": 48228,
+          "percent": 81,
+          "status": 0,
+          "retry": 0,
+          "total": 92,
+          "damage": 70,
+          "clock": 8,
+          "minimum": 70,
+          "complete": 0
+        }
+      ],
+      "campaign_carrier": [
+        {
+          "frame": 48588,
+          "percent": 81,
+          "status": 0,
+          "retry": 0,
+          "energy": 42,
+          "capacity": 72,
+          "refill": 56
+        }
+      ]
+    },
+    {
+      "stage": 6,
+      "name": "DAIHIRYU I",
+      "alias": "GANRYO",
+      "family": "Daihiryu",
+      "attempts": [],
+      "results": [
+        {
+          "frame": 78043,
+          "percent": 0,
+          "status": 3,
+          "retry": 0,
+          "total": 9,
+          "damage": 0,
+          "clock": 54,
+          "minimum": 70,
+          "complete": 0
+        }
+      ],
+      "minimum": 70,
+      "wave_total": 9,
+      "carrier": [
+        {
+          "frame": 78433,
+          "percent": 0,
+          "status": 3,
+          "retry": 0,
+          "energy": 28,
+          "capacity": 80,
+          "refill": 0
+        }
+      ],
+      "campaign_results": [
+        {
+          "frame": 57581,
+          "percent": 94,
+          "status": 0,
+          "retry": 0,
+          "total": 19,
+          "damage": 17,
+          "clock": 8,
+          "minimum": 70,
+          "complete": 0
+        }
+      ],
+      "campaign_carrier": [
+        {
+          "frame": 57941,
+          "percent": 94,
+          "status": 0,
+          "retry": 0,
+          "energy": 23,
+          "capacity": 80,
+          "refill": 58
+        }
+      ],
+      "wave_total_firing": 19
+    },
+    {
+      "stage": 7,
+      "name": "ISE",
+      "alias": "CHOKO",
+      "family": "Navio",
+      "attempts": [
+        {
+          "frame": 86461,
+          "retry": 0,
+          "parts": {
+            "1": {
+              "index": 1,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FDC0",
+              "code": "468",
+              "frame": 86461
+            },
+            "2": {
+              "index": 2,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FDE0",
+              "code": "468",
+              "frame": 86463
+            },
+            "3": {
+              "index": 3,
+              "hp": 12,
+              "ref": "5F39",
+              "address": "FB40",
+              "code": "4C0",
+              "frame": 86499
+            },
+            "4": {
+              "index": 4,
+              "hp": 16,
+              "ref": "5F39",
+              "address": "FBC0",
+              "code": "720",
+              "frame": 86543
+            },
+            "5": {
+              "index": 5,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE00",
+              "code": "498",
+              "frame": 86595
+            },
+            "6": {
+              "index": 6,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE20",
+              "code": "498",
+              "frame": 86597
+            },
+            "7": {
+              "index": 7,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE40",
+              "code": "498",
+              "frame": 86623
+            },
+            "8": {
+              "index": 8,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE60",
+              "code": "498",
+              "frame": 86625
+            },
+            "9": {
+              "index": 9,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE80",
+              "code": "448",
+              "frame": 86661
+            },
+            "10": {
+              "index": 10,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FEA0",
+              "code": "448",
+              "frame": 86663
+            },
+            "11": {
+              "index": 11,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FEC0",
+              "code": "498",
+              "frame": 86689
+            },
+            "12": {
+              "index": 12,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FEE0",
+              "code": "498",
+              "frame": 86691
+            },
+            "13": {
+              "index": 13,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "FF00",
+              "code": "478",
+              "frame": 86711
+            },
+            "14": {
+              "index": 14,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "FF20",
+              "code": "478",
+              "frame": 86713
+            },
+            "15": {
+              "index": 15,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FF40",
+              "code": "498",
+              "frame": 86717
+            },
+            "16": {
+              "index": 16,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FF60",
+              "code": "498",
+              "frame": 86721
+            },
+            "17": {
+              "index": 17,
+              "hp": 16,
+              "ref": "5F39",
+              "address": "FC40",
+              "code": "720",
+              "frame": 86725
+            },
+            "18": {
+              "index": 18,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FF80",
+              "code": "498",
+              "frame": 86805
+            },
+            "19": {
+              "index": 19,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FFA0",
+              "code": "498",
+              "frame": 86809
+            },
+            "20": {
+              "index": 20,
+              "hp": 12,
+              "ref": "5F39",
+              "address": "FCC0",
+              "code": "4C0",
+              "frame": 86829
+            },
+            "21": {
+              "index": 21,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FFC0",
+              "code": "498",
+              "frame": 86831
+            },
+            "22": {
+              "index": 22,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "F7A0",
+              "code": "498",
+              "frame": 86833
+            }
+          },
+          "max_total": 132,
+          "max_count": 22
+        },
+        {
+          "frame": 91185,
+          "retry": 1,
+          "parts": {
+            "1": {
+              "index": 1,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FDC0",
+              "code": "468",
+              "frame": 91185
+            },
+            "2": {
+              "index": 2,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FDE0",
+              "code": "468",
+              "frame": 91187
+            },
+            "3": {
+              "index": 3,
+              "hp": 12,
+              "ref": "5F39",
+              "address": "FB40",
+              "code": "4C0",
+              "frame": 91223
+            },
+            "4": {
+              "index": 4,
+              "hp": 16,
+              "ref": "5F39",
+              "address": "FBC0",
+              "code": "720",
+              "frame": 91267
+            },
+            "5": {
+              "index": 5,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE00",
+              "code": "498",
+              "frame": 91319
+            },
+            "6": {
+              "index": 6,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE20",
+              "code": "498",
+              "frame": 91321
+            },
+            "7": {
+              "index": 7,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE40",
+              "code": "498",
+              "frame": 91347
+            },
+            "8": {
+              "index": 8,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE60",
+              "code": "498",
+              "frame": 91349
+            },
+            "9": {
+              "index": 9,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE80",
+              "code": "448",
+              "frame": 91385
+            },
+            "10": {
+              "index": 10,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FEA0",
+              "code": "448",
+              "frame": 91387
+            },
+            "11": {
+              "index": 11,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FEC0",
+              "code": "498",
+              "frame": 91413
+            },
+            "12": {
+              "index": 12,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FEE0",
+              "code": "498",
+              "frame": 91415
+            },
+            "13": {
+              "index": 13,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "FF00",
+              "code": "478",
+              "frame": 91435
+            },
+            "14": {
+              "index": 14,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "FF20",
+              "code": "478",
+              "frame": 91437
+            },
+            "15": {
+              "index": 15,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FF40",
+              "code": "498",
+              "frame": 91441
+            },
+            "16": {
+              "index": 16,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FF60",
+              "code": "498",
+              "frame": 91445
+            },
+            "17": {
+              "index": 17,
+              "hp": 16,
+              "ref": "5F39",
+              "address": "FC40",
+              "code": "720",
+              "frame": 91449
+            },
+            "18": {
+              "index": 18,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FF80",
+              "code": "498",
+              "frame": 91529
+            },
+            "19": {
+              "index": 19,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FFA0",
+              "code": "498",
+              "frame": 91533
+            },
+            "20": {
+              "index": 20,
+              "hp": 12,
+              "ref": "5F39",
+              "address": "FCC0",
+              "code": "4C0",
+              "frame": 91553
+            },
+            "21": {
+              "index": 21,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FFC0",
+              "code": "498",
+              "frame": 91555
+            },
+            "22": {
+              "index": 22,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "F7A0",
+              "code": "498",
+              "frame": 91557
+            }
+          },
+          "max_total": 132,
+          "max_count": 22
+        }
+      ],
+      "results": [
+        {
+          "frame": 88094,
+          "percent": 0,
+          "status": 1,
+          "retry": 0,
+          "total": 132,
+          "damage": 0,
+          "clock": 54,
+          "minimum": 70,
+          "complete": 0
+        },
+        {
+          "frame": 92818,
+          "percent": 0,
+          "status": 1,
+          "retry": 1,
+          "total": 132,
+          "damage": 0,
+          "clock": 54,
+          "minimum": 70,
+          "complete": 0
+        }
+      ],
+      "minimum": 70,
+      "carrier": [
+        {
+          "frame": 93208,
+          "percent": 0,
+          "status": 1,
+          "retry": 1,
+          "energy": 13,
+          "capacity": 80,
+          "refill": 0
+        }
+      ],
+      "parts": [
+        {
+          "index": 1,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FDC0",
+          "code": "468",
+          "frame": 86461
+        },
+        {
+          "index": 2,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FDE0",
+          "code": "468",
+          "frame": 86463
+        },
+        {
+          "index": 3,
+          "hp": 12,
+          "ref": "5F39",
+          "address": "FB40",
+          "code": "4C0",
+          "frame": 86499
+        },
+        {
+          "index": 4,
+          "hp": 16,
+          "ref": "5F39",
+          "address": "FBC0",
+          "code": "720",
+          "frame": 86543
+        },
+        {
+          "index": 5,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FE00",
+          "code": "498",
+          "frame": 86595
+        },
+        {
+          "index": 6,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FE20",
+          "code": "498",
+          "frame": 86597
+        },
+        {
+          "index": 7,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FE40",
+          "code": "498",
+          "frame": 86623
+        },
+        {
+          "index": 8,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FE60",
+          "code": "498",
+          "frame": 86625
+        },
+        {
+          "index": 9,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FE80",
+          "code": "448",
+          "frame": 86661
+        },
+        {
+          "index": 10,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FEA0",
+          "code": "448",
+          "frame": 86663
+        },
+        {
+          "index": 11,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FEC0",
+          "code": "498",
+          "frame": 86689
+        },
+        {
+          "index": 12,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FEE0",
+          "code": "498",
+          "frame": 86691
+        },
+        {
+          "index": 13,
+          "hp": 6,
+          "ref": "5AE3",
+          "address": "FF00",
+          "code": "478",
+          "frame": 86711
+        },
+        {
+          "index": 14,
+          "hp": 6,
+          "ref": "5AE3",
+          "address": "FF20",
+          "code": "478",
+          "frame": 86713
+        },
+        {
+          "index": 15,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FF40",
+          "code": "498",
+          "frame": 86717
+        },
+        {
+          "index": 16,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FF60",
+          "code": "498",
+          "frame": 86721
+        },
+        {
+          "index": 17,
+          "hp": 16,
+          "ref": "5F39",
+          "address": "FC40",
+          "code": "720",
+          "frame": 86725
+        },
+        {
+          "index": 18,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FF80",
+          "code": "498",
+          "frame": 86805
+        },
+        {
+          "index": 19,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FFA0",
+          "code": "498",
+          "frame": 86809
+        },
+        {
+          "index": 20,
+          "hp": 12,
+          "ref": "5F39",
+          "address": "FCC0",
+          "code": "4C0",
+          "frame": 86829
+        },
+        {
+          "index": 21,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FFC0",
+          "code": "498",
+          "frame": 86831
+        },
+        {
+          "index": 22,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "F7A0",
+          "code": "498",
+          "frame": 86833
+        }
+      ],
+      "total_hp": 132,
+      "native_total": 132,
+      "native_count": 22,
+      "campaign_results": [
+        {
+          "frame": 67404,
+          "percent": 100,
+          "status": 0,
+          "retry": 0,
+          "total": 132,
+          "damage": 132,
+          "clock": 8,
+          "minimum": 70,
+          "complete": 1
+        }
+      ],
+      "campaign_carrier": [
+        {
+          "frame": 67764,
+          "percent": 100,
+          "status": 0,
+          "retry": 0,
+          "energy": 31,
+          "capacity": 80,
+          "refill": 60
+        }
+      ]
+    },
+    {
+      "stage": 8,
+      "name": "HIRYU",
+      "alias": "ROSHUKU",
+      "family": "Navio",
+      "attempts": [
+        {
+          "frame": 93568,
+          "retry": 1,
+          "parts": {},
+          "max_total": 132,
+          "max_count": 22
+        },
+        {
+          "frame": 100838,
+          "retry": 0,
+          "parts": {
+            "1": {
+              "index": 1,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FDC0",
+              "code": "468",
+              "frame": 100838
+            },
+            "2": {
+              "index": 2,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FDE0",
+              "code": "468",
+              "frame": 100876
+            },
+            "3": {
+              "index": 3,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE00",
+              "code": "468",
+              "frame": 100916
+            },
+            "4": {
+              "index": 4,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "FE20",
+              "code": "478",
+              "frame": 100934
+            },
+            "5": {
+              "index": 5,
+              "hp": 8,
+              "ref": "5AE3",
+              "address": "FE40",
+              "code": "488",
+              "frame": 100964
+            },
+            "6": {
+              "index": 6,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "FE60",
+              "code": "478",
+              "frame": 100980
+            },
+            "7": {
+              "index": 7,
+              "hp": 8,
+              "ref": "5AE3",
+              "address": "FE80",
+              "code": "488",
+              "frame": 100996
+            },
+            "8": {
+              "index": 8,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FEA0",
+              "code": "468",
+              "frame": 101022
+            },
+            "9": {
+              "index": 9,
+              "hp": 8,
+              "ref": "5AE3",
+              "address": "FEC0",
+              "code": "488",
+              "frame": 101028
+            },
+            "10": {
+              "index": 10,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FEE0",
+              "code": "468",
+              "frame": 101052
+            },
+            "11": {
+              "index": 11,
+              "hp": 8,
+              "ref": "5AE3",
+              "address": "FF00",
+              "code": "488",
+              "frame": 101060
+            },
+            "12": {
+              "index": 12,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FF20",
+              "code": "468",
+              "frame": 101080
+            },
+            "13": {
+              "index": 13,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FF40",
+              "code": "468",
+              "frame": 101474
+            },
+            "14": {
+              "index": 14,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FF60",
+              "code": "468",
+              "frame": 101498
+            },
+            "15": {
+              "index": 15,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "FF80",
+              "code": "478",
+              "frame": 101568
+            },
+            "16": {
+              "index": 16,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "FFA0",
+              "code": "478",
+              "frame": 101700
+            },
+            "17": {
+              "index": 17,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "FDC0",
+              "code": "478",
+              "frame": 101744
+            },
+            "18": {
+              "index": 18,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FDE0",
+              "code": "468",
+              "frame": 101912
+            },
+            "19": {
+              "index": 19,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE00",
+              "code": "468",
+              "frame": 101914
+            }
+          },
+          "max_total": 102,
+          "max_count": 19
+        },
+        {
+          "frame": 105626,
+          "retry": 1,
+          "parts": {
+            "1": {
+              "index": 1,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FDC0",
+              "code": "468",
+              "frame": 105626
+            },
+            "2": {
+              "index": 2,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FDE0",
+              "code": "468",
+              "frame": 105664
+            },
+            "3": {
+              "index": 3,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE00",
+              "code": "468",
+              "frame": 105704
+            },
+            "4": {
+              "index": 4,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "FE20",
+              "code": "478",
+              "frame": 105722
+            },
+            "5": {
+              "index": 5,
+              "hp": 8,
+              "ref": "5AE3",
+              "address": "FE40",
+              "code": "488",
+              "frame": 105752
+            },
+            "6": {
+              "index": 6,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "FE60",
+              "code": "478",
+              "frame": 105768
+            },
+            "7": {
+              "index": 7,
+              "hp": 8,
+              "ref": "5AE3",
+              "address": "FE80",
+              "code": "488",
+              "frame": 105784
+            },
+            "8": {
+              "index": 8,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FEA0",
+              "code": "468",
+              "frame": 105810
+            },
+            "9": {
+              "index": 9,
+              "hp": 8,
+              "ref": "5AE3",
+              "address": "FEC0",
+              "code": "488",
+              "frame": 105816
+            },
+            "10": {
+              "index": 10,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FEE0",
+              "code": "468",
+              "frame": 105840
+            },
+            "11": {
+              "index": 11,
+              "hp": 8,
+              "ref": "5AE3",
+              "address": "FF00",
+              "code": "488",
+              "frame": 105848
+            },
+            "12": {
+              "index": 12,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FF20",
+              "code": "468",
+              "frame": 105868
+            },
+            "13": {
+              "index": 13,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FF40",
+              "code": "468",
+              "frame": 106262
+            },
+            "14": {
+              "index": 14,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FF60",
+              "code": "468",
+              "frame": 106286
+            },
+            "15": {
+              "index": 15,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "FF80",
+              "code": "478",
+              "frame": 106356
+            },
+            "16": {
+              "index": 16,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "FFA0",
+              "code": "478",
+              "frame": 106488
+            },
+            "17": {
+              "index": 17,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "FDC0",
+              "code": "478",
+              "frame": 106532
+            },
+            "18": {
+              "index": 18,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FDE0",
+              "code": "468",
+              "frame": 106700
+            },
+            "19": {
+              "index": 19,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE00",
+              "code": "468",
+              "frame": 106702
+            }
+          },
+          "max_total": 102,
+          "max_count": 19
+        }
+      ],
+      "results": [
+        {
+          "frame": 102933,
+          "percent": 0,
+          "status": 1,
+          "retry": 0,
+          "total": 102,
+          "damage": 0,
+          "clock": 54,
+          "minimum": 70,
+          "complete": 0
+        },
+        {
+          "frame": 107721,
+          "percent": 0,
+          "status": 1,
+          "retry": 1,
+          "total": 102,
+          "damage": 0,
+          "clock": 54,
+          "minimum": 70,
+          "complete": 0
+        }
+      ],
+      "minimum": 70,
+      "carrier": [
+        {
+          "frame": 108111,
+          "percent": 0,
+          "status": 1,
+          "retry": 1,
+          "energy": 18,
+          "capacity": 80,
+          "refill": 0
+        }
+      ],
+      "parts": [
+        {
+          "index": 1,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FDC0",
+          "code": "468",
+          "frame": 100838
+        },
+        {
+          "index": 2,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FDE0",
+          "code": "468",
+          "frame": 100876
+        },
+        {
+          "index": 3,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FE00",
+          "code": "468",
+          "frame": 100916
+        },
+        {
+          "index": 4,
+          "hp": 6,
+          "ref": "5AE3",
+          "address": "FE20",
+          "code": "478",
+          "frame": 100934
+        },
+        {
+          "index": 5,
+          "hp": 8,
+          "ref": "5AE3",
+          "address": "FE40",
+          "code": "488",
+          "frame": 100964
+        },
+        {
+          "index": 6,
+          "hp": 6,
+          "ref": "5AE3",
+          "address": "FE60",
+          "code": "478",
+          "frame": 100980
+        },
+        {
+          "index": 7,
+          "hp": 8,
+          "ref": "5AE3",
+          "address": "FE80",
+          "code": "488",
+          "frame": 100996
+        },
+        {
+          "index": 8,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FEA0",
+          "code": "468",
+          "frame": 101022
+        },
+        {
+          "index": 9,
+          "hp": 8,
+          "ref": "5AE3",
+          "address": "FEC0",
+          "code": "488",
+          "frame": 101028
+        },
+        {
+          "index": 10,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FEE0",
+          "code": "468",
+          "frame": 101052
+        },
+        {
+          "index": 11,
+          "hp": 8,
+          "ref": "5AE3",
+          "address": "FF00",
+          "code": "488",
+          "frame": 101060
+        },
+        {
+          "index": 12,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FF20",
+          "code": "468",
+          "frame": 101080
+        },
+        {
+          "index": 13,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FF40",
+          "code": "468",
+          "frame": 101474
+        },
+        {
+          "index": 14,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FF60",
+          "code": "468",
+          "frame": 101498
+        },
+        {
+          "index": 15,
+          "hp": 6,
+          "ref": "5AE3",
+          "address": "FF80",
+          "code": "478",
+          "frame": 101568
+        },
+        {
+          "index": 16,
+          "hp": 6,
+          "ref": "5AE3",
+          "address": "FFA0",
+          "code": "478",
+          "frame": 101700
+        },
+        {
+          "index": 17,
+          "hp": 6,
+          "ref": "5AE3",
+          "address": "FDC0",
+          "code": "478",
+          "frame": 101744
+        },
+        {
+          "index": 18,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FDE0",
+          "code": "468",
+          "frame": 101912
+        },
+        {
+          "index": 19,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FE00",
+          "code": "468",
+          "frame": 101914
+        }
+      ],
+      "total_hp": 102,
+      "native_total": 102,
+      "native_count": 19,
+      "campaign_results": [
+        {
+          "frame": 77696,
+          "percent": 85,
+          "status": 0,
+          "retry": 0,
+          "total": 102,
+          "damage": 80,
+          "clock": 8,
+          "minimum": 70,
+          "complete": 0
+        }
+      ],
+      "campaign_carrier": [
+        {
+          "frame": 78056,
+          "percent": 85,
+          "status": 0,
+          "retry": 0,
+          "energy": 27,
+          "capacity": 80,
+          "refill": 62
+        }
+      ]
+    },
+    {
+      "stage": 9,
+      "name": "AYAKO II",
+      "alias": "AYAKO II",
+      "family": "Ayako",
+      "attempts": [],
+      "results": [
+        {
+          "frame": 118252,
+          "percent": 0,
+          "status": 3,
+          "retry": 0,
+          "total": 0,
+          "damage": 0,
+          "clock": 53,
+          "minimum": 70,
+          "complete": 0
+        }
+      ],
+      "minimum": 70,
+      "carrier": [
+        {
+          "frame": 118642,
+          "percent": 0,
+          "status": 3,
+          "retry": 0,
+          "energy": 24,
+          "capacity": 88,
+          "refill": 0
+        }
+      ],
+      "cycles": 4,
+      "hp_per_cycle": 64,
+      "campaign_results": [
+        {
+          "frame": 85876,
+          "percent": 100,
+          "status": 0,
+          "retry": 0,
+          "total": 0,
+          "damage": 0,
+          "clock": 11,
+          "minimum": 70,
+          "complete": 0
+        }
+      ],
+      "campaign_carrier": [
+        {
+          "frame": 86236,
+          "percent": 100,
+          "status": 0,
+          "retry": 0,
+          "energy": 47,
+          "capacity": 88,
+          "refill": 64
+        }
+      ]
+    },
+    {
+      "stage": 10,
+      "name": "MUTSU",
+      "alias": "KAYU",
+      "family": "Navio",
+      "attempts": [
+        {
+          "frame": 126364,
+          "retry": 0,
+          "parts": {
+            "1": {
+              "index": 1,
+              "hp": 18,
+              "ref": "5F39",
+              "address": "FAC0",
+              "code": "520",
+              "frame": 126364
+            },
+            "2": {
+              "index": 2,
+              "hp": 18,
+              "ref": "5F39",
+              "address": "FB40",
+              "code": "520",
+              "frame": 126420
+            },
+            "3": {
+              "index": 3,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FDC0",
+              "code": "498",
+              "frame": 126518
+            },
+            "4": {
+              "index": 4,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FDE0",
+              "code": "498",
+              "frame": 126520
+            },
+            "5": {
+              "index": 5,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "FE00",
+              "code": "478",
+              "frame": 126530
+            },
+            "6": {
+              "index": 6,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "FE20",
+              "code": "478",
+              "frame": 126532
+            },
+            "7": {
+              "index": 7,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE40",
+              "code": "498",
+              "frame": 126534
+            },
+            "8": {
+              "index": 8,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE60",
+              "code": "498",
+              "frame": 126536
+            },
+            "9": {
+              "index": 9,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE80",
+              "code": "468",
+              "frame": 126592
+            },
+            "10": {
+              "index": 10,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FEA0",
+              "code": "468",
+              "frame": 126594
+            },
+            "11": {
+              "index": 11,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "FEC0",
+              "code": "478",
+              "frame": 126608
+            },
+            "12": {
+              "index": 12,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "FEE0",
+              "code": "478",
+              "frame": 126610
+            },
+            "13": {
+              "index": 13,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FF00",
+              "code": "498",
+              "frame": 126688
+            },
+            "14": {
+              "index": 14,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FF20",
+              "code": "498",
+              "frame": 126690
+            },
+            "15": {
+              "index": 15,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FF40",
+              "code": "498",
+              "frame": 126710
+            },
+            "16": {
+              "index": 16,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FF60",
+              "code": "498",
+              "frame": 126714
+            },
+            "17": {
+              "index": 17,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FF80",
+              "code": "498",
+              "frame": 126736
+            },
+            "18": {
+              "index": 18,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FFA0",
+              "code": "498",
+              "frame": 126738
+            },
+            "19": {
+              "index": 19,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "FFC0",
+              "code": "478",
+              "frame": 126748
+            },
+            "20": {
+              "index": 20,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "F7A0",
+              "code": "478",
+              "frame": 126750
+            },
+            "21": {
+              "index": 21,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "F780",
+              "code": "498",
+              "frame": 126762
+            },
+            "22": {
+              "index": 22,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "F760",
+              "code": "498",
+              "frame": 126766
+            },
+            "23": {
+              "index": 23,
+              "hp": 18,
+              "ref": "5F39",
+              "address": "FBC0",
+              "code": "520",
+              "frame": 126784
+            },
+            "24": {
+              "index": 24,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "F720",
+              "code": "468",
+              "frame": 126796
+            },
+            "25": {
+              "index": 25,
+              "hp": 18,
+              "ref": "5F39",
+              "address": "FC40",
+              "code": "520",
+              "frame": 126836
+            }
+          },
+          "max_total": 168,
+          "max_count": 25
+        },
+        {
+          "frame": 131184,
+          "retry": 1,
+          "parts": {
+            "1": {
+              "index": 1,
+              "hp": 18,
+              "ref": "5F39",
+              "address": "FAC0",
+              "code": "520",
+              "frame": 131184
+            },
+            "2": {
+              "index": 2,
+              "hp": 18,
+              "ref": "5F39",
+              "address": "FB40",
+              "code": "520",
+              "frame": 131240
+            },
+            "3": {
+              "index": 3,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FDC0",
+              "code": "498",
+              "frame": 131338
+            },
+            "4": {
+              "index": 4,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FDE0",
+              "code": "498",
+              "frame": 131340
+            },
+            "5": {
+              "index": 5,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "FE00",
+              "code": "478",
+              "frame": 131350
+            },
+            "6": {
+              "index": 6,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "FE20",
+              "code": "478",
+              "frame": 131352
+            },
+            "7": {
+              "index": 7,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE40",
+              "code": "498",
+              "frame": 131354
+            },
+            "8": {
+              "index": 8,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE60",
+              "code": "498",
+              "frame": 131356
+            },
+            "9": {
+              "index": 9,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE80",
+              "code": "468",
+              "frame": 131412
+            },
+            "10": {
+              "index": 10,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FEA0",
+              "code": "468",
+              "frame": 131414
+            },
+            "11": {
+              "index": 11,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "FEC0",
+              "code": "478",
+              "frame": 131428
+            },
+            "12": {
+              "index": 12,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "FEE0",
+              "code": "478",
+              "frame": 131430
+            },
+            "13": {
+              "index": 13,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FF00",
+              "code": "498",
+              "frame": 131508
+            },
+            "14": {
+              "index": 14,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FF20",
+              "code": "498",
+              "frame": 131510
+            },
+            "15": {
+              "index": 15,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FF40",
+              "code": "498",
+              "frame": 131530
+            },
+            "16": {
+              "index": 16,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FF60",
+              "code": "498",
+              "frame": 131534
+            },
+            "17": {
+              "index": 17,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FF80",
+              "code": "498",
+              "frame": 131556
+            },
+            "18": {
+              "index": 18,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FFA0",
+              "code": "498",
+              "frame": 131558
+            },
+            "19": {
+              "index": 19,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "FFC0",
+              "code": "478",
+              "frame": 131568
+            },
+            "20": {
+              "index": 20,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "F7A0",
+              "code": "478",
+              "frame": 131570
+            },
+            "21": {
+              "index": 21,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "F780",
+              "code": "498",
+              "frame": 131582
+            },
+            "22": {
+              "index": 22,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "F760",
+              "code": "498",
+              "frame": 131586
+            },
+            "23": {
+              "index": 23,
+              "hp": 18,
+              "ref": "5F39",
+              "address": "FBC0",
+              "code": "520",
+              "frame": 131604
+            },
+            "24": {
+              "index": 24,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "F720",
+              "code": "468",
+              "frame": 131616
+            },
+            "25": {
+              "index": 25,
+              "hp": 18,
+              "ref": "5F39",
+              "address": "FC40",
+              "code": "520",
+              "frame": 131656
+            }
+          },
+          "max_total": 168,
+          "max_count": 25
+        }
+      ],
+      "results": [
+        {
+          "frame": 128399,
+          "percent": 0,
+          "status": 1,
+          "retry": 0,
+          "total": 168,
+          "damage": 0,
+          "clock": 53,
+          "minimum": 70,
+          "complete": 0
+        },
+        {
+          "frame": 133219,
+          "percent": 0,
+          "status": 1,
+          "retry": 1,
+          "total": 168,
+          "damage": 0,
+          "clock": 53,
+          "minimum": 70,
+          "complete": 0
+        }
+      ],
+      "minimum": 70,
+      "carrier": [
+        {
+          "frame": 133609,
+          "percent": 0,
+          "status": 1,
+          "retry": 1,
+          "energy": 29,
+          "capacity": 88,
+          "refill": 0
+        }
+      ],
+      "parts": [
+        {
+          "index": 1,
+          "hp": 18,
+          "ref": "5F39",
+          "address": "FAC0",
+          "code": "520",
+          "frame": 126364
+        },
+        {
+          "index": 2,
+          "hp": 18,
+          "ref": "5F39",
+          "address": "FB40",
+          "code": "520",
+          "frame": 126420
+        },
+        {
+          "index": 3,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FDC0",
+          "code": "498",
+          "frame": 126518
+        },
+        {
+          "index": 4,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FDE0",
+          "code": "498",
+          "frame": 126520
+        },
+        {
+          "index": 5,
+          "hp": 6,
+          "ref": "5AE3",
+          "address": "FE00",
+          "code": "478",
+          "frame": 126530
+        },
+        {
+          "index": 6,
+          "hp": 6,
+          "ref": "5AE3",
+          "address": "FE20",
+          "code": "478",
+          "frame": 126532
+        },
+        {
+          "index": 7,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FE40",
+          "code": "498",
+          "frame": 126534
+        },
+        {
+          "index": 8,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FE60",
+          "code": "498",
+          "frame": 126536
+        },
+        {
+          "index": 9,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FE80",
+          "code": "468",
+          "frame": 126592
+        },
+        {
+          "index": 10,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FEA0",
+          "code": "468",
+          "frame": 126594
+        },
+        {
+          "index": 11,
+          "hp": 6,
+          "ref": "5AE3",
+          "address": "FEC0",
+          "code": "478",
+          "frame": 126608
+        },
+        {
+          "index": 12,
+          "hp": 6,
+          "ref": "5AE3",
+          "address": "FEE0",
+          "code": "478",
+          "frame": 126610
+        },
+        {
+          "index": 13,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FF00",
+          "code": "498",
+          "frame": 126688
+        },
+        {
+          "index": 14,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FF20",
+          "code": "498",
+          "frame": 126690
+        },
+        {
+          "index": 15,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FF40",
+          "code": "498",
+          "frame": 126710
+        },
+        {
+          "index": 16,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FF60",
+          "code": "498",
+          "frame": 126714
+        },
+        {
+          "index": 17,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FF80",
+          "code": "498",
+          "frame": 126736
+        },
+        {
+          "index": 18,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FFA0",
+          "code": "498",
+          "frame": 126738
+        },
+        {
+          "index": 19,
+          "hp": 6,
+          "ref": "5AE3",
+          "address": "FFC0",
+          "code": "478",
+          "frame": 126748
+        },
+        {
+          "index": 20,
+          "hp": 6,
+          "ref": "5AE3",
+          "address": "F7A0",
+          "code": "478",
+          "frame": 126750
+        },
+        {
+          "index": 21,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "F780",
+          "code": "498",
+          "frame": 126762
+        },
+        {
+          "index": 22,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "F760",
+          "code": "498",
+          "frame": 126766
+        },
+        {
+          "index": 23,
+          "hp": 18,
+          "ref": "5F39",
+          "address": "FBC0",
+          "code": "520",
+          "frame": 126784
+        },
+        {
+          "index": 24,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "F720",
+          "code": "468",
+          "frame": 126796
+        },
+        {
+          "index": 25,
+          "hp": 18,
+          "ref": "5F39",
+          "address": "FC40",
+          "code": "520",
+          "frame": 126836
+        }
+      ],
+      "total_hp": 168,
+      "native_total": 168,
+      "native_count": 25,
+      "campaign_results": [
+        {
+          "frame": 96208,
+          "percent": 86,
+          "status": 0,
+          "retry": 0,
+          "total": 172,
+          "damage": 147,
+          "clock": 11,
+          "minimum": 70,
+          "complete": 0
+        }
+      ],
+      "campaign_carrier": [
+        {
+          "frame": 96568,
+          "percent": 86,
+          "status": 0,
+          "retry": 0,
+          "energy": 73,
+          "capacity": 88,
+          "refill": 66
+        }
+      ]
+    },
+    {
+      "stage": 11,
+      "name": "DAIHIRYU II",
+      "alias": "BUNSHU",
+      "family": "Daihiryu",
+      "attempts": [],
+      "results": [
+        {
+          "frame": 142611,
+          "percent": 0,
+          "status": 3,
+          "retry": 0,
+          "total": 10,
+          "damage": 0,
+          "clock": 53,
+          "minimum": 70,
+          "complete": 0
+        }
+      ],
+      "minimum": 70,
+      "wave_total": 10,
+      "carrier": [
+        {
+          "frame": 143001,
+          "percent": 0,
+          "status": 3,
+          "retry": 0,
+          "energy": 20,
+          "capacity": 88,
+          "refill": 0
+        }
+      ],
+      "campaign_results": [
+        {
+          "frame": 105789,
+          "percent": 91,
+          "status": 0,
+          "retry": 0,
+          "total": 19,
+          "damage": 18,
+          "clock": 11,
+          "minimum": 70,
+          "complete": 0
+        }
+      ],
+      "campaign_carrier": [
+        {
+          "frame": 106149,
+          "percent": 91,
+          "status": 0,
+          "retry": 0,
+          "energy": 37,
+          "capacity": 88,
+          "refill": 68
+        }
+      ],
+      "wave_total_firing": 19
+    },
+    {
+      "stage": 12,
+      "name": "YAMASHIRO",
+      "alias": "CHOJIN",
+      "family": "Navio",
+      "attempts": [
+        {
+          "frame": 151041,
+          "retry": 0,
+          "parts": {
+            "1": {
+              "index": 1,
+              "hp": 12,
+              "ref": "5F39",
+              "address": "FAC0",
+              "code": "4C0",
+              "frame": 151041
+            },
+            "2": {
+              "index": 2,
+              "hp": 16,
+              "ref": "5F39",
+              "address": "FB40",
+              "code": "720",
+              "frame": 151099
+            },
+            "3": {
+              "index": 3,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FDC0",
+              "code": "468",
+              "frame": 151165
+            },
+            "4": {
+              "index": 4,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FDE0",
+              "code": "468",
+              "frame": 151167
+            },
+            "5": {
+              "index": 5,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE00",
+              "code": "498",
+              "frame": 151185
+            },
+            "6": {
+              "index": 6,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE20",
+              "code": "498",
+              "frame": 151187
+            },
+            "7": {
+              "index": 7,
+              "hp": 12,
+              "ref": "5F39",
+              "address": "FBC0",
+              "code": "4C0",
+              "frame": 151203
+            },
+            "8": {
+              "index": 8,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE40",
+              "code": "498",
+              "frame": 151215
+            },
+            "9": {
+              "index": 9,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE60",
+              "code": "498",
+              "frame": 151217
+            },
+            "10": {
+              "index": 10,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE80",
+              "code": "498",
+              "frame": 151257
+            },
+            "11": {
+              "index": 11,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FEA0",
+              "code": "498",
+              "frame": 151259
+            },
+            "12": {
+              "index": 12,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FEC0",
+              "code": "498",
+              "frame": 151261
+            },
+            "13": {
+              "index": 13,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FEE0",
+              "code": "468",
+              "frame": 151279
+            },
+            "14": {
+              "index": 14,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FF00",
+              "code": "468",
+              "frame": 151281
+            },
+            "15": {
+              "index": 15,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FF20",
+              "code": "498",
+              "frame": 151363
+            },
+            "16": {
+              "index": 16,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FF40",
+              "code": "498",
+              "frame": 151365
+            },
+            "17": {
+              "index": 17,
+              "hp": 12,
+              "ref": "5F39",
+              "address": "FC40",
+              "code": "4C0",
+              "frame": 151369
+            },
+            "18": {
+              "index": 18,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FF60",
+              "code": "498",
+              "frame": 151411
+            },
+            "19": {
+              "index": 19,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FF80",
+              "code": "498",
+              "frame": 151413
+            },
+            "20": {
+              "index": 20,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "FFA0",
+              "code": "478",
+              "frame": 151453
+            },
+            "21": {
+              "index": 21,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "FFC0",
+              "code": "478",
+              "frame": 151455
+            },
+            "22": {
+              "index": 22,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "F7A0",
+              "code": "498",
+              "frame": 151457
+            },
+            "23": {
+              "index": 23,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "F780",
+              "code": "498",
+              "frame": 151459
+            },
+            "24": {
+              "index": 24,
+              "hp": 16,
+              "ref": "5F39",
+              "address": "FCC0",
+              "code": "720",
+              "frame": 151483
+            },
+            "25": {
+              "index": 25,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "F760",
+              "code": "498",
+              "frame": 151497
+            },
+            "26": {
+              "index": 26,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "F740",
+              "code": "498",
+              "frame": 151499
+            },
+            "27": {
+              "index": 27,
+              "hp": 12,
+              "ref": "5F39",
+              "address": "FD40",
+              "code": "4C0",
+              "frame": 151527
+            }
+          },
+          "max_total": 168,
+          "max_count": 27
+        },
+        {
+          "frame": 156053,
+          "retry": 1,
+          "parts": {
+            "1": {
+              "index": 1,
+              "hp": 12,
+              "ref": "5F39",
+              "address": "FAC0",
+              "code": "4C0",
+              "frame": 156053
+            },
+            "2": {
+              "index": 2,
+              "hp": 16,
+              "ref": "5F39",
+              "address": "FB40",
+              "code": "720",
+              "frame": 156111
+            },
+            "3": {
+              "index": 3,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FDC0",
+              "code": "468",
+              "frame": 156177
+            },
+            "4": {
+              "index": 4,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FDE0",
+              "code": "468",
+              "frame": 156179
+            },
+            "5": {
+              "index": 5,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE00",
+              "code": "498",
+              "frame": 156197
+            },
+            "6": {
+              "index": 6,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE20",
+              "code": "498",
+              "frame": 156199
+            },
+            "7": {
+              "index": 7,
+              "hp": 12,
+              "ref": "5F39",
+              "address": "FBC0",
+              "code": "4C0",
+              "frame": 156215
+            },
+            "8": {
+              "index": 8,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE40",
+              "code": "498",
+              "frame": 156227
+            },
+            "9": {
+              "index": 9,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE60",
+              "code": "498",
+              "frame": 156229
+            },
+            "10": {
+              "index": 10,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE80",
+              "code": "498",
+              "frame": 156269
+            },
+            "11": {
+              "index": 11,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FEA0",
+              "code": "498",
+              "frame": 156271
+            },
+            "12": {
+              "index": 12,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FEC0",
+              "code": "498",
+              "frame": 156273
+            },
+            "13": {
+              "index": 13,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FEE0",
+              "code": "468",
+              "frame": 156291
+            },
+            "14": {
+              "index": 14,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FF00",
+              "code": "468",
+              "frame": 156293
+            },
+            "15": {
+              "index": 15,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FF20",
+              "code": "498",
+              "frame": 156375
+            },
+            "16": {
+              "index": 16,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FF40",
+              "code": "498",
+              "frame": 156377
+            },
+            "17": {
+              "index": 17,
+              "hp": 12,
+              "ref": "5F39",
+              "address": "FC40",
+              "code": "4C0",
+              "frame": 156381
+            },
+            "18": {
+              "index": 18,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FF60",
+              "code": "498",
+              "frame": 156423
+            },
+            "19": {
+              "index": 19,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FF80",
+              "code": "498",
+              "frame": 156425
+            },
+            "20": {
+              "index": 20,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "FFA0",
+              "code": "478",
+              "frame": 156465
+            },
+            "21": {
+              "index": 21,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "FFC0",
+              "code": "478",
+              "frame": 156467
+            },
+            "22": {
+              "index": 22,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "F7A0",
+              "code": "498",
+              "frame": 156469
+            },
+            "23": {
+              "index": 23,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "F780",
+              "code": "498",
+              "frame": 156471
+            },
+            "24": {
+              "index": 24,
+              "hp": 16,
+              "ref": "5F39",
+              "address": "FCC0",
+              "code": "720",
+              "frame": 156495
+            },
+            "25": {
+              "index": 25,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "F760",
+              "code": "498",
+              "frame": 156509
+            },
+            "26": {
+              "index": 26,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "F740",
+              "code": "498",
+              "frame": 156511
+            },
+            "27": {
+              "index": 27,
+              "hp": 12,
+              "ref": "5F39",
+              "address": "FD40",
+              "code": "4C0",
+              "frame": 156539
+            }
+          },
+          "max_total": 168,
+          "max_count": 27
+        }
+      ],
+      "results": [
+        {
+          "frame": 152950,
+          "percent": 0,
+          "status": 1,
+          "retry": 0,
+          "total": 168,
+          "damage": 0,
+          "clock": 53,
+          "minimum": 70,
+          "complete": 0
+        },
+        {
+          "frame": 157963,
+          "percent": 0,
+          "status": 1,
+          "retry": 1,
+          "total": 168,
+          "damage": 0,
+          "clock": 53,
+          "minimum": 70,
+          "complete": 0
+        }
+      ],
+      "minimum": 70,
+      "carrier": [
+        {
+          "frame": 158353,
+          "percent": 0,
+          "status": 1,
+          "retry": 1,
+          "energy": 23,
+          "capacity": 96,
+          "refill": 0
+        }
+      ],
+      "parts": [
+        {
+          "index": 1,
+          "hp": 12,
+          "ref": "5F39",
+          "address": "FAC0",
+          "code": "4C0",
+          "frame": 151041
+        },
+        {
+          "index": 2,
+          "hp": 16,
+          "ref": "5F39",
+          "address": "FB40",
+          "code": "720",
+          "frame": 151099
+        },
+        {
+          "index": 3,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FDC0",
+          "code": "468",
+          "frame": 151165
+        },
+        {
+          "index": 4,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FDE0",
+          "code": "468",
+          "frame": 151167
+        },
+        {
+          "index": 5,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FE00",
+          "code": "498",
+          "frame": 151185
+        },
+        {
+          "index": 6,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FE20",
+          "code": "498",
+          "frame": 151187
+        },
+        {
+          "index": 7,
+          "hp": 12,
+          "ref": "5F39",
+          "address": "FBC0",
+          "code": "4C0",
+          "frame": 151203
+        },
+        {
+          "index": 8,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FE40",
+          "code": "498",
+          "frame": 151215
+        },
+        {
+          "index": 9,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FE60",
+          "code": "498",
+          "frame": 151217
+        },
+        {
+          "index": 10,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FE80",
+          "code": "498",
+          "frame": 151257
+        },
+        {
+          "index": 11,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FEA0",
+          "code": "498",
+          "frame": 151259
+        },
+        {
+          "index": 12,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FEC0",
+          "code": "498",
+          "frame": 151261
+        },
+        {
+          "index": 13,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FEE0",
+          "code": "468",
+          "frame": 151279
+        },
+        {
+          "index": 14,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FF00",
+          "code": "468",
+          "frame": 151281
+        },
+        {
+          "index": 15,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FF20",
+          "code": "498",
+          "frame": 151363
+        },
+        {
+          "index": 16,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FF40",
+          "code": "498",
+          "frame": 151365
+        },
+        {
+          "index": 17,
+          "hp": 12,
+          "ref": "5F39",
+          "address": "FC40",
+          "code": "4C0",
+          "frame": 151369
+        },
+        {
+          "index": 18,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FF60",
+          "code": "498",
+          "frame": 151411
+        },
+        {
+          "index": 19,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FF80",
+          "code": "498",
+          "frame": 151413
+        },
+        {
+          "index": 20,
+          "hp": 6,
+          "ref": "5AE3",
+          "address": "FFA0",
+          "code": "478",
+          "frame": 151453
+        },
+        {
+          "index": 21,
+          "hp": 6,
+          "ref": "5AE3",
+          "address": "FFC0",
+          "code": "478",
+          "frame": 151455
+        },
+        {
+          "index": 22,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "F7A0",
+          "code": "498",
+          "frame": 151457
+        },
+        {
+          "index": 23,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "F780",
+          "code": "498",
+          "frame": 151459
+        },
+        {
+          "index": 24,
+          "hp": 16,
+          "ref": "5F39",
+          "address": "FCC0",
+          "code": "720",
+          "frame": 151483
+        },
+        {
+          "index": 25,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "F760",
+          "code": "498",
+          "frame": 151497
+        },
+        {
+          "index": 26,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "F740",
+          "code": "498",
+          "frame": 151499
+        },
+        {
+          "index": 27,
+          "hp": 12,
+          "ref": "5F39",
+          "address": "FD40",
+          "code": "4C0",
+          "frame": 151527
+        }
+      ],
+      "total_hp": 168,
+      "native_total": 168,
+      "native_count": 27,
+      "campaign_results": [
+        {
+          "frame": 116321,
+          "percent": 90,
+          "status": 0,
+          "retry": 0,
+          "total": 168,
+          "damage": 147,
+          "clock": 11,
+          "minimum": 70,
+          "complete": 0
+        }
+      ],
+      "campaign_carrier": [
+        {
+          "frame": 116681,
+          "percent": 90,
+          "status": 0,
+          "retry": 0,
+          "energy": 42,
+          "capacity": 96,
+          "refill": 70
+        }
+      ]
+    },
+    {
+      "stage": 13,
+      "name": "SORYU",
+      "alias": "RIJU",
+      "family": "Navio",
+      "attempts": [
+        {
+          "frame": 158713,
+          "retry": 1,
+          "parts": {},
+          "max_total": 168,
+          "max_count": 27
+        },
+        {
+          "frame": 165983,
+          "retry": 0,
+          "parts": {
+            "1": {
+              "index": 1,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE80",
+              "code": "468",
+              "frame": 165983
+            },
+            "2": {
+              "index": 2,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FEA0",
+              "code": "468",
+              "frame": 166021
+            },
+            "3": {
+              "index": 3,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "F780",
+              "code": "468",
+              "frame": 166061
+            },
+            "4": {
+              "index": 4,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "FDE0",
+              "code": "478",
+              "frame": 166079
+            },
+            "5": {
+              "index": 5,
+              "hp": 8,
+              "ref": "5AE3",
+              "address": "F760",
+              "code": "488",
+              "frame": 166109
+            },
+            "6": {
+              "index": 6,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "FE00",
+              "code": "478",
+              "frame": 166125
+            },
+            "7": {
+              "index": 7,
+              "hp": 8,
+              "ref": "5AE3",
+              "address": "FE40",
+              "code": "488",
+              "frame": 166141
+            },
+            "8": {
+              "index": 8,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE20",
+              "code": "468",
+              "frame": 166167
+            },
+            "9": {
+              "index": 9,
+              "hp": 8,
+              "ref": "5AE3",
+              "address": "F740",
+              "code": "488",
+              "frame": 166173
+            },
+            "10": {
+              "index": 10,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FF80",
+              "code": "468",
+              "frame": 166197
+            },
+            "11": {
+              "index": 11,
+              "hp": 8,
+              "ref": "5AE3",
+              "address": "FFC0",
+              "code": "488",
+              "frame": 166205
+            },
+            "12": {
+              "index": 12,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FFA0",
+              "code": "468",
+              "frame": 166225
+            },
+            "13": {
+              "index": 13,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "F6A0",
+              "code": "468",
+              "frame": 166395
+            },
+            "14": {
+              "index": 14,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FF40",
+              "code": "468",
+              "frame": 166419
+            },
+            "15": {
+              "index": 15,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "FF00",
+              "code": "478",
+              "frame": 166553
+            },
+            "16": {
+              "index": 16,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "FF60",
+              "code": "478",
+              "frame": 166557
+            },
+            "17": {
+              "index": 17,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "FE60",
+              "code": "478",
+              "frame": 166601
+            },
+            "18": {
+              "index": 18,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FDC0",
+              "code": "468",
+              "frame": 166769
+            },
+            "19": {
+              "index": 19,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FDE0",
+              "code": "468",
+              "frame": 166771
+            }
+          },
+          "max_total": 102,
+          "max_count": 19
+        },
+        {
+          "frame": 170451,
+          "retry": 1,
+          "parts": {
+            "1": {
+              "index": 1,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE80",
+              "code": "468",
+              "frame": 170451
+            },
+            "2": {
+              "index": 2,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FEA0",
+              "code": "468",
+              "frame": 170489
+            },
+            "3": {
+              "index": 3,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "F780",
+              "code": "468",
+              "frame": 170529
+            },
+            "4": {
+              "index": 4,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "FDE0",
+              "code": "478",
+              "frame": 170547
+            },
+            "5": {
+              "index": 5,
+              "hp": 8,
+              "ref": "5AE3",
+              "address": "F760",
+              "code": "488",
+              "frame": 170577
+            },
+            "6": {
+              "index": 6,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "FE00",
+              "code": "478",
+              "frame": 170593
+            },
+            "7": {
+              "index": 7,
+              "hp": 8,
+              "ref": "5AE3",
+              "address": "FE40",
+              "code": "488",
+              "frame": 170609
+            },
+            "8": {
+              "index": 8,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE20",
+              "code": "468",
+              "frame": 170635
+            },
+            "9": {
+              "index": 9,
+              "hp": 8,
+              "ref": "5AE3",
+              "address": "F740",
+              "code": "488",
+              "frame": 170641
+            },
+            "10": {
+              "index": 10,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FF80",
+              "code": "468",
+              "frame": 170665
+            },
+            "11": {
+              "index": 11,
+              "hp": 8,
+              "ref": "5AE3",
+              "address": "FFC0",
+              "code": "488",
+              "frame": 170673
+            },
+            "12": {
+              "index": 12,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FFA0",
+              "code": "468",
+              "frame": 170693
+            },
+            "13": {
+              "index": 13,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "F6A0",
+              "code": "468",
+              "frame": 170863
+            },
+            "14": {
+              "index": 14,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FF40",
+              "code": "468",
+              "frame": 170887
+            },
+            "15": {
+              "index": 15,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "FF00",
+              "code": "478",
+              "frame": 171021
+            },
+            "16": {
+              "index": 16,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "FF60",
+              "code": "478",
+              "frame": 171025
+            },
+            "17": {
+              "index": 17,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "FE60",
+              "code": "478",
+              "frame": 171069
+            },
+            "18": {
+              "index": 18,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FDC0",
+              "code": "468",
+              "frame": 171237
+            },
+            "19": {
+              "index": 19,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FDE0",
+              "code": "468",
+              "frame": 171239
+            }
+          },
+          "max_total": 102,
+          "max_count": 19
+        }
+      ],
+      "results": [
+        {
+          "frame": 167758,
+          "percent": 0,
+          "status": 1,
+          "retry": 0,
+          "total": 102,
+          "damage": 0,
+          "clock": 53,
+          "minimum": 70,
+          "complete": 0
+        },
+        {
+          "frame": 172226,
+          "percent": 0,
+          "status": 1,
+          "retry": 1,
+          "total": 102,
+          "damage": 0,
+          "clock": 53,
+          "minimum": 70,
+          "complete": 0
+        }
+      ],
+      "minimum": 70,
+      "carrier": [
+        {
+          "frame": 172616,
+          "percent": 0,
+          "status": 1,
+          "retry": 1,
+          "energy": 32,
+          "capacity": 96,
+          "refill": 0
+        }
+      ],
+      "parts": [
+        {
+          "index": 1,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FE80",
+          "code": "468",
+          "frame": 165983
+        },
+        {
+          "index": 2,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FEA0",
+          "code": "468",
+          "frame": 166021
+        },
+        {
+          "index": 3,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "F780",
+          "code": "468",
+          "frame": 166061
+        },
+        {
+          "index": 4,
+          "hp": 6,
+          "ref": "5AE3",
+          "address": "FDE0",
+          "code": "478",
+          "frame": 166079
+        },
+        {
+          "index": 5,
+          "hp": 8,
+          "ref": "5AE3",
+          "address": "F760",
+          "code": "488",
+          "frame": 166109
+        },
+        {
+          "index": 6,
+          "hp": 6,
+          "ref": "5AE3",
+          "address": "FE00",
+          "code": "478",
+          "frame": 166125
+        },
+        {
+          "index": 7,
+          "hp": 8,
+          "ref": "5AE3",
+          "address": "FE40",
+          "code": "488",
+          "frame": 166141
+        },
+        {
+          "index": 8,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FE20",
+          "code": "468",
+          "frame": 166167
+        },
+        {
+          "index": 9,
+          "hp": 8,
+          "ref": "5AE3",
+          "address": "F740",
+          "code": "488",
+          "frame": 166173
+        },
+        {
+          "index": 10,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FF80",
+          "code": "468",
+          "frame": 166197
+        },
+        {
+          "index": 11,
+          "hp": 8,
+          "ref": "5AE3",
+          "address": "FFC0",
+          "code": "488",
+          "frame": 166205
+        },
+        {
+          "index": 12,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FFA0",
+          "code": "468",
+          "frame": 166225
+        },
+        {
+          "index": 13,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "F6A0",
+          "code": "468",
+          "frame": 166395
+        },
+        {
+          "index": 14,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FF40",
+          "code": "468",
+          "frame": 166419
+        },
+        {
+          "index": 15,
+          "hp": 6,
+          "ref": "5AE3",
+          "address": "FF00",
+          "code": "478",
+          "frame": 166553
+        },
+        {
+          "index": 16,
+          "hp": 6,
+          "ref": "5AE3",
+          "address": "FF60",
+          "code": "478",
+          "frame": 166557
+        },
+        {
+          "index": 17,
+          "hp": 6,
+          "ref": "5AE3",
+          "address": "FE60",
+          "code": "478",
+          "frame": 166601
+        },
+        {
+          "index": 18,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FDC0",
+          "code": "468",
+          "frame": 166769
+        },
+        {
+          "index": 19,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FDE0",
+          "code": "468",
+          "frame": 166771
+        }
+      ],
+      "total_hp": 102,
+      "native_total": 102,
+      "native_count": 19,
+      "campaign_results": [
+        {
+          "frame": 126313,
+          "percent": 84,
+          "status": 0,
+          "retry": 0,
+          "total": 102,
+          "damage": 79,
+          "clock": 11,
+          "minimum": 70,
+          "complete": 0
+        }
+      ],
+      "campaign_carrier": [
+        {
+          "frame": 126673,
+          "percent": 84,
+          "status": 0,
+          "retry": 0,
+          "energy": 46,
+          "capacity": 96,
+          "refill": 72
+        }
+      ]
+    },
+    {
+      "stage": 14,
+      "name": "AYAKO III",
+      "alias": "AYAKO III",
+      "family": "Ayako",
+      "attempts": [],
+      "results": [
+        {
+          "frame": 182780,
+          "percent": 0,
+          "status": 3,
+          "retry": 0,
+          "total": 0,
+          "damage": 0,
+          "clock": 53,
+          "minimum": 70,
+          "complete": 0
+        }
+      ],
+      "minimum": 70,
+      "carrier": [
+        {
+          "frame": 183170,
+          "percent": 0,
+          "status": 3,
+          "retry": 0,
+          "energy": 17,
+          "capacity": 96,
+          "refill": 0
+        }
+      ],
+      "cycles": 5,
+      "hp_per_cycle": 64,
+      "campaign_results": [
+        {
+          "frame": 134662,
+          "percent": 90,
+          "status": 0,
+          "retry": 0,
+          "total": 0,
+          "damage": 0,
+          "clock": 13,
+          "minimum": 70,
+          "complete": 0
+        }
+      ],
+      "campaign_carrier": [
+        {
+          "frame": 135022,
+          "percent": 90,
+          "status": 0,
+          "retry": 0,
+          "energy": 53,
+          "capacity": 96,
+          "refill": 74
+        }
+      ]
+    },
+    {
+      "stage": 15,
+      "name": "NAGATO",
+      "alias": "RYOFU",
+      "family": "Navio",
+      "attempts": [
+        {
+          "frame": 190892,
+          "retry": 0,
+          "parts": {
+            "1": {
+              "index": 1,
+              "hp": 18,
+              "ref": "5F39",
+              "address": "FAC0",
+              "code": "520",
+              "frame": 190892
+            },
+            "2": {
+              "index": 2,
+              "hp": 18,
+              "ref": "5F39",
+              "address": "FB40",
+              "code": "520",
+              "frame": 190948
+            },
+            "3": {
+              "index": 3,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FDC0",
+              "code": "498",
+              "frame": 191046
+            },
+            "4": {
+              "index": 4,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FDE0",
+              "code": "498",
+              "frame": 191048
+            },
+            "5": {
+              "index": 5,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "FE20",
+              "code": "478",
+              "frame": 191058
+            },
+            "6": {
+              "index": 6,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "FE40",
+              "code": "478",
+              "frame": 191060
+            },
+            "7": {
+              "index": 7,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE60",
+              "code": "498",
+              "frame": 191062
+            },
+            "8": {
+              "index": 8,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE80",
+              "code": "498",
+              "frame": 191064
+            },
+            "9": {
+              "index": 9,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE00",
+              "code": "468",
+              "frame": 191120
+            },
+            "10": {
+              "index": 10,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FEA0",
+              "code": "468",
+              "frame": 191122
+            },
+            "11": {
+              "index": 11,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "FEC0",
+              "code": "478",
+              "frame": 191136
+            },
+            "12": {
+              "index": 12,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "FEE0",
+              "code": "478",
+              "frame": 191138
+            },
+            "13": {
+              "index": 13,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FF00",
+              "code": "498",
+              "frame": 191152
+            },
+            "14": {
+              "index": 14,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FF20",
+              "code": "498",
+              "frame": 191154
+            },
+            "15": {
+              "index": 15,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FF40",
+              "code": "498",
+              "frame": 191174
+            },
+            "16": {
+              "index": 16,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FF60",
+              "code": "498",
+              "frame": 191178
+            },
+            "17": {
+              "index": 17,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FF80",
+              "code": "498",
+              "frame": 191200
+            },
+            "18": {
+              "index": 18,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FFA0",
+              "code": "498",
+              "frame": 191202
+            },
+            "19": {
+              "index": 19,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "FFC0",
+              "code": "478",
+              "frame": 191210
+            },
+            "20": {
+              "index": 20,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "F7A0",
+              "code": "478",
+              "frame": 191212
+            },
+            "21": {
+              "index": 21,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "F780",
+              "code": "498",
+              "frame": 191226
+            },
+            "22": {
+              "index": 22,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "F760",
+              "code": "498",
+              "frame": 191230
+            },
+            "23": {
+              "index": 23,
+              "hp": 18,
+              "ref": "5F39",
+              "address": "FBC0",
+              "code": "520",
+              "frame": 191246
+            },
+            "24": {
+              "index": 24,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "F740",
+              "code": "468",
+              "frame": 191260
+            },
+            "25": {
+              "index": 25,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "F720",
+              "code": "468",
+              "frame": 191262
+            },
+            "26": {
+              "index": 26,
+              "hp": 18,
+              "ref": "5F39",
+              "address": "FC40",
+              "code": "520",
+              "frame": 191300
+            }
+          },
+          "max_total": 172,
+          "max_count": 26
+        },
+        {
+          "frame": 195872,
+          "retry": 1,
+          "parts": {
+            "1": {
+              "index": 1,
+              "hp": 18,
+              "ref": "5F39",
+              "address": "FAC0",
+              "code": "520",
+              "frame": 195872
+            },
+            "2": {
+              "index": 2,
+              "hp": 18,
+              "ref": "5F39",
+              "address": "FB40",
+              "code": "520",
+              "frame": 195928
+            },
+            "3": {
+              "index": 3,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FDC0",
+              "code": "498",
+              "frame": 196026
+            },
+            "4": {
+              "index": 4,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FDE0",
+              "code": "498",
+              "frame": 196028
+            },
+            "5": {
+              "index": 5,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "FE20",
+              "code": "478",
+              "frame": 196038
+            },
+            "6": {
+              "index": 6,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "FE40",
+              "code": "478",
+              "frame": 196040
+            },
+            "7": {
+              "index": 7,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE60",
+              "code": "498",
+              "frame": 196042
+            },
+            "8": {
+              "index": 8,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE80",
+              "code": "498",
+              "frame": 196044
+            },
+            "9": {
+              "index": 9,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE00",
+              "code": "468",
+              "frame": 196100
+            },
+            "10": {
+              "index": 10,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FEA0",
+              "code": "468",
+              "frame": 196102
+            },
+            "11": {
+              "index": 11,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "FEC0",
+              "code": "478",
+              "frame": 196116
+            },
+            "12": {
+              "index": 12,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "FEE0",
+              "code": "478",
+              "frame": 196118
+            },
+            "13": {
+              "index": 13,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FF00",
+              "code": "498",
+              "frame": 196132
+            },
+            "14": {
+              "index": 14,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FF20",
+              "code": "498",
+              "frame": 196134
+            },
+            "15": {
+              "index": 15,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FF40",
+              "code": "498",
+              "frame": 196154
+            },
+            "16": {
+              "index": 16,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FF60",
+              "code": "498",
+              "frame": 196158
+            },
+            "17": {
+              "index": 17,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FF80",
+              "code": "498",
+              "frame": 196180
+            },
+            "18": {
+              "index": 18,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FFA0",
+              "code": "498",
+              "frame": 196182
+            },
+            "19": {
+              "index": 19,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "FFC0",
+              "code": "478",
+              "frame": 196190
+            },
+            "20": {
+              "index": 20,
+              "hp": 6,
+              "ref": "5AE3",
+              "address": "F7A0",
+              "code": "478",
+              "frame": 196192
+            },
+            "21": {
+              "index": 21,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "F780",
+              "code": "498",
+              "frame": 196206
+            },
+            "22": {
+              "index": 22,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "F760",
+              "code": "498",
+              "frame": 196210
+            },
+            "23": {
+              "index": 23,
+              "hp": 18,
+              "ref": "5F39",
+              "address": "FBC0",
+              "code": "520",
+              "frame": 196226
+            },
+            "24": {
+              "index": 24,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "F740",
+              "code": "468",
+              "frame": 196240
+            },
+            "25": {
+              "index": 25,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "F720",
+              "code": "468",
+              "frame": 196242
+            },
+            "26": {
+              "index": 26,
+              "hp": 18,
+              "ref": "5F39",
+              "address": "FC40",
+              "code": "520",
+              "frame": 196280
+            }
+          },
+          "max_total": 172,
+          "max_count": 26
+        }
+      ],
+      "results": [
+        {
+          "frame": 193087,
+          "percent": 0,
+          "status": 1,
+          "retry": 0,
+          "total": 172,
+          "damage": 0,
+          "clock": 53,
+          "minimum": 70,
+          "complete": 0
+        },
+        {
+          "frame": 198067,
+          "percent": 0,
+          "status": 1,
+          "retry": 1,
+          "total": 172,
+          "damage": 0,
+          "clock": 53,
+          "minimum": 70,
+          "complete": 0
+        }
+      ],
+      "minimum": 70,
+      "carrier": [
+        {
+          "frame": 198457,
+          "percent": 0,
+          "status": 1,
+          "retry": 1,
+          "energy": 19,
+          "capacity": 104,
+          "refill": 0
+        }
+      ],
+      "parts": [
+        {
+          "index": 1,
+          "hp": 18,
+          "ref": "5F39",
+          "address": "FAC0",
+          "code": "520",
+          "frame": 190892
+        },
+        {
+          "index": 2,
+          "hp": 18,
+          "ref": "5F39",
+          "address": "FB40",
+          "code": "520",
+          "frame": 190948
+        },
+        {
+          "index": 3,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FDC0",
+          "code": "498",
+          "frame": 191046
+        },
+        {
+          "index": 4,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FDE0",
+          "code": "498",
+          "frame": 191048
+        },
+        {
+          "index": 5,
+          "hp": 6,
+          "ref": "5AE3",
+          "address": "FE20",
+          "code": "478",
+          "frame": 191058
+        },
+        {
+          "index": 6,
+          "hp": 6,
+          "ref": "5AE3",
+          "address": "FE40",
+          "code": "478",
+          "frame": 191060
+        },
+        {
+          "index": 7,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FE60",
+          "code": "498",
+          "frame": 191062
+        },
+        {
+          "index": 8,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FE80",
+          "code": "498",
+          "frame": 191064
+        },
+        {
+          "index": 9,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FE00",
+          "code": "468",
+          "frame": 191120
+        },
+        {
+          "index": 10,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FEA0",
+          "code": "468",
+          "frame": 191122
+        },
+        {
+          "index": 11,
+          "hp": 6,
+          "ref": "5AE3",
+          "address": "FEC0",
+          "code": "478",
+          "frame": 191136
+        },
+        {
+          "index": 12,
+          "hp": 6,
+          "ref": "5AE3",
+          "address": "FEE0",
+          "code": "478",
+          "frame": 191138
+        },
+        {
+          "index": 13,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FF00",
+          "code": "498",
+          "frame": 191152
+        },
+        {
+          "index": 14,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FF20",
+          "code": "498",
+          "frame": 191154
+        },
+        {
+          "index": 15,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FF40",
+          "code": "498",
+          "frame": 191174
+        },
+        {
+          "index": 16,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FF60",
+          "code": "498",
+          "frame": 191178
+        },
+        {
+          "index": 17,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FF80",
+          "code": "498",
+          "frame": 191200
+        },
+        {
+          "index": 18,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FFA0",
+          "code": "498",
+          "frame": 191202
+        },
+        {
+          "index": 19,
+          "hp": 6,
+          "ref": "5AE3",
+          "address": "FFC0",
+          "code": "478",
+          "frame": 191210
+        },
+        {
+          "index": 20,
+          "hp": 6,
+          "ref": "5AE3",
+          "address": "F7A0",
+          "code": "478",
+          "frame": 191212
+        },
+        {
+          "index": 21,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "F780",
+          "code": "498",
+          "frame": 191226
+        },
+        {
+          "index": 22,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "F760",
+          "code": "498",
+          "frame": 191230
+        },
+        {
+          "index": 23,
+          "hp": 18,
+          "ref": "5F39",
+          "address": "FBC0",
+          "code": "520",
+          "frame": 191246
+        },
+        {
+          "index": 24,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "F740",
+          "code": "468",
+          "frame": 191260
+        },
+        {
+          "index": 25,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "F720",
+          "code": "468",
+          "frame": 191262
+        },
+        {
+          "index": 26,
+          "hp": 18,
+          "ref": "5F39",
+          "address": "FC40",
+          "code": "520",
+          "frame": 191300
+        }
+      ],
+      "total_hp": 172,
+      "native_total": 172,
+      "native_count": 26,
+      "campaign_results": [
+        {
+          "frame": 145175,
+          "percent": 89,
+          "status": 0,
+          "retry": 0,
+          "total": 172,
+          "damage": 150,
+          "clock": 13,
+          "minimum": 70,
+          "complete": 0
+        }
+      ],
+      "campaign_carrier": [
+        {
+          "frame": 145535,
+          "percent": 89,
+          "status": 0,
+          "retry": 0,
+          "energy": 67,
+          "capacity": 104,
+          "refill": 76
+        }
+      ]
+    },
+    {
+      "stage": 16,
+      "name": "YAMATO",
+      "alias": "TOTAKU",
+      "family": "Navio",
+      "attempts": [
+        {
+          "frame": 198817,
+          "retry": 1,
+          "parts": {},
+          "max_total": 172,
+          "max_count": 26
+        },
+        {
+          "frame": 205979,
+          "retry": 0,
+          "parts": {
+            "1": {
+              "index": 1,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FDC0",
+              "code": "448",
+              "frame": 205979
+            },
+            "2": {
+              "index": 2,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FDE0",
+              "code": "448",
+              "frame": 205981
+            },
+            "3": {
+              "index": 3,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE00",
+              "code": "448",
+              "frame": 206003
+            },
+            "4": {
+              "index": 4,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE20",
+              "code": "448",
+              "frame": 206005
+            },
+            "5": {
+              "index": 5,
+              "hp": 20,
+              "ref": "5F39",
+              "address": "FAC0",
+              "code": "5D6",
+              "frame": 206097
+            },
+            "6": {
+              "index": 6,
+              "hp": 13,
+              "ref": "5F39",
+              "address": "FB40",
+              "code": "5A0",
+              "frame": 206169
+            },
+            "7": {
+              "index": 7,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE40",
+              "code": "448",
+              "frame": 206195
+            },
+            "8": {
+              "index": 8,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE60",
+              "code": "448",
+              "frame": 206197
+            },
+            "9": {
+              "index": 9,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE80",
+              "code": "448",
+              "frame": 206235
+            },
+            "10": {
+              "index": 10,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FEA0",
+              "code": "448",
+              "frame": 206237
+            },
+            "11": {
+              "index": 11,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FEC0",
+              "code": "448",
+              "frame": 206255
+            },
+            "12": {
+              "index": 12,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FEE0",
+              "code": "448",
+              "frame": 206257
+            },
+            "13": {
+              "index": 13,
+              "hp": 8,
+              "ref": "5F39",
+              "address": "FBC0",
+              "code": "560",
+              "frame": 206259
+            },
+            "14": {
+              "index": 14,
+              "hp": 8,
+              "ref": "5F39",
+              "address": "FC40",
+              "code": "560",
+              "frame": 206261
+            },
+            "15": {
+              "index": 15,
+              "hp": 8,
+              "ref": "5AE3",
+              "address": "FF00",
+              "code": "488",
+              "frame": 206273
+            },
+            "16": {
+              "index": 16,
+              "hp": 8,
+              "ref": "5AE3",
+              "address": "FF20",
+              "code": "488",
+              "frame": 206275
+            },
+            "17": {
+              "index": 17,
+              "hp": 8,
+              "ref": "5F39",
+              "address": "FCC0",
+              "code": "560",
+              "frame": 206301
+            },
+            "18": {
+              "index": 18,
+              "hp": 8,
+              "ref": "5F39",
+              "address": "FD40",
+              "code": "560",
+              "frame": 206303
+            },
+            "19": {
+              "index": 19,
+              "hp": 8,
+              "ref": "5AE3",
+              "address": "FF40",
+              "code": "488",
+              "frame": 206305
+            },
+            "20": {
+              "index": 20,
+              "hp": 8,
+              "ref": "5AE3",
+              "address": "FF60",
+              "code": "488",
+              "frame": 206307
+            },
+            "21": {
+              "index": 21,
+              "hp": 8,
+              "ref": "5AE3",
+              "address": "FF80",
+              "code": "488",
+              "frame": 206331
+            },
+            "22": {
+              "index": 22,
+              "hp": 8,
+              "ref": "5AE3",
+              "address": "FFA0",
+              "code": "488",
+              "frame": 206333
+            },
+            "23": {
+              "index": 23,
+              "hp": 8,
+              "ref": "5F39",
+              "address": "FA40",
+              "code": "560",
+              "frame": 206335
+            },
+            "24": {
+              "index": 24,
+              "hp": 8,
+              "ref": "5F39",
+              "address": "F9C0",
+              "code": "560",
+              "frame": 206337
+            },
+            "25": {
+              "index": 25,
+              "hp": 8,
+              "ref": "5AE3",
+              "address": "FFC0",
+              "code": "488",
+              "frame": 206361
+            },
+            "26": {
+              "index": 26,
+              "hp": 8,
+              "ref": "5AE3",
+              "address": "F780",
+              "code": "488",
+              "frame": 206363
+            },
+            "27": {
+              "index": 27,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "F760",
+              "code": "448",
+              "frame": 206387
+            },
+            "28": {
+              "index": 28,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "F6E0",
+              "code": "448",
+              "frame": 206389
+            },
+            "29": {
+              "index": 29,
+              "hp": 13,
+              "ref": "5F39",
+              "address": "F940",
+              "code": "5A0",
+              "frame": 206425
+            },
+            "30": {
+              "index": 30,
+              "hp": 20,
+              "ref": "5F39",
+              "address": "F8C0",
+              "code": "5D6",
+              "frame": 206563
+            },
+            "31": {
+              "index": 31,
+              "hp": 20,
+              "ref": "5F39",
+              "address": "F840",
+              "code": "5D6",
+              "frame": 206725
+            }
+          },
+          "max_total": 246,
+          "max_count": 31
+        },
+        {
+          "frame": 211055,
+          "retry": 1,
+          "parts": {
+            "1": {
+              "index": 1,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FDC0",
+              "code": "448",
+              "frame": 211055
+            },
+            "2": {
+              "index": 2,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FDE0",
+              "code": "448",
+              "frame": 211057
+            },
+            "3": {
+              "index": 3,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE00",
+              "code": "448",
+              "frame": 211079
+            },
+            "4": {
+              "index": 4,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE20",
+              "code": "448",
+              "frame": 211081
+            },
+            "5": {
+              "index": 5,
+              "hp": 20,
+              "ref": "5F39",
+              "address": "FAC0",
+              "code": "5D6",
+              "frame": 211173
+            },
+            "6": {
+              "index": 6,
+              "hp": 13,
+              "ref": "5F39",
+              "address": "FB40",
+              "code": "5A0",
+              "frame": 211245
+            },
+            "7": {
+              "index": 7,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE40",
+              "code": "448",
+              "frame": 211271
+            },
+            "8": {
+              "index": 8,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE60",
+              "code": "448",
+              "frame": 211273
+            },
+            "9": {
+              "index": 9,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE80",
+              "code": "448",
+              "frame": 211311
+            },
+            "10": {
+              "index": 10,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FEA0",
+              "code": "448",
+              "frame": 211313
+            },
+            "11": {
+              "index": 11,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FEC0",
+              "code": "448",
+              "frame": 211331
+            },
+            "12": {
+              "index": 12,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FEE0",
+              "code": "448",
+              "frame": 211333
+            },
+            "13": {
+              "index": 13,
+              "hp": 8,
+              "ref": "5F39",
+              "address": "FBC0",
+              "code": "560",
+              "frame": 211335
+            },
+            "14": {
+              "index": 14,
+              "hp": 8,
+              "ref": "5F39",
+              "address": "FC40",
+              "code": "560",
+              "frame": 211337
+            },
+            "15": {
+              "index": 15,
+              "hp": 8,
+              "ref": "5AE3",
+              "address": "FF00",
+              "code": "488",
+              "frame": 211349
+            },
+            "16": {
+              "index": 16,
+              "hp": 8,
+              "ref": "5AE3",
+              "address": "FF20",
+              "code": "488",
+              "frame": 211351
+            },
+            "17": {
+              "index": 17,
+              "hp": 8,
+              "ref": "5F39",
+              "address": "FCC0",
+              "code": "560",
+              "frame": 211377
+            },
+            "18": {
+              "index": 18,
+              "hp": 8,
+              "ref": "5F39",
+              "address": "FD40",
+              "code": "560",
+              "frame": 211379
+            },
+            "19": {
+              "index": 19,
+              "hp": 8,
+              "ref": "5AE3",
+              "address": "FF40",
+              "code": "488",
+              "frame": 211381
+            },
+            "20": {
+              "index": 20,
+              "hp": 8,
+              "ref": "5AE3",
+              "address": "FF60",
+              "code": "488",
+              "frame": 211383
+            },
+            "21": {
+              "index": 21,
+              "hp": 8,
+              "ref": "5AE3",
+              "address": "FF80",
+              "code": "488",
+              "frame": 211407
+            },
+            "22": {
+              "index": 22,
+              "hp": 8,
+              "ref": "5AE3",
+              "address": "FFA0",
+              "code": "488",
+              "frame": 211409
+            },
+            "23": {
+              "index": 23,
+              "hp": 8,
+              "ref": "5F39",
+              "address": "FA40",
+              "code": "560",
+              "frame": 211411
+            },
+            "24": {
+              "index": 24,
+              "hp": 8,
+              "ref": "5F39",
+              "address": "F9C0",
+              "code": "560",
+              "frame": 211413
+            },
+            "25": {
+              "index": 25,
+              "hp": 8,
+              "ref": "5AE3",
+              "address": "FFC0",
+              "code": "488",
+              "frame": 211437
+            },
+            "26": {
+              "index": 26,
+              "hp": 8,
+              "ref": "5AE3",
+              "address": "F780",
+              "code": "488",
+              "frame": 211439
+            },
+            "27": {
+              "index": 27,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "F760",
+              "code": "448",
+              "frame": 211463
+            },
+            "28": {
+              "index": 28,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "F6E0",
+              "code": "448",
+              "frame": 211465
+            },
+            "29": {
+              "index": 29,
+              "hp": 13,
+              "ref": "5F39",
+              "address": "F940",
+              "code": "5A0",
+              "frame": 211501
+            },
+            "30": {
+              "index": 30,
+              "hp": 20,
+              "ref": "5F39",
+              "address": "F8C0",
+              "code": "5D6",
+              "frame": 211639
+            },
+            "31": {
+              "index": 31,
+              "hp": 20,
+              "ref": "5F39",
+              "address": "F840",
+              "code": "5D6",
+              "frame": 211801
+            }
+          },
+          "max_total": 246,
+          "max_count": 31
+        },
+        {
+          "frame": 216131,
+          "retry": 1,
+          "parts": {
+            "1": {
+              "index": 1,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FDC0",
+              "code": "448",
+              "frame": 216131
+            },
+            "2": {
+              "index": 2,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FDE0",
+              "code": "448",
+              "frame": 216133
+            },
+            "3": {
+              "index": 3,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE00",
+              "code": "448",
+              "frame": 216155
+            },
+            "4": {
+              "index": 4,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE20",
+              "code": "448",
+              "frame": 216157
+            },
+            "5": {
+              "index": 5,
+              "hp": 20,
+              "ref": "5F39",
+              "address": "FAC0",
+              "code": "5D6",
+              "frame": 216249
+            },
+            "6": {
+              "index": 6,
+              "hp": 13,
+              "ref": "5F39",
+              "address": "FB40",
+              "code": "5A0",
+              "frame": 216321
+            },
+            "7": {
+              "index": 7,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE40",
+              "code": "448",
+              "frame": 216347
+            },
+            "8": {
+              "index": 8,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE60",
+              "code": "448",
+              "frame": 216349
+            },
+            "9": {
+              "index": 9,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FE80",
+              "code": "448",
+              "frame": 216387
+            },
+            "10": {
+              "index": 10,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FEA0",
+              "code": "448",
+              "frame": 216389
+            },
+            "11": {
+              "index": 11,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FEC0",
+              "code": "448",
+              "frame": 216407
+            },
+            "12": {
+              "index": 12,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "FEE0",
+              "code": "448",
+              "frame": 216409
+            },
+            "13": {
+              "index": 13,
+              "hp": 8,
+              "ref": "5F39",
+              "address": "FBC0",
+              "code": "560",
+              "frame": 216411
+            },
+            "14": {
+              "index": 14,
+              "hp": 8,
+              "ref": "5F39",
+              "address": "FC40",
+              "code": "560",
+              "frame": 216413
+            },
+            "15": {
+              "index": 15,
+              "hp": 8,
+              "ref": "5AE3",
+              "address": "FF00",
+              "code": "488",
+              "frame": 216425
+            },
+            "16": {
+              "index": 16,
+              "hp": 8,
+              "ref": "5AE3",
+              "address": "FF20",
+              "code": "488",
+              "frame": 216427
+            },
+            "17": {
+              "index": 17,
+              "hp": 8,
+              "ref": "5F39",
+              "address": "FCC0",
+              "code": "560",
+              "frame": 216453
+            },
+            "18": {
+              "index": 18,
+              "hp": 8,
+              "ref": "5F39",
+              "address": "FD40",
+              "code": "560",
+              "frame": 216455
+            },
+            "19": {
+              "index": 19,
+              "hp": 8,
+              "ref": "5AE3",
+              "address": "FF40",
+              "code": "488",
+              "frame": 216457
+            },
+            "20": {
+              "index": 20,
+              "hp": 8,
+              "ref": "5AE3",
+              "address": "FF60",
+              "code": "488",
+              "frame": 216459
+            },
+            "21": {
+              "index": 21,
+              "hp": 8,
+              "ref": "5AE3",
+              "address": "FF80",
+              "code": "488",
+              "frame": 216483
+            },
+            "22": {
+              "index": 22,
+              "hp": 8,
+              "ref": "5AE3",
+              "address": "FFA0",
+              "code": "488",
+              "frame": 216485
+            },
+            "23": {
+              "index": 23,
+              "hp": 8,
+              "ref": "5F39",
+              "address": "FA40",
+              "code": "560",
+              "frame": 216487
+            },
+            "24": {
+              "index": 24,
+              "hp": 8,
+              "ref": "5F39",
+              "address": "F9C0",
+              "code": "560",
+              "frame": 216489
+            },
+            "25": {
+              "index": 25,
+              "hp": 8,
+              "ref": "5AE3",
+              "address": "FFC0",
+              "code": "488",
+              "frame": 216513
+            },
+            "26": {
+              "index": 26,
+              "hp": 8,
+              "ref": "5AE3",
+              "address": "F7A0",
+              "code": "488",
+              "frame": 216515
+            },
+            "27": {
+              "index": 27,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "F760",
+              "code": "448",
+              "frame": 216539
+            },
+            "28": {
+              "index": 28,
+              "hp": 4,
+              "ref": "5AE3",
+              "address": "F740",
+              "code": "448",
+              "frame": 216541
+            },
+            "29": {
+              "index": 29,
+              "hp": 13,
+              "ref": "5F39",
+              "address": "F940",
+              "code": "5A0",
+              "frame": 216577
+            },
+            "30": {
+              "index": 30,
+              "hp": 20,
+              "ref": "5F39",
+              "address": "F8C0",
+              "code": "5D6",
+              "frame": 216715
+            },
+            "31": {
+              "index": 31,
+              "hp": 20,
+              "ref": "5F39",
+              "address": "F840",
+              "code": "5D6",
+              "frame": 216877
+            }
+          },
+          "max_total": 246,
+          "max_count": 31
+        }
+      ],
+      "results": [
+        {
+          "frame": 208470,
+          "percent": 0,
+          "status": 1,
+          "retry": 0,
+          "total": 246,
+          "damage": 0,
+          "clock": 53,
+          "minimum": 70,
+          "complete": 0
+        },
+        {
+          "frame": 218710,
+          "percent": 78,
+          "status": 0,
+          "retry": 1,
+          "total": 246,
+          "damage": 181,
+          "clock": 53,
+          "minimum": 70,
+          "complete": 0
+        }
+      ],
+      "minimum": 70,
+      "parts": [
+        {
+          "index": 1,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FDC0",
+          "code": "448",
+          "frame": 205979
+        },
+        {
+          "index": 2,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FDE0",
+          "code": "448",
+          "frame": 205981
+        },
+        {
+          "index": 3,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FE00",
+          "code": "448",
+          "frame": 206003
+        },
+        {
+          "index": 4,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FE20",
+          "code": "448",
+          "frame": 206005
+        },
+        {
+          "index": 5,
+          "hp": 20,
+          "ref": "5F39",
+          "address": "FAC0",
+          "code": "5D6",
+          "frame": 206097
+        },
+        {
+          "index": 6,
+          "hp": 13,
+          "ref": "5F39",
+          "address": "FB40",
+          "code": "5A0",
+          "frame": 206169
+        },
+        {
+          "index": 7,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FE40",
+          "code": "448",
+          "frame": 206195
+        },
+        {
+          "index": 8,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FE60",
+          "code": "448",
+          "frame": 206197
+        },
+        {
+          "index": 9,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FE80",
+          "code": "448",
+          "frame": 206235
+        },
+        {
+          "index": 10,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FEA0",
+          "code": "448",
+          "frame": 206237
+        },
+        {
+          "index": 11,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FEC0",
+          "code": "448",
+          "frame": 206255
+        },
+        {
+          "index": 12,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "FEE0",
+          "code": "448",
+          "frame": 206257
+        },
+        {
+          "index": 13,
+          "hp": 8,
+          "ref": "5F39",
+          "address": "FBC0",
+          "code": "560",
+          "frame": 206259
+        },
+        {
+          "index": 14,
+          "hp": 8,
+          "ref": "5F39",
+          "address": "FC40",
+          "code": "560",
+          "frame": 206261
+        },
+        {
+          "index": 15,
+          "hp": 8,
+          "ref": "5AE3",
+          "address": "FF00",
+          "code": "488",
+          "frame": 206273
+        },
+        {
+          "index": 16,
+          "hp": 8,
+          "ref": "5AE3",
+          "address": "FF20",
+          "code": "488",
+          "frame": 206275
+        },
+        {
+          "index": 17,
+          "hp": 8,
+          "ref": "5F39",
+          "address": "FCC0",
+          "code": "560",
+          "frame": 206301
+        },
+        {
+          "index": 18,
+          "hp": 8,
+          "ref": "5F39",
+          "address": "FD40",
+          "code": "560",
+          "frame": 206303
+        },
+        {
+          "index": 19,
+          "hp": 8,
+          "ref": "5AE3",
+          "address": "FF40",
+          "code": "488",
+          "frame": 206305
+        },
+        {
+          "index": 20,
+          "hp": 8,
+          "ref": "5AE3",
+          "address": "FF60",
+          "code": "488",
+          "frame": 206307
+        },
+        {
+          "index": 21,
+          "hp": 8,
+          "ref": "5AE3",
+          "address": "FF80",
+          "code": "488",
+          "frame": 206331
+        },
+        {
+          "index": 22,
+          "hp": 8,
+          "ref": "5AE3",
+          "address": "FFA0",
+          "code": "488",
+          "frame": 206333
+        },
+        {
+          "index": 23,
+          "hp": 8,
+          "ref": "5F39",
+          "address": "FA40",
+          "code": "560",
+          "frame": 206335
+        },
+        {
+          "index": 24,
+          "hp": 8,
+          "ref": "5F39",
+          "address": "F9C0",
+          "code": "560",
+          "frame": 206337
+        },
+        {
+          "index": 25,
+          "hp": 8,
+          "ref": "5AE3",
+          "address": "FFC0",
+          "code": "488",
+          "frame": 206361
+        },
+        {
+          "index": 26,
+          "hp": 8,
+          "ref": "5AE3",
+          "address": "F780",
+          "code": "488",
+          "frame": 206363
+        },
+        {
+          "index": 27,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "F760",
+          "code": "448",
+          "frame": 206387
+        },
+        {
+          "index": 28,
+          "hp": 4,
+          "ref": "5AE3",
+          "address": "F6E0",
+          "code": "448",
+          "frame": 206389
+        },
+        {
+          "index": 29,
+          "hp": 13,
+          "ref": "5F39",
+          "address": "F940",
+          "code": "5A0",
+          "frame": 206425
+        },
+        {
+          "index": 30,
+          "hp": 20,
+          "ref": "5F39",
+          "address": "F8C0",
+          "code": "5D6",
+          "frame": 206563
+        },
+        {
+          "index": 31,
+          "hp": 20,
+          "ref": "5F39",
+          "address": "F840",
+          "code": "5D6",
+          "frame": 206725
+        }
+      ],
+      "total_hp": 246,
+      "native_total": 246,
+      "native_count": 31,
+      "campaign_results": [
+        {
+          "frame": 155787,
+          "percent": 81,
+          "status": 0,
+          "retry": 0,
+          "total": 246,
+          "damage": 186,
+          "clock": 13,
+          "minimum": 70,
+          "complete": 0
+        }
+      ],
+      "campaign_carrier": []
+    }
+  ]
+}
