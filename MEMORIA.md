@@ -2,6 +2,8 @@
 
 Atualizado em 23/12/2026, America/Sao_Paulo. O usuário pediu esta passagem para outro colega continuar a análise. As duas capturas curtas que estavam em andamento terminaram. Não há captura deixada em execução por esta frente.
 
+As memórias, os coletores NES/PCE e os ajustes de caminho foram publicados no commit **`7c7c0edc`**, branch `1943hybrid`, em 23/12/2026. Não foram executados novos testes para esse envio. As capturas brutas NES/PCE continuam locais e não acompanham esse commit; os limites de validação descritos nesta passagem permanecem válidos.
+
 ## Ler primeiro
 
 - **Raiz atual e única de trabalho: `F:\mame-src`.** Não voltar a gravar ou executar a cópia antiga em C. A cópia manual para F terminou e o usuário autorizou a retomada.

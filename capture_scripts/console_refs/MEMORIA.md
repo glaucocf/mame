@@ -4,7 +4,7 @@
 
 Colher gráficos, paletas, mapas, animações, comportamento por quadro, inimigos, chefes, tiros e diferenças regionais para o port Sega do 1943 híbrido. Trabalhar em **F:\mame-src**; ler as ROMs e ferramentas existentes em E. Não baixar recursos sem autorização. Não alterar originais, saves pessoais ou as outras frentes Sega.
 
-As sessões de captura desta frente estão encerradas. Esta passagem foi pedida pelo usuário para outro colega assumir. Não houve commit/push dos novos coletores NES/PCE, nem dos ajustes de migração desta sessão.
+As sessões de captura desta frente estão encerradas. Esta passagem foi pedida pelo usuário para outro colega assumir. As memórias, os coletores NES/PCE e os ajustes de migração foram enviados no commit **`7c7c0edc`**, branch `1943hybrid`, em 23/12/2026, sem novos testes. As capturas brutas NES/PCE permanecem locais, fora desse commit; um clone precisa receber esses arquivos ou reproduzir as coletas. A correção do seletor U continua pendente de revalidação.
 
 ## Referências de método já lidas
 
