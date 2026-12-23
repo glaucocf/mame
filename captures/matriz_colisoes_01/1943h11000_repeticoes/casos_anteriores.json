@@ -28,7 +28,7 @@
     "energia_antes_dano": "64",
     "dano_por_contato": "0",
     "rom": "1943h11000",
-    "fonte": "C:\\Users\\glauc\\OneDrive\\Documentos\\claude\\arcade\\battle-of-midway\\mame-src\\captures\\matriz_colisoes_01\\1943h11000_ensaios\\resultados.csv"
+    "fonte": "F:/mame-src\\captures\\matriz_colisoes_01\\1943h11000_ensaios\\resultados.csv"
   },
   {
     "caso": "M049_arma_04",
@@ -59,7 +59,7 @@
     "energia_antes_dano": "64",
     "dano_por_contato": "0",
     "rom": "1943h11000",
-    "fonte": "C:\\Users\\glauc\\OneDrive\\Documentos\\claude\\arcade\\battle-of-midway\\mame-src\\captures\\matriz_colisoes_01\\1943h11000_ensaios\\resultados.csv"
+    "fonte": "F:/mame-src\\captures\\matriz_colisoes_01\\1943h11000_ensaios\\resultados.csv"
   },
   {
     "caso": "M049_arma_10",
@@ -90,7 +90,7 @@
     "energia_antes_dano": "64",
     "dano_por_contato": "0",
     "rom": "1943h11000",
-    "fonte": "C:\\Users\\glauc\\OneDrive\\Documentos\\claude\\arcade\\battle-of-midway\\mame-src\\captures\\matriz_colisoes_01\\1943h11000_ensaios\\resultados.csv"
+    "fonte": "F:/mame-src\\captures\\matriz_colisoes_01\\1943h11000_ensaios\\resultados.csv"
   },
   {
     "caso": "M049_arma_50",
@@ -121,7 +121,7 @@
     "energia_antes_dano": "64",
     "dano_por_contato": "0",
     "rom": "1943h11000",
-    "fonte": "C:\\Users\\glauc\\OneDrive\\Documentos\\claude\\arcade\\battle-of-midway\\mame-src\\captures\\matriz_colisoes_01\\1943h11000_ensaios\\resultados.csv"
+    "fonte": "F:/mame-src\\captures\\matriz_colisoes_01\\1943h11000_ensaios\\resultados.csv"
   },
   {
     "caso": "M049_arma_10_sec09F",
@@ -153,7 +153,7 @@
     "dano_por_contato": "0",
     "rom": "1943h11000",
     "componente": "09F",
-    "fonte": "C:\\Users\\glauc\\OneDrive\\Documentos\\claude\\arcade\\battle-of-midway\\mame-src\\captures\\matriz_colisoes_01\\1943h11000_ensaios_laser_secundario\\resultados.csv"
+    "fonte": "F:/mame-src\\captures\\matriz_colisoes_01\\1943h11000_ensaios_laser_secundario\\resultados.csv"
   },
   {
     "caso": "M049_arma_50_sec09F",
@@ -185,6 +185,6 @@
     "dano_por_contato": "0",
     "rom": "1943h11000",
     "componente": "09F",
-    "fonte": "C:\\Users\\glauc\\OneDrive\\Documentos\\claude\\arcade\\battle-of-midway\\mame-src\\captures\\matriz_colisoes_01\\1943h11000_ensaios_laser_secundario\\resultados.csv"
+    "fonte": "F:/mame-src\\captures\\matriz_colisoes_01\\1943h11000_ensaios_laser_secundario\\resultados.csv"
   }
 ]

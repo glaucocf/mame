@@ -7,7 +7,7 @@ const packages='C:/Program Files/WindowsApps/OpenAI.CodexPrimaryRuntime.v26-1112
 const {Workbook,SpreadsheetFile}=await import(pathToFileURL(require.resolve('@oai/artifact-tool',{paths:[packages]})).href);
 const base=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const dest=path.join(base,'captures/mesa_percentual_01');
-const output=path.resolve(base,'../outputs/mesa_percentual_20261117');
+const output=path.join(dest,'entrega');
 await fs.mkdir(output,{recursive:true});
 const data=JSON.parse(await fs.readFile(path.join(dest,'dados.json'),'utf8'));
 const wb=Workbook.create();

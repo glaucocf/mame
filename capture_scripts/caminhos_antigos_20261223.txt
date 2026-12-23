@@ -1,0 +1,6 @@
+captures\gifs_armas_01\validacao_piloto.json
+captures\gifs_armas_01\validacao.json
+captures\laboratorio_inimigos_01\verificacao_32_roms.json
+capture_scripts\probe_nav.lua
+capture_scripts\probe2.lua
+capture_scripts\probe.lua

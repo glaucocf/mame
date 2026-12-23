@@ -1,0 +1,1 @@
+return {dest="F:/mame-src/captures/ayako_02/1943h10111/fase_09/hitboxes_x096_w00",frames=12,fire=false,hitbox_detail=true,weapon=0,stage=9,manual=false,hide_bg=false,rom="1943h10111",checkpoint="F:/mame-src/captures/1943h10111/catalogacao_01/checkpoint_f0115200.sta"}

@@ -1,0 +1,1904 @@
+{
+  "root": "F:\\mame-src",
+  "changed": [
+    {
+      "file": "captures\\1943h10111\\gatinho_teste_01\\metadados.json",
+      "references": 1
+    },
+    {
+      "file": "capture_scripts\\probe_nav.lua",
+      "references": 1
+    },
+    {
+      "file": "capture_scripts\\probe2.lua",
+      "references": 1
+    },
+    {
+      "file": "capture_scripts\\probe.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\ayako_01\\1943h11000\\observe\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\ayako_01\\1943h11000\\attack_x072_w00\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\ayako_01\\1943h11000\\attack_x168_w00\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\ayako_01\\1943h11000\\attack_x112_w00\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\ayako_01\\1943h11000\\attack_x192_w00\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\ayako_01\\1943h11000\\attack_x144_w00\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\ayako_01\\1943h11000\\attack_x096_w00\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\ayako_01\\1943h11000\\attack_x048_w00\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\ayako_01\\1943h10111\\observe\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\cadencia_limites_03\\1943h11000\\50\\metadata.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\cadencia_limites_05\\1943h11000\\50\\metadata.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\cadencia_limites_03\\1943h11000\\30\\metadata.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\ayako_01\\1943h10111\\attack_x192_w00\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\cadencia_limites_05\\1943h11000\\30\\metadata.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\percentual_01\\1943h11000\\fase_06_tiro_atraso0061\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\cadencia_limites_03\\1943h11000\\10\\metadata.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\ayako_01\\1943h10111\\attack_x168_w00\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\cadencia_limites_05\\1943h11000\\10\\metadata.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\percentual_01\\1943h11000\\fase_03_tiro_atraso0061\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\cadencia_limites_03\\1943h11000\\08\\metadata.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\ayako_01\\1943h10111\\attack_x144_w00\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\cadencia_limites_05\\1943h11000\\08\\metadata.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\cadencia_limites_03\\1943h11000\\04\\metadata.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\ayako_01\\1943h10111\\attack_x112_w00\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\percentual_01\\1943h11000\\fase_03_sem_tiro_atraso0061\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\1943h11000\\gatinho_teste_01\\metadados.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\cadencia_limites_05\\1943h11000\\04\\metadata.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\cadencia_limites_03\\1943h11000\\03\\metadata.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\ayako_01\\1943h10111\\attack_x096_w00\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\cadencia_limites_05\\1943h11000\\03\\metadata.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\percentual_01\\1943h11000\\fase_01_tiro_atraso0061\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\cadencia_limites_03\\1943h11000\\02\\metadata.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\ayako_01\\1943h10111\\attack_x072_w00\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\cadencia_limites_05\\1943h11000\\02\\metadata.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\cadencia_limites_03\\1943h11000\\01\\metadata.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\ayako_01\\1943h10111\\attack_x048_w00\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\cadencia_limites_03\\1943h11000\\00\\metadata.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\cadencia_limites_05\\1943h11000\\01\\metadata.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\cadencia_armas_02\\1943h10111\\10\\metadata.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\cadencia_armas_02\\1943h11000\\50\\metadata.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\cadencia_limites_05\\1943h11000\\00\\metadata.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\cadencia_limites_03\\1943h10111\\10\\metadata.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\cadencia_armas_02\\1943h10111\\08\\metadata.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\cadencia_armas_02\\1943h11000\\30\\metadata.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\cadencia_limites_05\\1943h10111\\10\\metadata.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\cadencia_limites_05\\1943h10111\\08\\metadata.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\cadencia_limites_03\\1943h10111\\08\\metadata.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\cadencia_armas_02\\1943h11000\\10\\metadata.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\cadencia_armas_02\\1943h10111\\04\\metadata.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\cadencia_limites_05\\1943h10111\\04\\metadata.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\cadencia_limites_03\\1943h10111\\04\\metadata.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\cadencia_armas_02\\1943h10111\\03\\metadata.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\cadencia_armas_02\\1943h11000\\08\\metadata.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\cadencia_limites_05\\1943h10111\\03\\metadata.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\cadencia_limites_03\\1943h10111\\03\\metadata.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\cadencia_armas_02\\1943h11000\\04\\metadata.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\cadencia_limites_05\\1943h10111\\02\\metadata.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\cadencia_limites_03\\1943h10111\\02\\metadata.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\cadencia_limites_05\\1943h10111\\01\\metadata.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\cadencia_armas_02\\1943h11000\\03\\metadata.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\cadencia_limites_03\\1943h10111\\01\\metadata.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\cadencia_armas_02\\1943h10111\\02\\metadata.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\cadencia_limites_05\\1943h10111\\00\\metadata.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\cadencia_limites_03\\1943h10111\\00\\metadata.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\cadencia_armas_02\\1943h11000\\00\\metadata.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\cadencia_armas_02\\1943h11000\\02\\metadata.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\cadencia_limites_04\\1943h10111\\10\\metadata.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\cadencia_limites_04\\1943h11000\\50\\metadata.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\cadencia_armas_02\\1943h11000\\01\\metadata.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\cadencia_limites_04\\1943h10111\\03\\metadata.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\cadencia_armas_02\\1943h10111\\01\\metadata.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\cadencia_limites_04\\1943h10111\\08\\metadata.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\cadencia_limites_04\\1943h11000\\30\\metadata.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\cadencia_limites_04\\1943h10111\\02\\metadata.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\cadencia_limites_04\\1943h10111\\00\\metadata.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\cadencia_limites_04\\1943h10111\\04\\metadata.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\cadencia_limites_04\\1943h10111\\01\\metadata.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\cadencia_armas_02\\1943h10111\\00\\metadata.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\cadencia_limites_04\\1943h11000\\03\\metadata.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\cadencia_limites_04\\1943h11000\\00\\metadata.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\cadencia_limites_04\\1943h11000\\10\\metadata.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\cadencia_limites_04\\1943h11000\\01\\metadata.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\cadencia_limites_04\\1943h11000\\02\\metadata.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\cadencia_limites_04\\1943h11000\\08\\metadata.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\cadencia_limites_04\\1943h11000\\04\\metadata.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\percentual_01\\1943h10111\\fase_03_tiro_atraso1441\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\percentual_01\\1943h10111\\fase_06_tiro_atraso0061\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\percentual_01\\1943h10111\\fase_03_tiro_atraso0061\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\percentual_01\\1943h10111\\fase_01_tiro_atraso0061\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\matriz_colisoes_01\\1943h11000_repeticoes\\jobs.lua",
+      "references": 12
+    },
+    {
+      "file": "captures\\matriz_colisoes_01\\1943h10111_repeticoes\\jobs.lua",
+      "references": 12
+    },
+    {
+      "file": "captures\\matriz_colisoes_01\\1943h11000_repeticoes\\casos_anteriores.json",
+      "references": 6
+    },
+    {
+      "file": "captures\\percentual_01\\1943h10111\\fase_03_tiro_atraso3041\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\ayako_02\\1943h11000\\attack_x072_w00\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\matriz_colisoes_01\\1943h10111_repeticoes\\casos_anteriores.json",
+      "references": 6
+    },
+    {
+      "file": "captures\\ayako_02\\1943h11000\\attack_x112_w00\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\ayako_02\\1943h11000\\attack_x168_w00\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\matriz_colisoes_01\\1943h11000_piloto\\jobs.lua",
+      "references": 8
+    },
+    {
+      "file": "captures\\ayako_02\\1943h11000\\observe\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\ayako_02\\1943h11000\\attack_x048_w00\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\ayako_02\\1943h11000\\attack_x096_w00\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\ayako_02\\1943h11000\\attack_x144_w00\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\matriz_colisoes_01\\1943h10111_piloto\\jobs.lua",
+      "references": 6
+    },
+    {
+      "file": "captures\\ayako_02\\1943h11000\\interface_x096_w00\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\ayako_02\\1943h11000\\fase_14\\attack_x144_w00\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\ayako_02\\1943h10111\\observe\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\ayako_02\\1943h11000\\fase_14\\attack_x072_w00\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\ayako_02\\1943h11000\\fase_14\\observe\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\matriz_colisoes_01\\1943h11000_ensaios_tardios\\jobs.lua",
+      "references": 20
+    },
+    {
+      "file": "captures\\matriz_colisoes_01\\1943h11000_ensaios_tardios\\catalogo_novos.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\ayako_02\\1943h11000\\fase_14\\attack_x112_w00\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\ayako_02\\1943h11000\\fase_14\\attack_x048_w00\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\ayako_02\\1943h10111\\interface_x096_w00\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\ayako_02\\1943h11000\\hitboxes_x096_w00\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\ayako_02\\1943h11000\\fase_14\\hitboxes_x096_w00\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\ayako_02\\1943h11000\\fase_14\\attack_x096_w00\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\ayako_02\\1943h10111\\hitboxes_x096_w00\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\matriz_colisoes_01\\1943h11000_ensaios_piloto\\jobs.lua",
+      "references": 50
+    },
+    {
+      "file": "captures\\matriz_colisoes_01\\1943h10111_laser_tres_segmentos\\jobs.lua",
+      "references": 24
+    },
+    {
+      "file": "captures\\ayako_02\\1943h11000\\fase_09\\observe\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\ayako_02\\1943h11000\\fase_14\\destroy_x112_w50\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\ayako_02\\1943h11000\\fase_14\\attack_x192_w00\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\matriz_colisoes_01\\1943h10111_destruicao_novos\\jobs.lua",
+      "references": 4
+    },
+    {
+      "file": "captures\\ayako_02\\1943h10111\\fase_14\\observe\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\ayako_02\\1943h11000\\fase_09\\hitboxes_x096_w00\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\matriz_colisoes_01\\1943h11000_ensaios_novos\\jobs.lua",
+      "references": 120
+    },
+    {
+      "file": "captures\\matriz_colisoes_01\\1943h10111_destruicao_novos\\catalogo_novos.json",
+      "references": 7
+    },
+    {
+      "file": "captures\\ayako_02\\1943h11000\\fase_09\\destroy_x112_w50\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\ayako_02\\1943h11000\\fase_14\\attack_x168_w00\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\ayako_02\\1943h10111\\fase_14\\hitboxes_x096_w00\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\matriz_colisoes_01\\1943h10111_ensaios_tardios\\jobs.lua",
+      "references": 16
+    },
+    {
+      "file": "captures\\matriz_colisoes_01\\1943h11000_ensaios_novos\\catalogo_novos.json",
+      "references": 7
+    },
+    {
+      "file": "captures\\matriz_colisoes_01\\1943h10111\\jobs.lua",
+      "references": 204
+    },
+    {
+      "file": "captures\\matriz_colisoes_01\\1943h11000_ensaios_laser_secundario_tardio\\jobs.lua",
+      "references": 6
+    },
+    {
+      "file": "captures\\matriz_colisoes_01\\1943h10111_ensaios_tardios\\catalogo_novos.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\ayako_02\\1943h11000\\fase_09\\attack_x192_w00\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\ayako_02\\1943h10111\\fase_14\\destroy_x112_w10\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\matriz_colisoes_01\\1943h10111_destruicao_longa\\jobs.lua",
+      "references": 170
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\verificacao_32_roms.json",
+      "references": 32
+    },
+    {
+      "file": "captures\\matriz_colisoes_01\\1943h11000_ensaios_laser_secundario_piloto\\jobs.lua",
+      "references": 18
+    },
+    {
+      "file": "captures\\ayako_02\\1943h10111\\fase_14\\attack_x192_w00\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\matriz_colisoes_01\\1943h10111_ensaios_piloto\\jobs.lua",
+      "references": 40
+    },
+    {
+      "file": "captures\\ayako_02\\1943h11000\\fase_09\\attack_x168_w00\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\matriz_colisoes_01\\1943h10111_destruicao\\jobs.lua",
+      "references": 170
+    },
+    {
+      "file": "captures\\ayako_02\\1943h10111\\fase_14\\attack_x168_w00\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\matriz_colisoes_01\\1943h10111_ensaios_depurar\\jobs.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\matriz_colisoes_01\\1943h11000_ensaios_laser_secundario\\jobs.lua",
+      "references": 666
+    },
+    {
+      "file": "captures\\ayako_02\\1943h11000\\fase_09\\attack_x144_w00\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\matriz_colisoes_01\\1943h10111_ensaios_novos\\jobs.lua",
+      "references": 112
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000_piloto\\jobs.lua",
+      "references": 14
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000_piloto\\jobs.json",
+      "references": 14
+    },
+    {
+      "file": "captures\\ayako_02\\1943h10111\\fase_14\\attack_x144_w00\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\ayako_02\\1943h11000\\fase_09\\attack_x112_w00\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\matriz_colisoes_01\\1943h10111_ensaios_novos\\catalogo_novos.json",
+      "references": 7
+    },
+    {
+      "file": "captures\\ayako_02\\1943h10111\\fase_14\\attack_x112_w00\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\ayako_02\\1943h11000\\fase_09\\attack_x096_w00\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\matriz_colisoes_01\\1943h11000_destruicao_novos\\jobs.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\matriz_colisoes_01\\1943h11000_ensaios\\jobs.lua",
+      "references": 2100
+    },
+    {
+      "file": "captures\\ayako_02\\1943h10111\\attack_x192_w00\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\matriz_colisoes_01\\1943h10111_ensaios\\jobs.lua",
+      "references": 1632
+    },
+    {
+      "file": "captures\\ayako_02\\1943h10111\\fase_14\\attack_x096_w00\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\ayako_02\\1943h11000\\fase_09\\attack_x072_w00\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\ayako_02\\1943h10111\\attack_x112_w00\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\matriz_colisoes_01\\1943h11000_destruicao_novos\\catalogo_novos.json",
+      "references": 7
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\N003\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\ayako_02\\1943h10111\\attack_x168_w00\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\ayako_02\\1943h10111\\fase_14\\attack_x072_w00\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\ayako_02\\1943h11000\\fase_09\\attack_x048_w00\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\ayako_02\\1943h10111\\attack_x096_w00\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\ayako_02\\1943h10111\\attack_x144_w00\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\ayako_02\\1943h11000\\destroy_x112_w50\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\ayako_02\\1943h10111\\fase_14\\attack_x048_w00\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\matriz_colisoes_01\\1943h11000_destruicao_longa\\jobs.lua",
+      "references": 172
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M109\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\matriz_colisoes_01\\1943h11000\\jobs.lua",
+      "references": 210
+    },
+    {
+      "file": "captures\\ayako_02\\1943h10111\\destroy_x112_w10\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\ayako_02\\1943h11000\\attack_x192_w00\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\ayako_02\\1943h10111\\fase_09\\observe\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M107\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\ayako_02\\1943h10111\\fase_09\\attack_x144_w00\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\1943h11110\\verificacao\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\ayako_02\\1943h10111\\fase_09\\hitboxes_x096_w00\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M106\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\matriz_colisoes_01\\1943h11000_destruicao\\jobs.lua",
+      "references": 172
+    },
+    {
+      "file": "captures\\ayako_02\\1943h10111\\fase_09\\attack_x112_w00\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\1943h11101\\verificacao\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\ayako_02\\1943h10111\\fase_09\\destroy_x112_w10\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\ayako_02\\1943h10111\\attack_x072_w00\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\ayako_02\\1943h10111\\attack_x048_w00\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M104\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\ayako_02\\1943h10111\\fase_09\\attack_x096_w00\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\ayako_02\\1943h10111\\fase_09\\attack_x192_w00\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\1943h11100\\verificacao\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M104\\sessao\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\ayako_02\\1943h10111\\fase_09\\attack_x048_w00\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\ayako_02\\1943h10111\\fase_09\\attack_x072_w00\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\ayako_02\\1943h10111\\fase_09\\attack_x168_w00\\config.lua",
+      "references": 1
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\1943h01101\\verificacao\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\1943h01001\\verificacao\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M103\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\1943h11011\\verificacao\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\1943h01100\\verificacao\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\1943h10110\\verificacao\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\1943h11010\\verificacao\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M102\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\1943h01011\\verificacao\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\1943h01000\\verificacao\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\1943h10101\\verificacao\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\1943h01010\\verificacao\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\1943h11001\\verificacao\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\1943h10100\\verificacao\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M101\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\1943h00111\\verificacao\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\1943h11000\\verificacao\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\1943h10010\\verificacao\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\1943h10011\\verificacao\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M100\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\1943h11000\\sessao\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\1943h10001\\verificacao\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M015\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M036\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\1943h10111\\verificacao\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M099\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\1943h00010\\verificacao\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M035\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M012\\verificacao_manual\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\1943h10111\\sessao\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\1943h10000\\verificacao\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M098\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M012\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M034\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\1943h00110\\verificacao\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M008\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\1943h00001\\verificacao\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M096\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M011\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M030\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M006\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M095\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\1943h00101\\verificacao\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\jobs.lua",
+      "references": 174
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M010\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\1943h00000\\verificacao\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\jobs.json",
+      "references": 174
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M094\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\gifs_armas_01\\validacao_piloto.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111_piloto\\jobs.lua",
+      "references": 14
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M027\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\gifs_armas_01\\validacao.json",
+      "references": 25
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111_piloto\\jobs.json",
+      "references": 14
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\1943h00100\\verificacao\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\1943h01111\\verificacao\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M093\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\gifs_armas_01\\registros\\1943h11000\\50_laser_supremo\\metadados.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\1943h01110\\verificacao\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\1943h00011\\verificacao\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M026\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M092\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\gifs_armas_01\\registros\\1943h11000\\30_laser_plus\\metadados.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\N004\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M037\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M091\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M025\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M029\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\N003\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M024\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M016\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M036\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M028\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M106\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M023\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M090\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M105\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M067\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M015\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\gifs_armas_01\\registros\\1943h11000\\10_laser\\metadados.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M035\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M021\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M103\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M066\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M019\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\gifs_armas_01\\registros\\1943h11000\\08_shell\\metadados.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M103\\sessao\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M014\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M065\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M018\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M089\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M102\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\gifs_armas_01\\registros\\1943h11000\\04_three_way\\metadados.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M064\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M011\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M017\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M088\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M101\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M063\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\gifs_armas_01\\registros\\1943h11000\\03_shot_gun_plus\\metadados.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M016\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M101\\sessao\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M062\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M010\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M086\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\gifs_armas_01\\registros\\1943h11000\\02_shot_gun\\metadados.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M047\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M061\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M100\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M085\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M046\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\gifs_armas_01\\registros\\1943h11000\\01_auto\\metadados.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M099\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M084\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M060\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M034\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M045\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M009\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\gifs_armas_01\\registros\\1943h11000\\00_normal\\metadados.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M098\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M059\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M083\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M044\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M096\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M058\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M082\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M043\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M095\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M054\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M081\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M030\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M042\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M094\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M053\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M041\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M006\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M029\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M093\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M050\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M040\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M080\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\gifs_armas_01\\registros\\1943h10111\\10_laser\\metadados.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M092\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M005\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M049\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M028\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M079\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\jobs.lua",
+      "references": 174
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\jobs.json",
+      "references": 174
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M039\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M091\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M048\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M078\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M038\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M027\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M077\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M037\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\gifs_armas_01\\colisoes\\registros\\1943h11000\\50_laser_supremo\\metadados.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M073\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\gifs_armas_01\\colisoes\\registros\\1943h11000\\30_laser_plus\\metadados.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\gifs_armas_01\\registros\\1943h10111\\08_shell\\metadados.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M072\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\gifs_armas_01\\colisoes\\registros\\1943h11000\\10_laser\\metadados.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M090\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\gifs_armas_01\\registros\\1943h10111\\04_three_way\\metadados.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M026\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M071\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\gifs_armas_01\\colisoes\\registros\\1943h11000\\08_shell\\metadados.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M089\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\gifs_armas_01\\registros\\1943h10111\\03_shot_gun_plus\\metadados.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\gifs_armas_01\\colisoes\\registros\\1943h11000\\03_shot_gun_plus\\metadados.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M070\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M025\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M088\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\gifs_armas_01\\colisoes\\registros\\1943h11000\\02_shot_gun\\metadados.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M069\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\gifs_armas_01\\registros\\1943h10111\\02_shot_gun\\metadados.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M086\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M024\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M076\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\gifs_armas_01\\registros\\1943h10111\\01_auto\\metadados.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M085\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\gifs_armas_01\\colisoes\\registros\\1943h10111\\10_laser\\metadados.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M068\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M023\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M084\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\gifs_armas_01\\registros\\1943h10111\\00_normal\\metadados.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M075\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M083\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\gifs_armas_01\\colisoes\\registros\\1943h10111\\08_shell\\metadados.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M022\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h11000\\M074\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M082\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\1943h11000\\catalogacao_01\\analise\\gatinho_campanha_anterior.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M065\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M022\\sessao\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\bases\\1943h11111\\alvo.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\bases\\1943h11110\\alvo.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\bases\\1943h11101\\alvo.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M064\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\bases\\1943h11100\\alvo.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\bases\\1943h11011\\alvo.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\bases\\1943h11010\\alvo.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M081\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\bases\\1943h11001\\alvo.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\bases\\1943h11000\\alvo.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\bases\\1943h10111\\alvo.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\bases\\1943h10110\\alvo.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\bases\\1943h10101\\alvo.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\bases\\1943h10100\\alvo.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\bases\\1943h10011\\alvo.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\bases\\1943h10010\\alvo.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\bases\\1943h10001\\alvo.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M063\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\bases\\1943h10000\\alvo.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\bases\\1943h01111\\alvo.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\bases\\1943h01110\\alvo.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\bases\\1943h01101\\alvo.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\bases\\1943h01100\\alvo.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\bases\\1943h01011\\alvo.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\bases\\1943h01010\\alvo.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\bases\\1943h01001\\alvo.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\bases\\1943h01000\\alvo.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\bases\\1943h00111\\alvo.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\bases\\1943h00110\\alvo.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\bases\\1943h00101\\alvo.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\bases\\1943h00100\\alvo.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M062\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\bases\\1943h00011\\alvo.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\bases\\1943h00010\\alvo.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\bases\\1943h00001\\alvo.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\bases\\1943h00000\\alvo.json",
+      "references": 1
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M061\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\1943h11111\\verificacao\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M020\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M055\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M018\\verificacao_manual\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M060\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M080\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\1943h11111\\sessao\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M045\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M059\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M044\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M018\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M051\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M017\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M058\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M040\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M043\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M048\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M042\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M039\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M057\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M070\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M076\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M046\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M041\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M047\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M056\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M067\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M038\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M075\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M069\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M066\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M068\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M074\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M071\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M073\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M072\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M078\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M079\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "captures\\laboratorio_inimigos_01\\catalogo_isolado\\1943h10111\\M077\\verificacao_inicio\\config.lua",
+      "references": 2
+    },
+    {
+      "file": "capture_scripts\\mesa_percentual_excel.mjs",
+      "references": 1
+    },
+    {
+      "file": "capture_scripts\\verifica_mesa_excel.ps1",
+      "references": 1
+    }
+  ],
+  "collection_files": 1726,
+  "collection_bytes": 360006182,
+  "missing_collection_files": []
+}

@@ -1,0 +1,1 @@
+return {dest="F:/mame-src/captures/ayako_02/1943h11000/hitboxes_x096_w00",frames=12,fire=false,hitbox_detail=true,weapon=0,stage=3,manual=false,hide_bg=false,rom="1943h11000",checkpoint="F:/mame-src/captures/matriz_colisoes_01/1943h11000/M053.sta"}

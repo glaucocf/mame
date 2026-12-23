@@ -1,0 +1,66 @@
+{
+  "old_root": "C:\\Users\\glauc\\OneDrive\\Documentos\\claude\\arcade\\battle-of-midway\\mame-src",
+  "new_root": "F:\\mame-src",
+  "copied": [
+    "capture_scripts/console_refs",
+    "captures/referencias_consoles_01"
+  ],
+  "updated": [
+    {
+      "path": "F:\\mame-src\\captures\\gifs_armas_01\\validacao_piloto.json",
+      "references": 1
+    },
+    {
+      "path": "F:\\mame-src\\captures\\gifs_armas_01\\validacao.json",
+      "references": 25
+    },
+    {
+      "path": "F:\\mame-src\\captures\\laboratorio_inimigos_01\\verificacao_32_roms.json",
+      "references": 32
+    },
+    {
+      "path": "F:\\mame-src\\capture_scripts\\probe_nav.lua",
+      "references": 1
+    },
+    {
+      "path": "F:\\mame-src\\capture_scripts\\probe2.lua",
+      "references": 1
+    },
+    {
+      "path": "F:\\mame-src\\capture_scripts\\probe.lua",
+      "references": 1
+    },
+    {
+      "path": "C:\\Users\\glauc\\OneDrive\\Documentos\\claude\\arcade\\battle-of-midway\\sega_graphics_work\\tools\\arcade_evidence.py",
+      "references": 1
+    },
+    {
+      "path": "C:\\Users\\glauc\\OneDrive\\Documentos\\claude\\arcade\\battle-of-midway\\sega_graphics_work\\docs\\scene_catalog.json",
+      "references": 1
+    },
+    {
+      "path": "C:\\Users\\glauc\\OneDrive\\Documentos\\claude\\arcade\\battle-of-midway\\sega_graphics_work\\docs\\TIROS_E_LIMITES.md",
+      "references": 1
+    },
+    {
+      "path": "C:\\Users\\glauc\\OneDrive\\Documentos\\claude\\arcade\\battle-of-midway\\sega_graphics_work\\docs\\superpowers\\plans\\2026-11-15-bg-and-framebuffer-options.md",
+      "references": 1
+    },
+    {
+      "path": "E:\\Users\\glauc\\Emulador\\SEGADEV\\1943hybrid\\graficos\\tools\\arcade_evidence.py",
+      "references": 1
+    },
+    {
+      "path": "E:\\Users\\glauc\\Emulador\\SEGADEV\\1943hybrid\\graficos\\docs\\scene_catalog.json",
+      "references": 1
+    },
+    {
+      "path": "E:\\Users\\glauc\\Emulador\\SEGADEV\\1943hybrid\\graficos\\docs\\TIROS_E_LIMITES.md",
+      "references": 1
+    },
+    {
+      "path": "E:\\Users\\glauc\\Emulador\\SEGADEV\\1943hybrid\\graficos\\docs\\superpowers\\plans\\2026-11-15-bg-and-framebuffer-options.md",
+      "references": 1
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 local mem = manager.machine.devices[":maincpu"].spaces["program"]
 local p1=manager.machine.ioport.ports[":P1"]
 local p2=manager.machine.ioport.ports[":P2"]
-local out=io.open("C:/Users/glauc/OneDrive/Documentos/claude/arcade/battle-of-midway/mame-src/captures/probe_state/nav.txt","w")
+local out=io.open("F:/mame-src/captures/probe_state/nav.txt","w")
 local n=0
 local function button(port,name,v) if port.fields[name] then port.fields[name]:set_value(v) end end
 emu.register_frame_done(function()

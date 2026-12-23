@@ -1,7 +1,7 @@
 $ErrorActionPreference='Stop'
 $root=Split-Path -Parent $PSScriptRoot
 $project=Split-Path -Parent $root
-$path=Join-Path $project 'outputs/mesa_percentual_20261117/Teste_de_mesa_1943_e_Kai.xlsx'
+$path=Join-Path $root 'captures/mesa_percentual_01/entrega/Teste_de_mesa_1943_e_Kai.xlsx'
 $data=Get-Content -LiteralPath (Join-Path $root 'captures/mesa_percentual_01/dados.json') -Raw -Encoding UTF8 | ConvertFrom-Json
 $excel=$null;$book=$null;$results=[System.Collections.Generic.List[object]]::new()
 function Assert-Value($sheet,$address,$expected,$description){

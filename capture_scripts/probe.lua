@@ -1,7 +1,7 @@
 local mem = manager.machine.devices[":maincpu"].spaces["program"]
 local p1 = manager.machine.ioport.ports[":P1"]
 local function set(n,v) if p1.fields[n] then p1.fields[n]:set_value(v) end end
-local log=io.open("C:/Users/glauc/OneDrive/Documentos/claude/arcade/battle-of-midway/mame-src/captures/probe/log.txt","w")
+local log=io.open("F:/mame-src/captures/probe/log.txt","w")
 local n=0
 emu.add_machine_frame_notifier(function()
  n=n+1

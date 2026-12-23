@@ -28,7 +28,7 @@
     "energia_antes_dano": "64",
     "dano_por_contato": "0",
     "rom": "1943h10111",
-    "fonte": "C:\\Users\\glauc\\OneDrive\\Documentos\\claude\\arcade\\battle-of-midway\\mame-src\\captures\\matriz_colisoes_01\\1943h10111_ensaios\\resultados.csv"
+    "fonte": "F:/mame-src\\captures\\matriz_colisoes_01\\1943h10111_ensaios\\resultados.csv"
   },
   {
     "caso": "M011_arma_04",
@@ -59,7 +59,7 @@
     "energia_antes_dano": "64",
     "dano_por_contato": "0",
     "rom": "1943h10111",
-    "fonte": "C:\\Users\\glauc\\OneDrive\\Documentos\\claude\\arcade\\battle-of-midway\\mame-src\\captures\\matriz_colisoes_01\\1943h10111_ensaios\\resultados.csv"
+    "fonte": "F:/mame-src\\captures\\matriz_colisoes_01\\1943h10111_ensaios\\resultados.csv"
   },
   {
     "caso": "M051_arma_01",
@@ -90,7 +90,7 @@
     "energia_antes_dano": "64",
     "dano_por_contato": "0",
     "rom": "1943h10111",
-    "fonte": "C:\\Users\\glauc\\OneDrive\\Documentos\\claude\\arcade\\battle-of-midway\\mame-src\\captures\\matriz_colisoes_01\\1943h10111_ensaios\\resultados.csv"
+    "fonte": "F:/mame-src\\captures\\matriz_colisoes_01\\1943h10111_ensaios\\resultados.csv"
   },
   {
     "caso": "M051_arma_04",
@@ -121,7 +121,7 @@
     "energia_antes_dano": "64",
     "dano_por_contato": "0",
     "rom": "1943h10111",
-    "fonte": "C:\\Users\\glauc\\OneDrive\\Documentos\\claude\\arcade\\battle-of-midway\\mame-src\\captures\\matriz_colisoes_01\\1943h10111_ensaios\\resultados.csv"
+    "fonte": "F:/mame-src\\captures\\matriz_colisoes_01\\1943h10111_ensaios\\resultados.csv"
   },
   {
     "caso": "M070_arma_01",
@@ -152,7 +152,7 @@
     "energia_antes_dano": "64",
     "dano_por_contato": "0",
     "rom": "1943h10111",
-    "fonte": "C:\\Users\\glauc\\OneDrive\\Documentos\\claude\\arcade\\battle-of-midway\\mame-src\\captures\\matriz_colisoes_01\\1943h10111_ensaios\\resultados.csv"
+    "fonte": "F:/mame-src\\captures\\matriz_colisoes_01\\1943h10111_ensaios\\resultados.csv"
   },
   {
     "caso": "M070_arma_04",
@@ -183,6 +183,6 @@
     "energia_antes_dano": "64",
     "dano_por_contato": "0",
     "rom": "1943h10111",
-    "fonte": "C:\\Users\\glauc\\OneDrive\\Documentos\\claude\\arcade\\battle-of-midway\\mame-src\\captures\\matriz_colisoes_01\\1943h10111_ensaios\\resultados.csv"
+    "fonte": "F:/mame-src\\captures\\matriz_colisoes_01\\1943h10111_ensaios\\resultados.csv"
   }
 ]

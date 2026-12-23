@@ -65,12 +65,12 @@ O cálculo foi comparado com as campanhas capturadas e com os ensaios controlado
 
 ## Opção Python
 
-O equivalente em Python fica em `mame-src/capture_scripts/mesa_percentual.py`. Exemplos, executados na pasta do projeto:
+O equivalente em Python fica em `F:/mame-src/capture_scripts/mesa_percentual.py`. Exemplos, executados na pasta do projeto:
 
 ```powershell
-python mame-src/capture_scripts/mesa_percentual.py --jogo 1943 --fase 6 --dano 17 --total 19
-python mame-src/capture_scripts/mesa_percentual.py --jogo kai --fase 3 --quadros 1320
-python mame-src/capture_scripts/mesa_percentual.py --jogo 1943 --fase 1 --dano 91 --energia 32
+python F:/mame-src/capture_scripts/mesa_percentual.py --jogo 1943 --fase 6 --dano 17 --total 19
+python F:/mame-src/capture_scripts/mesa_percentual.py --jogo kai --fase 3 --quadros 1320
+python F:/mame-src/capture_scripts/mesa_percentual.py --jogo 1943 --fase 1 --dano 91 --energia 32
 ```
 
 Esses comandos retornam os resultados numéricos e não abrem nem alteram o jogo.

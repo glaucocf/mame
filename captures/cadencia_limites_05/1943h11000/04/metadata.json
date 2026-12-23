@@ -1,0 +1,29 @@
+{
+  "rom": "1943h11000",
+  "weapon": 4,
+  "state": "F:/mame-src\\captures\\1943h11000\\catalogacao_01\\checkpoint_f0001800.sta",
+  "frames": 380,
+  "protocols": {
+    "preoccupied_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ]
+  },
+  "frameskip": 0,
+  "targets_blocked": true,
+  "method": "native shot records occupy actual allocator slots; positions pinned"
+}

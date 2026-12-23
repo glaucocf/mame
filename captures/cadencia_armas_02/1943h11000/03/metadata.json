@@ -1,0 +1,30 @@
+{
+  "rom": "1943h11000",
+  "weapon": 3,
+  "state": "F:/mame-src\\captures\\1943h11000\\catalogacao_01\\checkpoint_f0001800.sta",
+  "frames": 2450,
+  "protocols": {
+    "hold": [
+      31,
+      390
+    ],
+    "tap_every_2_frames": [
+      511,
+      870
+    ],
+    "two_on_two_off": [
+      991,
+      1350
+    ],
+    "detachment": [
+      1471,
+      1590
+    ],
+    "pinned_capacity": [
+      1621,
+      2420
+    ]
+  },
+  "frameskip": 0,
+  "targets_blocked": true
+}
