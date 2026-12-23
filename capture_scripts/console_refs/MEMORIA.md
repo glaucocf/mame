@@ -2,7 +2,7 @@
 
 ## Atualização: combates PCE e procura da Ayako II
 
-Pedido posterior de commit/push e prancha das TOTAKUs: gerada por `pce_totaku_prancha.py`, offline, sob o mesmo limite de CPU. Imagens `comparacao_totaku/totakus_lado_a_lado.png` e `totakus_11_extras.png`; a segunda marca 6 pequenos, 4 médios e 1 grande adicionais. É montagem do trecho disponível da BAT com todos os armamentos catalogados, não um novo quadro nem garantia de casco integral. Envio autorizado só de nossas alterações; excluir fontes do colega e `pce_core.py` modificado por ele. Sem novos testes.
+Pedido posterior de commit/push e prancha das TOTAKUs: gerada por `pce_totaku_prancha.py`, offline, sob o mesmo limite de CPU. Imagens `comparacao_totaku/totakus_lado_a_lado.png` e `totakus_11_extras.png`; a segunda marca 6 pequenos, 4 médios e 1 grande adicionais. É montagem do trecho disponível da BAT com todos os armamentos catalogados, não um novo quadro nem garantia de casco integral. **Commit `3c10015a`, branch `1943hybrid`, enviado com push.** Inclui apenas nossos fontes, memórias e resultados selecionados; fontes do colega, `pce_core.py` modificado por ele e coletas brutas ficaram fora. Sem novos testes.
 
 Ler primeiro [PCE_PESQUISA_EM_CURSO.md](PCE_PESQUISA_EM_CURSO.md), com estruturas/endereço/evidências, e `captures/pce_ineditas_01/NAVIOS_E_AYAKOES.md`. Página local `navios_ayakos.html`; `partes_totaku.csv` e `validacao_batalhas.json`. Esta atualização substitui as pendências de HP e comparação do primeiro lote.
 
@@ -14,7 +14,7 @@ Ler primeiro [PCE_PESQUISA_EM_CURSO.md](PCE_PESQUISA_EM_CURSO.md), com estrutura
 - Construtortipo13ROM01C5A7:A2aponta85B2;seletoresválidos0→85BA(I),1→881F(III),2→88F0(aux),3→8919(aux), testados. O piloto que incluiu4era fora da tabela e foi excluído. **NenhumaII funcional identificada nesse despachante**, sem alegar ausência de todo gráfico avulso. PCEI/III são as duas rotasde corpo.
 - MísseisKai tipo1D:HP31, limiar32; gráficosativosobservados3E4/3E6,paleta8. Formasdeexplosãomáscara0podemconservarHP31. Não contá-loscomo canhões.
 
-Coletores limitados e uma tarefa por vez mantidos. `pce_fecha_entrega.py` antigo assume900quadros por clipe: não rodá-lo sem adaptar, pois os novos fluxos incluem180/300/537/561. Usar o consolidado atual. Índice inicial ligado à nova entrega; fontes e capturas antigos preservados. Sem processos ativos ou novo commit/push. Próximo: fechar todos os tipos/velocidades/origens de projétil e músicas exclusivas; evitar nova captura de campanha inteira sem lacuna demonstrada.
+Coletores limitados e uma tarefa por vez mantidos. `pce_fecha_entrega.py` antigo assume900quadros por clipe: não rodá-lo sem adaptar, pois os novos fluxos incluem180/300/537/561. Usar o consolidado atual. Índice inicial ligado à nova entrega; fontes e capturas antigos preservados. Sem processos ativos; publicação registrada acima. Próximo: fechar todos os tipos/velocidades/origens de projétil e músicas exclusivas; evitar nova captura de campanha inteira sem lacuna demonstrada.
 
 ## Estado atual: retomada PCE, com limite de CPU
 

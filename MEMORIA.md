@@ -2,7 +2,7 @@
 
 ## Continuação concluída — navios e Ayakoes PCE
 
-Pranchas acrescentadas a pedido do usuário: `captures/pce_ineditas_01/comparacao_totaku/totakus_lado_a_lado.png` e `totakus_11_extras.png`, com as 11 peças extras numeradas. Reconstrução a partir da BAT e metasprites existentes; nenhum novo teste/emulação. O trecho de casco disponível não deve ser descrito como uma captura integral nativa. Commit/push autorizado para apenas nossos fontes, memórias e resultados selecionados; os experimentos do colega e a alteração dele em `pce_core.py` ficam fora.
+Pranchas acrescentadas a pedido do usuário: `captures/pce_ineditas_01/comparacao_totaku/totakus_lado_a_lado.png` e `totakus_11_extras.png`, com as 11 peças extras numeradas. Reconstrução a partir da BAT e metasprites existentes; nenhum novo teste/emulação. O trecho de casco disponível não deve ser descrito como uma captura integral nativa. **Publicado no commit `3c10015a`, branch `1943hybrid`, com push concluído.** Foram enviados apenas nossos fontes, memórias e resultados selecionados; os experimentos do colega, a alteração dele em `pce_core.py` e as coletas brutas ficam fora.
 
 Entrega atual: [navios_ayakos.html](captures/pce_ineditas_01/navios_ayakos.html), [levantamento completo](captures/pce_ineditas_01/NAVIOS_E_AYAKOES.md), [CSV das28partes](captures/pce_ineditas_01/partes_totaku.csv). Evidências, condições e pendências em [PCE_PESQUISA_EM_CURSO.md](capture_scripts/console_refs/PCE_PESQUISA_EM_CURSO.md). Esta atualização prevalece sobre as pendências do primeiro lote abaixo.
 
@@ -12,7 +12,7 @@ Entrega atual: [navios_ayakos.html](captures/pce_ineditas_01/navios_ayakos.html)
 - Nenhuma AyakoII funcional encontrada no construtor13: seletorvalidado0=I,1=III,2/3=auxiliares. Não alegar ausência de qualquer gráfico avulso na ROM. A hipótese do usuário de omissão daII é compatível com as rotas encontradas.
 - **Correção importante:** libretro id0 dispara; id8 aciona especial. Coletor antigo chamava id8 de tiro. `pce_trecho_curto.py --fire` corrigido. Dados históricos preservados com ressalva. Posição1P X éRAM1089/10F9, nãoC99/D09.
 
-Todos os novos trabalhadores passaram pelo limite de CPU e execução sequencial. Nenhum processo foi deixado ativo. Ainda falta catalogar exaustivamente gráficos/velocidades de todos os projéteis e músicas isoladas; não reiniciar lotes longos para isso. Não houve novo commit/push nesta continuação.
+Todos os novos trabalhadores passaram pelo limite de CPU e execução sequencial. Nenhum processo foi deixado ativo. Ainda falta catalogar exaustivamente gráficos/velocidades de todos os projéteis e músicas isoladas; não reiniciar lotes longos para isso. O envio acima foi feito sem novos testes de jogo.
 
 ## Retomada atual — 23/12/2026, após revisão da continuidade
 

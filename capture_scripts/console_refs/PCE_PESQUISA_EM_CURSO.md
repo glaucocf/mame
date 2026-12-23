@@ -14,7 +14,7 @@ Entrega: `captures/pce_ineditas_01/NAVIOS_E_AYAKOES.md`, `navios_ayakos.html`, `
 - Mísseis da Kai: entidades1D, HP31 (limiar32), gráficos ativos observados3E4/3E6, paleta8; imagens em `metasprites/kai_tipo_1D_slot_*.png`. Entradas em explosão/máscara0 podem conservar HP31; não tratá-las como mísseis ativos.
 - Reutilizado arcade:3canhões nas I/III, mesmas coordenadas nas observações de1943h10111. **Não usar o subconjunto de hélices reconhecido no primeiro quadro como quantidade visual definitiva**; outras entidades e agrupamentos exigem conferência. Não alterar a conclusão antiga de HP3/4/5ciclos por essa contagem visual parcial.
 
-Sem emulador/coletor deixado ativo ao encerrar esta etapa. Nenhum commit/push novo solicitado/feito. Pendências restritas: mapear todas as velocidades/origens e formas de projétil, finalizar músicas isoladas e eventual procura de gráficos não referenciados; não refazer campanhas em lote.
+Sem emulador/coletor deixado ativo ao encerrar esta etapa. **Publicado no commit `3c10015a`, com push na branch `1943hybrid`**, a pedido do usuário e sem novos testes. Inclui só nossos fontes, memórias e resultados selecionados; coletas brutas e experimentos do colega continuam locais. A prancha nova `totakus_11_extras.png` marca as 11 peças adicionais. Pendências restritas: mapear todas as velocidades/origens e formas de projétil, finalizar músicas isoladas e eventual procura de gráficos não referenciados; não refazer campanhas em lote.
 
 ## Correção de entrada que muda a interpretação dos dados
 
