@@ -1,0 +1,72 @@
+[
+  {
+    "rom": "1943h11111",
+    "mode": 2,
+    "frame": 141304,
+    "ram_frame_after_effect": 141305,
+    "player": 2,
+    "stage_raw": 1,
+    "actor": "F6A0",
+    "before": 0,
+    "value": 80,
+    "pc": "59B9",
+    "subtype": 15,
+    "effect": "weapon",
+    "weapon": "50",
+    "handler": "59B2",
+    "prior_actor": {
+      "_key": [
+        1,
+        1484,
+        9,
+        15
+      ],
+      "first_frame": 141297,
+      "last_frame": 141304,
+      "stage_raw": 1,
+      "slot": "F6A0",
+      "code_pair": "5CC",
+      "palette": 9,
+      "subtype": 15,
+      "flags": 1,
+      "animation_ref": "74AD",
+      "first_actor": "cca978300400000010010f0b080a0000000200000000000700000000ad74a374",
+      "qualification": "Contact/graphic candidate; identity not proved."
+    }
+  },
+  {
+    "rom": "1943h11111",
+    "mode": 3,
+    "frame": 161608,
+    "ram_frame_after_effect": 161609,
+    "player": 1,
+    "stage_raw": 3,
+    "actor": "F620",
+    "before": 8,
+    "value": 80,
+    "pc": "59B9",
+    "subtype": 15,
+    "effect": "weapon",
+    "weapon": "50",
+    "handler": "59B2",
+    "prior_actor": {
+      "_key": [
+        3,
+        1476,
+        9,
+        15
+      ],
+      "first_frame": 161601,
+      "last_frame": 161608,
+      "stage_raw": 3,
+      "slot": "F620",
+      "code_pair": "5C4",
+      "palette": 9,
+      "subtype": 15,
+      "flags": 1,
+      "animation_ref": "74AD",
+      "first_actor": "c4a9a8980400000010010f0b080a0000000100000000000700000000ad747974",
+      "qualification": "Contact/graphic candidate; identity not proved."
+    }
+  }
+]

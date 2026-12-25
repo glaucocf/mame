@@ -15,7 +15,7 @@ import sys
 import time
 
 
-def run(command, seconds=300, core_percent=25):
+def run(command, seconds=300, core_percent=25, process_limit=1):
     if os.name != 'nt':
         raise RuntimeError('This launcher requires Windows Job Objects.')
     k = C.WinDLL('kernel32', use_last_error=True)
@@ -88,7 +88,7 @@ def run(command, seconds=300, core_percent=25):
         limits = EXTENDEDLIMIT()
         # Kill the child if this controller exits; reject additional child processes.
         limits.BasicLimitInformation.LimitFlags = 0x2000 | 0x8
-        limits.BasicLimitInformation.ActiveProcessLimit = 1
+        limits.BasicLimitInformation.ActiveProcessLimit = process_limit
         checked(k.SetInformationJobObject(job, 9, C.byref(limits), C.sizeof(limits)))
         cpu_count = os.cpu_count() or 1
         rate = max(1, min(500, int(core_percent * 100 / cpu_count)))
@@ -100,7 +100,7 @@ def run(command, seconds=300, core_percent=25):
         logs.mkdir(parents=True, exist_ok=True)
         stamp = datetime.now().strftime('%Y%m%d_%H%M%S_%f')
         log_path = logs / f'{stamp}_{Path(command[2]).stem}.log'
-        bootstrap = ("import runpy,sys; log=sys.argv.pop(1); "
+        bootstrap = ("import runpy,sys,os; os.environ['CODEX_CPU_LIMITED_WORKER']='1'; log=sys.argv.pop(1); "
                      "sys.stdout=sys.stderr=open(log,'w',buffering=1,encoding='utf-8'); "
                      "sys.argv=sys.argv[1:]; "
                      "sys.path.insert(0,__import__('os').path.dirname(__import__('os').path.abspath(sys.argv[0]))); "
@@ -113,7 +113,10 @@ def run(command, seconds=300, core_percent=25):
         checked(k.AssignProcessToJobObject(job, pi.hProcess))
         process_mask, system_mask = C.c_size_t(), C.c_size_t()
         checked(k.GetProcessAffinityMask(k.GetCurrentProcess(), C.byref(process_mask), C.byref(system_mask)))
-        affinity = 1 << (process_mask.value.bit_length() - 1)
+        # Keep a single allowed logical CPU. The highest CPU was repeatedly
+        # saturated by unrelated normal-priority work, starving idle captures.
+        # Prefer the lowest allowed CPU; quota and idle priority stay unchanged.
+        affinity = process_mask.value & -process_mask.value
         checked(k.SetProcessAffinityMask(pi.hProcess, affinity))
         print(f'PID {pi.dwProcessId}; CPU hard cap {rate / 100:.2f}% total; '
               f'one logical processor; idle priority; wall limit {seconds}s.', flush=True)
@@ -138,7 +141,7 @@ def run(command, seconds=300, core_percent=25):
         elapsed = time.monotonic() - started
         metrics = dict(command=command, pid=pi.dwProcessId, cpu_cap_total_percent=rate / 100,
                        affinity_mask=affinity, logical_processors=cpu_count,
-                       priority='idle', active_process_limit=1, wall_limit_seconds=seconds,
+                       priority='idle', active_process_limit=process_limit, wall_limit_seconds=seconds,
                        elapsed_seconds=elapsed, cpu_seconds=cpu_seconds,
                        average_total_cpu_percent=cpu_seconds / max(elapsed, .001) / cpu_count * 100,
                        exit_code=code.value, timed_out=timed_out)
@@ -162,10 +165,13 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--seconds', type=int, default=300)
     parser.add_argument('--core-percent', type=int, choices=range(1, 51), default=25)
+    parser.add_argument('--build-processes',type=int,choices=range(1,9),default=1,
+                        help='Compiler subprocess allowance; default research limit remains one')
+    parser.add_argument('--campaign',action='store_true',help='Explicit long native campaigns; same CPU cap, wall timeout up to 7200s')
     parser.add_argument('script', type=Path)
     parser.add_argument('arguments', nargs=argparse.REMAINDER)
     args = parser.parse_args()
-    if not 1 <= args.seconds <= 600:
-        parser.error('--seconds must be 1..600; use short, separate tasks.')
+    if not 1 <= args.seconds <= (7200 if args.campaign else 600):
+        parser.error('--seconds must be 1..600, or 1..7200 with --campaign. CPU cap is unchanged.')
     sys.exit(run([sys.executable, '-u', str(args.script), *args.arguments],
-                 args.seconds, args.core_percent))
+                 args.seconds, args.core_percent,args.build_processes))

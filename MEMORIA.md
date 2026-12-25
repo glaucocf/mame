@@ -1,5 +1,126 @@
 # Memória de trabalho — 1943 híbrido, arcade, NES e PC Engine
 
+## Fechamento das 58 campanhas de arcade
+
+[Painel de consulta](captures/dificuldades_01/comparativo_58.html) e
+[relatório para o port](captures/dificuldades_01/CONSOLIDACAO_58.md).
+Plano concluído nas duas ROMs inglesas com 16 fases. Foram 928 passagens de
+fase e 13.933.788 quadros. D5, D7 e D12 têm apenas dados de programa. D6, D8,
+D9, D10 e D11 tiveram só 1P. Os oito extremos têm 1P, 2P e dupla.
+Os resultados substituem os totais parciais anteriores.
+
+O Kai soma dois à base de vagas na dupla em 6E13 e 6E81, até 16, antes do
+ajuste de dificuldade no primeiro caso. A dupla registrou menos projéteis
+por mil quadros que ambos os solos nos 16 pares de jogo e nível. Na fase 11
+o 1943 passou a mostrar projéteis a partir de D10 nas amostras. O Kai teve
+disparos em todas. Dreno de energia predominante a cada 160 quadros.
+29 gatos, 26 mudanças de arma e três contatos prováveis já com laser 50 hex.
+117 Mobi-chan e 99 abates documentados. A libélula exigia mais créditos.
+
+Os coletores offline consolidar_58.py e painel_58.py em capture_scripts
+reconstroem tabelas e HTML a partir da coleta existente. Usar o limitador
+de CPU conforme as instruções no relatório. A ROM do port permanece intacta.
+
+## Prioridade de alvo e de impacto nas duas engines
+
+Ver [MIRA_E_COLISAO.md](captures/dificuldades_01/MIRA_E_COLISAO.md). Resolvida
+a pendência de mira dirigida e colisão comum. A partir de 32 pixels verticais,
+o jogo mira no jogador mais acima. Abaixo disso usa E148, alternado quando
+E001 passa por zero, com intervalo de 256 quadros observado. Para o mesmo
+alvo, a primeira colisão válida encerra a procura, com os nove registros de
+1P antes dos nove de 2P. Há exemplos letais e não letais de ambos os jogos na
+campanha D01 cooperativa. Contato físico tem ordem própria. A investigação
+usou apenas listagens e trechos já gravados, mantendo a fila de 58 campanhas.
+
+## Plano vigente de 58 campanhas, aprovado em 24/12/2026
+
+O usuário pediu concluir a dificuldade 13 e seguir apenas com 1P nas dificuldades
+6, 8, 9, 10 e 11, nos dois jogos. A fila mantém as 48 partidas dos três modos
+nas dificuldades 1, 16, 2, 15, 3, 14, 4, 13 e acrescenta dez em ordem crescente,
+primeiro 1943 e depois Kai para cada dificuldade. Manter uma tarefa pesada por
+vez e a cota agregada de 2,08% neste notebook. O plano substitui as referências
+anteriores a 96 campanhas. Consultar `captures/dificuldades_01/fila.json` e
+`monitor.json` para o avanço. A programação está em `planned_campaigns()` de
+`capture_scripts/dificuldades_fila.py`. O vigia lê o total publicado pela fila.
+
+Transição confirmada às 22h45. O Kai com ambos na dificuldade 13 terminou com
+293.775 quadros validados, fechando os primeiros 48 casos. Os dois painéis
+passaram a mostrar 48/58. O 1943 iniciou a dificuldade 6 com 1P sozinho sob
+a mesma cota de CPU. O coordenador e o vigia foram substituídos entre campanhas.
+
+Os parâmetros de inicialização continuam disponíveis para todas as dificuldades
+em `parametros_dificuldade.csv`. Em ambas as engines, no banco 1, o código compara
+o percentual em E454 com E1D3 (920D clássico, 9228 Kai). No banco 4, E1D7 usa
+índice a partir de zero. Em B129/B1E7, a partir do nível 10 uma rotina tenta
+três disparos em vez de um. Em 9ECB/9F89, no nível 11 outro contador IX+12
+passa de 4 para 3. Falta qualificar a família e o efeito exato desse contador.
+
+## Comparação parcial das dificuldades e modos — 43 campanhas
+
+Ver [UNIFORMIDADES_PARCIAL.md](captures/dificuldades_01/UNIFORMIDADES_PARCIAL.md).
+Leitura leve dos resumos: sete dificuldades completas (1–4, 14–16) nas duas
+engines/três modos, mais clássico/D13/1P. Energia inicial sempre 64; 36872
+intervalos qualificados de 160 quadros (exceções 161–163). Nos 27 casos com
+condições resumidas, gatinho consultado sete vezes nas fases 2,3,4,4,7,10,14.
+Coletas repetidas: clássico/1P D2–4 fase3/quadro20958; Kai/2P D1–4
+fase2/quadro141304; Kai/ambos D1–4 fase4/quadro161608. Mobi clássico D3 ausente
+nos três modos com testes desfavoráveis; D4 apareceu com ambos, fase13, E009
+anterior89hex. Não concluir exclusividade por dificuldade. Morango/vaca/barril
+com episódios visíveis em todas as 43 campanhas; sem confundir animação com
+itens únicos/coletas. Preferência de alvo e prioridade de colisão seguem pendentes.
+
+## Vigilância contínua da captura
+
+**Correção de 24/12 ~21h15:** uma falha de acesso temporária ao substituir o
+HTML encerrou o coordenador às 18h56, embora a captura clássico/D13/1P terminasse
+normalmente às 18h59 (205002 quadros). O vigia só alertava. Corrigidos publicação
+não fatal do painel, recuperação de análise de captura concluída e retomada
+automática conservadora do coordenador. Novo vigia PID 57900 iniciou coordenador
+42600 e análise de D13/1P sob o limitador. Análise aprovada: 43/96 completas;
+clássico/D13/2P iniciou e chegou ao quadro 2760 com configuração correta. Ler
+`fila.json` para o progresso atual. Detalhes e testes em MONITORAMENTO_MEMORIA.md.
+
+Ler [MONITORAMENTO_MEMORIA.md](capture_scripts/MONITORAMENTO_MEMORIA.md).
+Usuário pediu monitorar a confiabilidade e concordou em atualizar o HTML
+manualmente. Vigia leve `dificuldades_vigia.py` ativo desde ~17h, PID inicial
+17068 (substituído por 57900 na correção acima): leitura de quadros a cada 10 s, alerta após 60 s sem avanço, histórico e
+diagnóstico em `captures/dificuldades_01/monitor.*` e `monitor_eventos.jsonl`.
+Recuperação conservadora de afinidade só para nossos processos Idle, mantendo
+quota; nunca reinicia captura incompleta. Havia 38/96 completas, clássico/D04/ambos
+em execução. O HTML principal continua sob responsabilidade exclusiva da fila.
+
+## Mais recente: Mobi-chan encontrado
+
+**Incidente posterior, 24/12 ~15h38:** com 33/96 completas, a captura Kai/D14/1P
+ficou sem avançar por disputa de CPU no núcleo lógico 11, embora o HTML fosse
+regravado. Transferidos apenas trabalhador e MAME para núcleo lógico 0,
+mantendo prioridade Idle e cota de 2,08%. Avanço confirmado de 266040/fase 12
+para 271200/fase 13. Próximos lançamentos preferem o menor núcleo permitido;
+detalhes em `capture_scripts/MOBI_MEMORIA.md`. Conferir quadro e timestamp do
+status, não apenas o carimbo de atualização do HTML.
+
+Ler [MOBI_MEMORIA.md](capture_scripts/MOBI_MEMORIA.md) antes das notas de segredos anteriores. **O robô existe nativamente**, com animações `0C6/0C7/0CE/0CF`; buscar apenas `09F` era insuficiente. Banco 4: `8346` testa `E009` anterior com nibble baixo `9`; template `83B2`, 1 HP, código `8F` = 100.000 pontos. Auditoria concluída: 26 criações naturais e 21 abates por tiro nas primeiras 16 campanhas completas; delta exato de 100.000 confirmado em um exemplo por engine. Relatório `captures/segredos_01/MOBI.md`. A pausa própria foi removida e a fila retomou Kai/D02/2P. Consultar `fila.json` para o estado atual. Nenhum commit/push novo solicitado.
+
+## Atualização: 1P/2P concluídos e condições de segredos
+
+Os seis casos da dificuldade 1 foram concluídos e analisados: 1943 e Kai, 1P/2P/ambos. Resultado visual em `captures/segredos_01/index.html`. Confirmadas duas coletas naturais do gatinho no Kai; localizados morango de 10 HP, barril de 11 HP, **vaca de 11 HP (não robô)**, broto por contato e **libélula condicionada a pelo menos 8 créditos disponíveis**. A pendência histórica do robô foi resolvida posteriormente: ler primeiro [MOBI_MEMORIA.md](capture_scripts/MOBI_MEMORIA.md), depois [SEGREDOS_MEMORIA.md](capture_scripts/SEGREDOS_MEMORIA.md). Consultar `fila.json` para o estado presente. Nenhum commit/push desta etapa pedido.
+
+## Trabalho atual: dificuldades, itens secretos e disassembly — 23/12/2026
+
+**Ler primeiro [DIFICULDADES_MEMORIA.md](capture_scripts/DIFICULDADES_MEMORIA.md).** Essa passagem detalhada é posterior às notas compactas abaixo: corrige o filtro de itens (+1C é referência de animação), explica as versões do coletor, as primeiras coletas reais, o alvo invisível da fase7 e a diferença do marcador08 noKai. Consultar `captures/dificuldades_01/fila.json` para o andamento, sem supor conclusão.
+
+**Este pedido posterior autoriza novas partidas e capturas; substitui o antigo “sem novos testes” da tarefa Level Select.** Usuário confirmou todas as16 dificuldades em ordem1,16,2,15…8,9; cada uma com1P,2Psozinho eambos nas duas engines inglesas,16fasesinclusiveKai. Total96campanhas. Também pediu procurar e tentar coletar gatinho, borboleta/libélula, robô armado e itens revelados ao atirar em alvos invisíveis. Perguntou sobre disassembly: complementa as capturas; não cancela a campanha.
+
+Pasta exclusiva `F:\mame-src\captures\dificuldades_01`; procedimento em `LEIA.md`, progresso em `index.html`/`fila.json`. Fontes `capture_scripts/dificuldades_{inventario,disasm,run,analise,fila}.py` e `dificuldades_coleta.lua`. Fila serial durável, uma tarefa pesada por vez, mesmo Job Windows de2,08% CPUtotal, prioridadeociosa e afinidade1CPU. `tarefa_limitada.py --campaign --seconds7200 --build-processes8` permite duração longa sem aumentar cotaCPU;8 é permissão para subprocessos doMAME, nunca8emuladores. Fila para em erro e15GiBlivres; `PAUSAR.txt` pausa entrecampanhas. Não existe retomada automática de uma campanha interrompida, embora estados sejam salvos. Nenhum commit/push desta etapa solicitado.
+
+ROMs canônicas:1943h10000 (inglês/classic/artclassic) e1943h11111 (inglês/Kai/artKai). MAME-listxml confirmou16valoresDifficulty,DSWA mask15, valor16−nível, normal8. Iníciofase0. Disassembly fixo32KiB +8bancos16KiB porROM, arquivosASM/BIN/hash em `disassembly`; listagem linear inclui dados como código e não é fonte original recuperado. `parametros_dificuldade.csv` extrai16linhas de4bytes da tabela096Aclassic/08CAKai paraE1D0/E1D4,E1D1,E1D2/E1D6,E1D3; significado de cada parâmetro ainda em aberto. E1D7 recebe índice0..15. Assinatura inequívoca do desconto de1energia: banco1,classic write89A1/tapPC89A4;Kai write89A5/tapPC89A8. Rotinas em `rotinas_energia.json`.
+
+Protocolos: RAM10251bytes/quadro(frame+D000..D806+E000..FFFF), DMA4102bytes/transferência, inputs6bytes/quadro,CSVeventos,PNGporfase/novogrupográficoitem(até500),estados. InvencibilidadeF214/F294=02; energiaF206/F286natural com reposiçãoemergencialabaixo9registradaseparadamente; capacidadeE12F. Não forçar armas/timers/HPinimigo/rank/fase/item. Start2nativoativaambos: preparação2PsozinhodesativaumaúnicavezF200..F27Fantesdecolagem,documentada; efeitosglobaisaindadevemserqualificados,nãochamarpartidanativaintocada. Após1000quadrosmodoincorretointerrompe. Conclusãosócom16fases+retornofinal+fluxosconferidos;pilotosnãocontam.
+
+Pilotosválidos3000quadros:classic1P `pilot_02/.../P1`;classic2P/ambos `pilot_03`;Kai1P/2P/ambos `pilot_03`. Todoscorretos. Excluirpilot_01(zliberro),epilot_02/P2(iniciouambos). Nosintervalosiniciaismedidos:energia64,drenagem1/160quadros,confirmadaclassic1P/2P eKaiambos; não generalizar16níveis. AnálisefluxosKaiambos3000RAM/2998DMAsemgapsconfirmada; `complete:false`porqueépiloto,esperado.
+
+Botbuscaitenspeloscontrolesnormais,priorizaalvosatingíveissemgráfico,tiropulsadoapós1800quadrosbaseline. Catcódigos5C4/5C5/5CC/5CDpaleta9conhecidos;outrosnomespendentes. Itemcomrefcommon+flag09bit0+subtipo0Alownibble!=0écoletável;flagbit1éatingível. Ref5AE3/5F39classic,5B6A/6059Kai;controladoresABA5/AC71nãosãoitensinvisíveis. Campos0BnãosãoHPuniversal. Sons/contactoscandidatosnãoprovamcoleta;cruzararma/energia/pontuação. A fila ainda precisa completar as96 e detectarsegredos; consultarstatusreal,nãodeclararentregaconcluída.
+
 ## Atualização posterior: três navios e correção das fases NES
 
 Observação adicional do usuário sobre armas NES: **Shot Gun da P38 com gráfico do Kai, mas identificada como Shot Gun de 1943; disparos simultâneos de armas diferentes**, exemplo Laser1943 + Shot Gun1943 com arteKai. Registrado em `capture_scripts/console_refs/NES_PCE_MAPA_FASES.md`. Não presumir seleção exclusiva de arma no NES, nem deduzir HP/dano/cadência/limites apenas da aparência. Informação fornecida pelo usuário, sem novos testes.

@@ -1,0 +1,90 @@
+[
+  {
+    "occurrence": {
+      "rom": "1943h10000",
+      "difficulty": 2,
+      "mode": 3,
+      "stage": 13,
+      "slot": "F640",
+      "first_frame": 119704,
+      "last_frame": 119773,
+      "hp_initial": 1,
+      "hp_min": 0,
+      "score_code": "8F",
+      "programmed_points": 100000,
+      "first_actor": "0000a9a60a0000001003400104040000000000000000008f00000000595a7385",
+      "case": "campaign/1943h10000/D02/P3",
+      "shot": {
+        "frame": 119738,
+        "ram_after": 119739,
+        "pc": "56D1",
+        "bank": 4,
+        "projectile": "F380"
+      }
+    },
+    "snapshots": {
+      "119738": {
+        "p1": 1659380,
+        "p2": 1465680,
+        "energy1": 75,
+        "energy2": 76
+      },
+      "119739": {
+        "p1": 1759380,
+        "p2": 1465680,
+        "energy1": 75,
+        "energy2": 76
+      }
+    },
+    "score_delta": {
+      "p1": 100000,
+      "p2": 0
+    },
+    "exact_100000": true,
+    "qualification": "Other events in the same frame may add extra points."
+  },
+  {
+    "occurrence": {
+      "rom": "1943h11111",
+      "difficulty": 1,
+      "mode": 1,
+      "stage": 1,
+      "slot": "F640",
+      "first_frame": 8126,
+      "last_frame": 8217,
+      "hp_initial": 1,
+      "hp_min": 0,
+      "score_code": "8F",
+      "programmed_points": 100000,
+      "first_actor": "000035bf0a0000001003400104040000000000000000008f000000006a5b7385",
+      "case": "campaign/1943h11111/D01/P1",
+      "shot": {
+        "frame": 8182,
+        "ram_after": 8183,
+        "pc": "57DD",
+        "bank": 4,
+        "projectile": "F380"
+      }
+    },
+    "snapshots": {
+      "8182": {
+        "p1": 63000,
+        "p2": 0,
+        "energy1": 54,
+        "energy2": 0
+      },
+      "8183": {
+        "p1": 163000,
+        "p2": 0,
+        "energy1": 54,
+        "energy2": 0
+      }
+    },
+    "score_delta": {
+      "p1": 100000,
+      "p2": 0
+    },
+    "exact_100000": true,
+    "qualification": "Other events in the same frame may add extra points."
+  }
+]
