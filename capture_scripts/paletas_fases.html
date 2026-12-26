@@ -1,0 +1,107 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>1943 · Paletas do cenário no hardware</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f5f2;color:#132e3d;font:16px/1.45 "Segoe UI",sans-serif}header{background:#112d3b;color:white;padding:24px 0}header>div,main{width:min(96%,1260px);margin:auto}main{padding-bottom:40px}h1,h2,h3{margin:0;line-height:1.2}header small{letter-spacing:.15em;color:#84d9bd;font-weight:700}h1{font-size:clamp(24px,4vw,38px);margin:6px 0}h2{margin:32px 0 12px;font-size:24px}h3{font:700 16px "Segoe UI";margin:4px 0}p{max-width:94ch;margin:10px 0}a{color:#056753}#toolbar{position:sticky;top:0;z-index:2;background:#f4f5f2;border-bottom:1px solid #acbfbe;padding:12px 0;display:flex;align-items:center;gap:10px;flex-wrap:wrap}select,button{font:inherit;color:inherit;background:#fff;border:1px solid #94a8ad;border-radius:5px;padding:6px;max-width:100%;cursor:pointer}label{font-size:14px;font-weight:600}button{font-size:14px;background:#146b5f;color:white;border-color:#146b5f}#maps,#master{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.board{overflow:auto;background:white;border:1px solid #d5dee0;border-radius:7px;padding:10px}table{width:100%;border-collapse:collapse;background:white}td,th{padding:5px 9px;text-align:left;border-bottom:1px solid #dde4e4;font-size:14px}th{background:#e4eeed;color:#1c4347}.tiles{table-layout:fixed;min-width:430px;font:13px Consolas,monospace}.tiles td,.tiles th{text-align:center;border:1px solid #ffffff55;padding:0;font-size:13px;height:25px}.tiles td{cursor:crosshair}.tiles td:hover,.tiles td:focus{outline:2px solid #f28524;outline-offset:-2px}.tiles .dim{opacity:.12}.tiles .tr{background-image:linear-gradient(135deg,transparent 46%,#e5694e 48% 52%,transparent 54%)}.legend{font-size:14px;color:#47636b}#inspect{padding:9px 12px;background:#153946;color:white;font:14px/1.45 Consolas,monospace;margin:8px 0;border-radius:4px}#all{overflow:auto}#all td:nth-child(n+3){font:15px Consolas,monospace;white-space:nowrap}#all tr[data-id]{cursor:pointer}#all tr[data-id]:hover td,.selected td{background:#d6efe3}.tag{color:#146b5f;font-weight:700}.num{font-family:Consolas,monospace}#detail{scroll-margin-top:80px}summary{cursor:pointer;color:#056753}#master .tiles td{height:33px}@media(max-width:950px){#maps,#master{grid-template-columns:100%}#toolbar{position:relative}#detail{scroll-margin-top:0}td,th{padding:5px}#all{font-size:13px}}
+</style>
+<header><div><small>REFERÊNCIA DE HARDWARE · ARCADE</small><h1>1943 e Kai · Paletas do cenário</h1>Dois planos, 16 linhas por plano e 16 posições por linha. Todos os índices estão em hexadecimal.</div></header>
+<main>
+<div id="toolbar"><label>Jogo <select id="game"><option>1943</option><option>1943 Kai</option></select></label><label>Trecho <select id="section"></select></label>
+<label><input id="used" type="checkbox" checked> Destacar posições usadas</label>
+<button type="button" id="switch">Trocar jogo</button><a href="#summary">Todas as fases</a></div>
+<h2 id="detail">Cores em ordem de hardware</h2>
+<div id="desc"></div>
+<div class="legend">Leia a linha à esquerda e a coluna no topo. O número na célula é o índice RGB de 00 a 3F. A barra laranja indica transparência do UPPER. As posições esmaecidas permanecem no lugar original.</div>
+<div id="inspect" role="status">Passe o ponteiro ou toque numa cor para consultar o endereço, o índice e o RGB.</div>
+<div id="maps"></div>
+<div id="other" class="legend"></div>
+<h2 id="summary">Paletas usadas por fase</h2>
+<p>Linhas com pelo menos uma cor opaca na janela de cada plano. Selecione um trecho para consultar as cores. A tabela compara os dois jogos na dificuldade 8, com 1P.</p>
+<div id="all"></div>
+<p class="legend">A tabela reúne as passagens de combate. No Kai, SORYU e YAMATO tiveram uma segunda passagem de superfície com as mesmas linhas. O seletor inclui cada passagem, a decolagem, o mergulho, o resultado e o final.</p>
+<h2>Índices físicos de cor · 00 a 3F</h2>
+<p>A sequência dos 64 índices é idêntica nos dois jogos. São 60 valores RGB distintos. Os índices 00, 0F, 1F, 2F e 3F são pretos. Só o índice 0F fica transparente no UPPER.</p>
+<div id="master"></div>
+<h2>Como ler os dados</h2>
+<p>O atributo do tile seleciona a linha pelos bits 2 a 5. Os quatro bits do pixel selecionam a coluna. O endereço relativo da consulta é linha × 16 + coluna. UPPER usa as PROMs em 400 e 500, LOWER em 600 e 700. O índice combina os quatro bits baixos da primeira PROM e os dois bits baixos da segunda.</p>
+<p>Os GIFs têm 16 × 16 pixels e conservam os índices físicos, inclusive cores repetidas. A transparência é uma regra de composição. Os arquivos mantêm o RGB original de cada posição. O arquivo LUT contém 256 índices em ordem de linha. O RGB contém 64 trios de bytes R, G e B.</p>
+<div id="files"></div>
+<p><a href="fases.csv">Todos os trechos</a> · <a href="uso_bg.csv">Posições e quadros</a> · <a href="ordem_hardware.csv">Endereços e cores</a> · <a href="indices_rgb.csv">RGB por índice</a> · <a href="LEIA.md">Método</a></p>
+</main>
+<script>
+const sets=@DATA@, names=@NAMES@;
+const $=id=>document.getElementById(id),hex=(n,w=1)=>n.toString(16).toUpperCase().padStart(w,'0'),num=n=>n.toLocaleString('pt-BR');
+const list=(mask,n=16)=>Array.from({length:n},(_,i)=>(mask>>>i)&1?hex(i):'').filter(Boolean).join(' ')||'—';
+function cell(c,i,desc,cls=''){
+ const lum=0.299*parseInt(c.slice(1,3),16)+0.587*parseInt(c.slice(3,5),16)+0.114*parseInt(c.slice(5),16);
+ return '<td tabindex="0" class="'+cls+'" title="'+desc+'" style="background-color:'+c+';color:'+(lum<140?'white':'#061119')+'">'+hex(i,2)+'</td>';
+}
+function header(){return '<table class="tiles"><tr><th></th>'+Array.from({length:16},(_,i)=>'<th>'+hex(i)+'</th>').join('')+'</tr>'}
+const data=()=>sets[$('game').selectedIndex], choice=()=>Number($('section').value);
+function options(s=0,type='',nth=0){
+ const elem=$('section');elem.innerHTML='';elem.add(new Option('Banco completo',-1));
+ const counts={};
+ data().rows.forEach(([stage,part,a,b],idx)=>{
+  const key=stage+part,nn=counts[key]||0;counts[key]=nn+1;
+  elem.add(new Option((stage<17?stage+' · '+names[stage-1]+' · ':'')+part+(nn?' ('+(nn+1)+')':''),idx));
+  if(stage===s&&part===type&&(nn===nth||nn===0))elem.value=idx;
+ });
+ draw();
+}
+function changeGame(){
+ const prior=sets[1-$('game').selectedIndex], idx=choice(),row=prior.rows[idx];
+ if(!row){options();return}
+ const times=prior.rows.slice(0,idx).filter(r=>r[0]===row[0]&&r[1]===row[1]).length;
+ options(row[0],row[1],times);
+}
+function draw(){
+ const d=data(),row=d.rows[choice()], filter=row&&$('used').checked;
+ $('inspect').textContent='Passe o ponteiro ou toque numa cor para consultar o endereço, o índice e o RGB.';
+ $('desc').innerHTML=row?'<p><b>'+names[row[0]-1]+' · '+row[1]+'</b> · quadros '+num(row[2])+' a '+num(row[3])+' · '+num(row[3]-row[2]+1)+' quadros</p>':'<p>Todas as linhas físicas, na ordem em que o hardware as consulta.</p>';
+ $('other').textContent=row?'Também neste trecho · Sprites '+list(row[4][2])+' · Caracteres '+list(row[4][4],32):'';
+ let result='';
+ for(let plane=0;plane<2;plane++){
+  const name=plane?'LOWER':'UPPER';
+  result+='<div class="board"><h3>'+name+' · '+(row?list(row[4][plane]):'0 a F')+'</h3>'+header();
+  for(let p=0;p<16;p++){
+   result+='<tr><th>'+hex(p)+'</th>';
+   for(let col=0;col<16;col++){
+    const offset=16*p+col,pal=p+16*plane,ix=d.lut[plane*256+offset],rgb=d.rgb[ix],tr=!plane&&ix===15;
+    const hit=row&&(row[5][pal]&(1<<col)), addr=(plane?1536:1024)+offset;
+    const desc=name+' · linha '+hex(p)+' · coluna '+hex(col)+' · PROM '+hex(addr)+' / '+hex(addr+256)+' · índice '+hex(ix,2)+' · '+rgb+(tr?' · transparente':'')+(row?(hit?' · lida':' · sem uso')+' · linha opaca em '+num(row[6][pal])+' quadros':'');
+    result+=cell(rgb,ix,desc,(tr?'tr ':'')+(filter&&!hit?'dim':''));
+   }
+   result+='</tr>';
+  }
+  result+='</table></div>';
+ }
+ $('maps').innerHTML=result;
+ document.querySelectorAll('#all tr[data-id]').forEach(el=>el.classList.toggle('selected',!!row&&el.dataset.id===row[0]+row[1]));
+}
+function tables(){
+ let h='<table><tr><th>Fase</th><th>Trecho</th><th>1943 UPPER</th><th>1943 LOWER</th><th>Kai UPPER</th><th>Kai LOWER</th></tr>';
+ for(const [s,label] of sets[0].rows){
+  if(!['Céu','Superfície','Final'].includes(label))continue;
+  h+='<tr data-id="'+s+label+'" data-s="'+s+'" data-part="'+label+'"><td>'+(s===17?'':s+' · ')+names[s-1]+'</td><td class="tag">'+label+'</td>';
+  for(const d of sets){
+   const r=d.rows.find(x=>x[0]===s&&x[1]===label);
+   h+='<td>'+list(r[4][0])+'</td><td>'+list(r[4][1])+'</td>';
+  }
+  h+='</tr>';
+ }
+ $('all').innerHTML=h+'</table>';
+ $('all').onclick=e=>{const tr=e.target.closest('tr[data-id]');if(tr){options(+tr.dataset.s,tr.dataset.part);$('detail').scrollIntoView()}};
+ let m=header();
+ for(let i=0;i<64;i++){
+  if(!(i%16))m+='<tr><th>'+hex(i,2)+'</th>';
+  m+=cell(sets[0].rgb[i],i,hex(i,2)+' · '+sets[0].rgb[i]);
+  if(i%16===15)m+='</tr>';
+ }
+ $('master').innerHTML='<div class="board">'+m+'</table></div><div class="board"><h3>Linhas diferentes entre as ROMs</h3>UPPER · 7, A, B, C<br>LOWER · 0, 3, 6, 8, 9, A, B<p>As alterações estão na seleção dos índices. As linhas mantêm os mesmos endereços ao longo do jogo.</p></div>';
+ $('files').innerHTML=sets.map(d=>'<p><b>'+d.game+'</b> · '+['UPPER','LOWER'].map(k=>'<a href="'+d.game+'-'+k+'-Palette.gif">'+k+' GIF</a> · <a href="'+d.game+'-'+k+'.lut">'+k+' LUT</a>').join(' · ')+' · <a href="'+d.game+'-BG.rgb">64 RGB</a></p>').join('');
+}
+$('section').onchange=draw;$('game').onchange=changeGame;$('used').onchange=draw;
+$('switch').onclick=()=>{$('game').selectedIndex=1-$('game').selectedIndex;changeGame()};
+function inspect(e){if(e.target.tagName==='TD'&&e.target.title)$('inspect').textContent=e.target.title}
+for(const event of ['mouseover','focusin','click'])$('maps').addEventListener(event,inspect);
+tables();options();
+</script></html>
