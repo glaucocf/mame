@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DAIHIRYU · Colisões e dano</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 "Segoe UI",sans-serif;color:#dfedf3;background:#0d1922}main{width:min(1200px,94%);margin:32px auto}h1,h2,h3{line-height:1.18;letter-spacing:-.025em;margin:8px 0 14px}h1{font-size:clamp(30px,4vw,46px)}h2{margin-top:28px}h3{font-size:18px}p{max-width:90ch;margin:10px 0}a,.cyan{color:#63e3e0}.gold{color:#ffcb64}.muted,small{color:#a8bfcd}small{font-size:13px}strong{color:#fff}nav,.info{display:flex;gap:12px 20px;flex-wrap:wrap;margin:17px 0}nav{align-items:end;padding:14px;background:#1a3141;border-radius:9px}label{font-weight:600;font-size:14px}select,input{display:block;background:#f8f8f5;color:#0d1a21;font:inherit;border:0;border-radius:4px;padding:7px 9px}input{width:100px}.tag{font:600 12px "Segoe UI";background:#283e4c;letter-spacing:.03em;color:#dae6ec;border-radius:3px;padding:4px 7px}.boss{color:#65ecd9;background:#123d3d}.info{font-size:14px}.block{overflow:auto;border:1px solid #304a5a;border-radius:8px}table{border-collapse:collapse;width:100%;white-space:nowrap;font-variant-numeric:tabular-nums}td,th{padding:8px 11px;text-align:left;font-size:14px;border-bottom:1px solid #2c404d}th{color:white;background:#1c3343}tr:nth-child(even){background:#142532}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,255px),1fr));gap:13px}article{border:1px solid #30505e;background:#142731;border-radius:8px;padding:12px;max-width:435px}article p{margin:6px 0;font-size:14px}article h3{margin:10px 0}svg{display:block;width:100%;image-rendering:pixelated}article b{color:#fff}summary{color:#63e3e0;cursor:pointer}details{margin:18px 0}.loss{color:#ffb393}.life{color:#87e6b6}.metric{font-weight:600;border-top:1px solid #426174;padding-top:6px;margin-top:9px}li{margin-bottom:6px}#example{padding-left:13px;border-left:3px solid #ffcb64}
+</style>
+<main>
+<small>1943 E KAI &nbsp; / &nbsp; ARCADE &nbsp; / &nbsp; FASES 6 E 11</small>
+<h1>DAIHIRYU · Colisões e dano</h1>
+<p>Os aviões grandes formam o alvo da missão. Os outros também podem ferir o jogador. Cada cartão mostra um avião medido no encontro selecionado.</p>
+<nav>
+<label>Combate<select id="stage"><option value="6">I · Fase 6</option><option value="11">II · Fase 11</option></select></label>
+<label>Tipo<select id="kind"><option value="">Todos</option><option value="Grande">Grandes</option><option value="Médio">Médios</option><option value="Pequeno">Pequenos</option></select></label>
+<label>Limite para<select id="action"><option value="body">Avião sem escolta</option><option value="both">Avião e tiro normal</option><option value="00">00 · Normal</option><option value="01">01 · Auto</option><option value="02">02 · Shot Gun</option><option value="03">03 · Shot Gun +</option><option value="04">04 · Three Way</option><option value="08">08 · Shell</option><option value="10">10 · Laser</option><option value="30">30 · Laser +</option><option value="50">50 · Laser supremo</option></select></label>
+<label>Energia antes<select id="energy"><option value="full">Máxima da fase</option><option value="64">64</option><option value="custom">Personalizada</option></select></label>
+<label id="custom" hidden>Energia<input id="initial" type="number" value="64" min="1" max="104"></label>
+<label>HP do alvo<select id="hp"><option value="full">Intacto</option><option value="1">1 restante</option><option value="half">Metade</option></select></label>
+</nav>
+<div class="info"><span class="cyan">Azul · contato com o jogador</span><span class="gold">Amarelo · impacto do tiro</span><span>Contínuo · alvo</span><span>Tracejado · limite para o centro atacante</span></div>
+<p id="example"></p><div id="panels"></div>
+<p class="muted">Os limites ±X e ±Y são inclusivos, em pixels. As imagens mostram uma referência de posição em voo. A caixa dos grandes para tiros está 8 pixels à direita e 8 acima da caixa de contato, usando o centro das células do arcade. Os testes numéricos usam as coordenadas da RAM no instante da verificação.</p>
+<h2>As quatro ondas observadas</h2>
+<div class="block"><table><thead><tr><th>Jogo</th><th>Chefe</th><th>Grandes criados</th><th>Pequenos criados</th><th>Energia máxima</th><th>Dano dos grandes intactos</th></tr></thead><tbody id="waves"></tbody></table></div>
+<p class="muted">Partidas de 1P em D8, com a invencibilidade usada só para chegar às amostras. As quantidades desta passagem podem mudar conforme a partida. A contagem exclui aeronaves que já estavam presentes na entrada.</p>
+<h2>O que acontece no impacto</h2>
+<ul>
+<li><strong>Choque.</strong> O inimigo perde o HP restante. Grandes tiram quatro vezes o HP restante e contam para o percentual. Médios e pequenos observados tiram oito vezes o HP restante e ficam fora dessa contagem.</li>
+<li><strong>Energia igual ao dano.</strong> A energia chega a zero. O estado de destruição só é acionado por essa rotina quando o dano supera a energia. Outro impacto, inclusive no mesmo quadro, pode causar a destruição.</li>
+<li><strong>Tiro simultâneo.</strong> O tiro válido precede o choque corporal com aquele alvo. A proteção vale apenas para a mesma passagem e o mesmo inimigo. Quando os dois jogadores se chocam com um alvo juntos, o código testa 1P primeiro.</li>
+<li><strong>Escolta.</strong> Com os auxiliares ativos, a energia é poupada e o inimigo cai. Os grandes seguem a sequência 01 → 03 → 08 nas duas engines. Médios e pequenos no Kai passam de 01 diretamente para 08.</li>
+<li><strong>Força residual.</strong> Uma força igual ao HP consome o tiro. Se a força supera o HP, o tiro preserva a diferença e pode acertar outro alvo.</li>
+</ul>
+<details><summary>Todas as variantes e endereços de referência</summary><div class="block"><table><thead><tr><th>Jogo</th><th>Fase</th><th>Modelo</th><th>Endereço</th><th>Tipo</th><th>HP</th><th>Raios X/Y</th><th>Dano</th><th>Percentual</th></tr></thead><tbody id="models"></tbody></table></div></details>
+<p id="methods"></p>
+<p><a href="LEIA.md">Método e assembly</a> · <a href="resumo.csv">Resumo</a> · <a href="ensaios.csv">Ensaios</a> · <a href="ondas.csv">Ondas</a> · <a href="armas.csv">Munições</a> · <a href="outros_impactos.csv">Outras escritas no mesmo quadro</a></p>
+</main>
+<script>
+const data=@CARDS@,waves=@WAVES@,arms=@ARMS@;
+const $=id=>document.getElementById(id),val=id=>$(id).value;
+function card(d){
+ const major=d.tipo==='Grande',act=val('action'),body=act==='body'||act==='both';
+ const shots=act==='body'?[]:arms.filter(a=>a.jogo===d.jogo&&a.arma.slice(0,2)===(act==='both'?'00':act));
+ let hp=val('hp')==='full'?d.hp:val('hp')==='half'?Math.ceil(d.hp/2):1;
+ const en=val('energy')==='full'?d.capacidade:val('energy')==='64'?64:Math.max(1,Math.min(104,Math.floor(+val('initial')||1)));
+ const damage=hp*(major?4:8);
+ let shape='',text='';
+ function layer(rx,ry,color,shot,first){
+  const x=d.cx+(major&&shot?8:0),y=d.cy-(major&&shot?8:0);
+  function box(w,h,dash){return '<rect x="'+(x-w-.5)+'" y="'+(y-h-.5)+'" width="'+(2*w+1)+'" height="'+(2*h+1)+'" stroke="'+color+'" stroke-width="1" '+(dash?'fill="none" stroke-dasharray="3 2"':'fill="'+color+'" fill-opacity="0.14"')+'/>'}
+  if(first)shape+=box(d.rx,d.ry,false)+'<circle cx="'+x+'" cy="'+y+'" r="1.6" fill="'+color+'"/>';
+  shape+=box(rx+d.rx,ry+d.ry,true);
+  text+='<p style="color:'+color+'">'+(shot?'Tiro':'Avião')+' · ±'+(d.rx+rx)+' / ±'+(d.ry+ry)+'</p>';
+ }
+ if(body)layer(7,5,'#63e3e0',false,true);
+ shots.forEach((a,i)=>layer(+a.rx,+a.ry,'#ffcb64',true,i===0));
+ if(!body&&!shots.length)text='<p>Arma sem registro nesta engine.</p>';
+ const status=en<damage?'destruição':en===damage?'0 · ainda em controle':(en-damage)+' de energia';
+ return '<article><span class="tag '+(major?'boss':'')+'">'+(major?'Conta para o chefe':d.nascidos_na_onda?'Formação pequena':'Já estava em cena')+'</span><h3>'+d.tipo+' · '+d.modelo+' · '+d.hp+' HP</h3><svg viewBox="0 0 224 256" role="img" aria-label="Área de colisão de '+d.modelo+'"><image href="data:image/png;base64,'+d.png+'" width="224" height="256"/>'+shape+'</svg><p>Raio do alvo · ±'+d.rx+' / ±'+d.ry+'</p>'+text+'<p class="metric">Choque · '+hp+' HP × '+(major?4:8)+' = '+damage+' de dano</p><b class="'+(damage>=en?'loss':'life')+'">'+en+' → '+status+'</b></article>';
+}
+function draw(){
+ const stage=+val('stage');
+ $('custom').hidden=val('energy')!=='custom';
+ $('example').textContent=stage===6?'Com 72 de energia, o choque com o maior HP derruba o jogador nos dois jogos.':'Com 88 de energia, o choque com o maior HP deixa 8 no 1943. No Kai, os 96 pontos de dano derrubam o jogador.';
+ $('panels').innerHTML=['1943','Kai'].map(game=>{
+  const entries=data.filter(d=>d.jogo===game&&d.fase===stage&&(!val('kind')||val('kind')===d.tipo));
+  entries.sort((a,b)=>b.hp-a.hp||b.nascidos_na_onda-a.nascidos_na_onda);
+  return '<h2>'+(game==='Kai'?'1943 Kai':game)+'</h2>'+(entries.length?'<div class="cards">'+entries.map(card).join('')+'</div>':'<p>Sem amostra deste tipo nessa onda.</p>');
+ }).join('');
+}
+const tr=arr=>'<tr>'+arr.map(v=>'<td>'+v+'</td>').join('')+'</tr>';
+$('waves').innerHTML=waves.map(w=>tr([w.jogo,w.chefe,w.grandes,w.pequenos,w.fase===6?72:88,w.jogo==='1943'?'32 ou 80':'48 ou 96'])).join('');
+$('models').innerHTML=data.map(d=>tr([d.jogo,d.fase,d.modelo,d.template,d.tipo,d.hp,d.rx+' / '+d.ry,d.dano,d.entra_no_percentual?'Sim':'Não'])).join('');
+$('methods').textContent='Foram consolidados '+(data.length*22)+' casos em '+data.length+' amostras. O tiro normal e o choque foram ensaiados diretamente. As áreas das demais armas e os valores personalizados são calculados com as fórmulas verificadas. O catálogo inclui opções de arma habilitadas por teste.';
+for(const name of ['stage','kind','action','energy','initial','hp'])$(name).oninput=draw;
+draw();
+</script></html>

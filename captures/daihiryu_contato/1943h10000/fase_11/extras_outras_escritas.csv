@@ -1,0 +1,4 @@
+id,caso,tick,alvo,ix,iy,pc,addr,antes,depois
+847F,capacidade,2,F620,F680,F200,57A6,F206,80,72
+847F,2p,4,F620,F680,F280,57A6,F286,56,48
+847F,dupla,6,F620,F680,F200,57A6,F206,56,48

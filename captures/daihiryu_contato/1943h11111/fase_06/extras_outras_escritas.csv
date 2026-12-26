@@ -1,0 +1,4 @@
+id,caso,tick,alvo,ix,iy,pc,addr,antes,depois
+99B6,capacidade,227,FDC0,FDE0,F200,58A7,F206,64,56
+99B6,2p,229,FDC0,FDE0,F280,58A7,F286,56,48
+99B6,dupla,231,FDC0,FDE0,F200,58A7,F206,56,48
