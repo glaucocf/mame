@@ -1,5 +1,12 @@
 # Ayako: partes visuais, tiros e dano compartilhado
 
+Complemento com o [painel de áreas de colisão](../captures/ayako_contato/index.html)
+e a [análise do choque entre o jogador e a AYAKO](../captures/ayako_contato/LEIA.md).
+O contato aceito consome o restante de um ciclo. A partir de 32 HP nesse ciclo
+o avião vulnerável sem escolta é destruído diretamente. Abaixo de 32 HP, perde
+oito vezes o HP restante e só entra em destruição nesse teste se o dano superar
+a energia. A escolta ativa absorve o impacto, com comportamento distinto por engine.
+
 Pesquisa de 17/11/2026 nas engines inglesas 1943h10111 (clássica, arte Kai) e 1943h11000 (Kai, arte clássica). Foram observadas Ayako I, II e III nas fases3,9,14.
 
 ## Conclusão

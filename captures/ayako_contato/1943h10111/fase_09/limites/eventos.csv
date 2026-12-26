@@ -1,0 +1,15 @@
+tick,caixa,caso,cx,cy,dx,dy,rx,ry,hp_inicial,hp_final,energia_final,pc,ix,iy,E131,estado_tiro
+2,asas,tiro_fora_x,110,132,89,0,8,8,64,64,21,-,FE20,-,2,2
+4,fuselagem,tiro_fora_x,109,117,25,0,8,8,64,64,21,-,FE20,-,0,2
+6,asas,tiro_fora_y,108,133,0,25,8,8,64,64,21,-,FE20,-,2,2
+8,fuselagem,tiro_fora_y,107,117,0,73,8,8,64,64,21,-,FE20,-,0,2
+10,asas,tiro_limite,106,134,88,24,8,8,64,63,21,56E4,FE20,F380,2,4
+12,fuselagem,tiro_limite,106,118,24,72,8,8,63,62,21,56E4,FE20,F380,0,4
+14,asas,contato_fora_x,105,135,88,0,7,5,1,1,64,-,FE20,-,2,0
+16,fuselagem,contato_fora_x,104,119,24,0,7,5,1,1,64,-,FE20,-,0,0
+18,asas,contato_fora_y,103,136,0,22,7,5,1,1,64,-,FE20,-,2,0
+20,fuselagem,contato_fora_y,102,120,0,70,7,5,1,1,64,-,FE20,-,0,0
+22,asas,simultaneo,102,137,0,0,8,8,1,0,64,56D1,FE20,F380,2,4
+24,asas,contato_limite,101,138,87,21,7,5,1,0,56,57C2,FE20,F200,0,0
+26,fuselagem,simultaneo,100,122,0,0,8,8,64,63,64,56E4,FE20,F380,2,4
+30,fuselagem,contato_limite,99,124,23,69,7,5,1,0,56,57C2,FE20,F200,2,0

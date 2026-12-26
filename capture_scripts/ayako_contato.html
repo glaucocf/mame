@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AYAKO · Colisões no arcade</title>
+<style>
+*{box-sizing:border-box}body{font:16px/1.48 "Segoe UI",sans-serif;color:#dbe6ec;background:#101921;margin:0}main{width:min(1120px,94%);margin:auto;padding:26px 0 45px}h1,h2,h3{line-height:1.18;letter-spacing:-.02em;color:#fff}h1{font-size:clamp(28px,5vw,42px);margin:6px 0}h2{font-size:25px;margin:30px 0 14px}h3{margin:0 0 8px}p{max-width:94ch;margin:9px 0 14px}a,.mint{color:#54f1ce}small,.note{color:#a8c0ce;font-size:14px}.gold{color:#ffcd62}.bar{display:flex;gap:10px 22px;align-items:center;flex-wrap:wrap;background:#192b38;border:1px solid #34505e;padding:14px;border-radius:8px;margin:18px 0}select{background:#f0f8fb;color:#0f212a;font:inherit;border:none;padding:6px 8px;border-radius:4px;max-width:100%}label{font-size:15px;font-weight:600}#cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:16px}article{padding:13px 14px;border:1px solid #354753;border-radius:8px;background:#192631}article p{font-size:14px;margin-bottom:0}svg{width:100%;display:block;image-rendering:pixelated}article b{font-size:14px;color:#a8c0ce}article small{display:block;margin-top:8px}table{border-collapse:collapse;width:100%;font-size:15px}th,td{border-bottom:1px solid #344d5c;padding:9px;text-align:left}th{background:#253c49;color:white}.scroll{overflow:auto}code{color:#abe9de}#legend{font-size:14px}details{margin:18px 0}summary{cursor:pointer;color:#54f1ce}li{margin-bottom:6px}@media(max-width:750px){#cards{grid-template-columns:repeat(2,1fr)}article{padding:8px}}@media(max-width:540px){#cards{grid-template-columns:1fr}}
+</style><main>
+<small>1943 E KAI &nbsp; / &nbsp; ARCADE &nbsp; / &nbsp; FASES 3, 9 E 14</small>
+<h1>AYAKO · Onde o impacto conta</h1>
+<p>As seis usam duas regiões alternadas. A cada verificação vale apenas a região ativa. O choque com o jogador e o impacto de um tiro usam o mesmo controlador.</p>
+<div class="bar"><label>Medir <select id="target"><option value="body">Avião do jogador</option><option value="base">Só a AYAKO</option><option value="00">00 · Normal</option><option value="01">01 · Auto</option><option value="02">02 · Shot Gun</option><option value="03">03 · Shot Gun +</option><option value="04">04 · Three Way</option><option value="08">08 · Shell</option><option value="10">10 · Laser</option><option value="30">30 · Laser +</option><option value="50">50 · Laser supremo</option></select></label>
+<label>Região <select id="area"><option value="both">As duas para comparar</option><option value="active">Só a caixa do registro</option><option value="asas">Asas</option><option value="fuselagem">Fuselagem</option></select></label></div>
+<div id="legend"><b class="mint">Verde · asas</b> &nbsp; <b class="gold">Amarelo · fuselagem</b> &nbsp; Linha contínua delimita a AYAKO. O tracejado mostra até onde o centro do avião ou do tiro pode chegar e ainda colidir.</div>
+<div id="cards"></div>
+<p class="note">Os dois retângulos juntos servem para comparar posições. A caixa inativa está projetada sobre o mesmo instante, sem avançar o movimento do chefe. Os valores ±X e ±Y são limites inclusivos em pixels, relativos ao centro de cada região. O desenho adota o centro lógico +8 da célula de 16 pixels e o recorte vertical do arcade.</p>
+<p class="note">As imagens vêm dos checkpoints com arte cruzada. O nome de cada cartão identifica a engine. As rotinas de CPU coincidem com as ROMs inglesas de arte correspondente. As colunas e linhas dos sprites podem variar visualmente entre conjuntos.</p>
+<h2>Dano ao jogador e à AYAKO</h2>
+<p>Sem proteção nem escolta, a rotina usa o HP restante do ciclo atual antes de zerá-lo. Com 32 ou mais, ela grava energia zero e estado de destruição. Abaixo disso, subtrai oito vezes o HP. Só entra em destruição no mesmo teste se o dano ultrapassar a energia disponível.</p>
+<div class="scroll"><table><tr><th>HP do ciclo</th><th>Energia antes</th><th>Energia após</th><th>Estado imediato</th></tr>
+<tr><td>1</td><td>64</td><td>56</td><td>02 · em controle</td></tr>
+<tr><td>8</td><td>64</td><td>0</td><td>02 · ainda em controle</td></tr>
+<tr><td>9</td><td>64</td><td>0</td><td>04 · destruição</td></tr>
+<tr><td>32</td><td>64</td><td>0</td><td>04 · destruição direta</td></tr>
+<tr><td>64 ou 72</td><td>16 a 27 nos estados salvos</td><td>0</td><td>04 · destruição direta</td></tr></table></div>
+<p>Em todos os choques aceitos, inclusive com escolta, a AYAKO perdeu o restante do ciclo. O jogo descontou um ciclo na atualização seguinte. Nos ensaios com um único ciclo restante, o contador chegou a zero e não houve recarga.</p>
+<p>No caso de 8 HP e energia 64, houve outro impacto depois. No clássico a própria AYAKO voltou a atingir o avião no registro 50. No Kai foi o objeto F080 no registro 48. A energia em zero após o primeiro choque e a destruição posterior são eventos separados.</p>
+<h2>Ordem das verificações</h2>
+<ul><li>O controle de colisão usa E131 par. A caixa muda quando o contador +11 do chefe é ímpar, antes do teste. Em posição estável, o centro da fuselagem fica 16 pixels abaixo do centro das asas.</li>
+<li>Os tiros válidos são avaliados primeiro. Em 12 testes de sobreposição simultânea, o tiro foi consumido ou processado e o contato não tirou energia nessa passagem.</li>
+<li>Na ausência de tiro aceito, a rotina tenta contato com 1P e depois 2P. O primeiro contato válido encerra a procura. Quando o campo +07 do jogador está zerado, o choque com o controlador é ignorado.</li>
+<li>Com escolta ativa, o jogador conserva energia. Em 1943 o estado +04 passa de 01 para 03 e depois para 08. No Kai passa de 01 diretamente para 08. Esses estados foram ensaiados separadamente.</li></ul>
+<details><summary>Raios de todas as munições registradas</summary><div class="scroll"><table id="arms"><tr><th>Engine</th><th>Arma</th><th>Raio X / Y</th><th>Asas ±X / Y</th><th>Fuselagem ±X / Y</th></tr></table></div><p class="note">Os registros incluem armas forçadas para análise. A disponibilidade em jogo depende da engine. Na Shot Gun, os raios variam por célula.</p></details>
+<h2>Dados e reprodução</h2>
+<p>Foram realizados 24 ensaios de choque e 84 verificações de limite e prioridade no MAME. Os limites do tiro normal e do avião sem escolta foram medidos nas seis AYAKOes. Os demais limites combinam a regra em assembly com raios lidos nos registros de munição.</p>
+<p><a href="choques.csv">Choques</a> · <a href="limites.csv">Limites e prioridade</a> · <a href="armas.csv">Armas</a> · <a href="geometria.csv">Geometria</a> · <a href="LEIA.md">Endereços e método</a></p>
+</main>
+<script>
+const data=@PICTURES@,weapons=@WEAPONS@;
+const $=id=>document.getElementById(id);
+function render(){
+ const target=$('target').value,area=$('area').value;
+ $('cards').innerHTML=data.map(v=>{
+  let overlay='',description='';
+  const radii=target==='body'?[[7,5]]:target==='base'?[[0,0]]:weapons.filter(w=>w.jogo===v.jogo&&w.arma.startsWith(target)).map(w=>[w.rx,w.ry]);
+  const hp=v.jogo==='1943'?64:72,cycles=({3:3,9:4,14:5})[v.fase];
+  for(const [name,x,y,w,h,color] of [['asas',v.x_asa,v.y_asa,80,16,'#54f1ce'],['fuselagem',v.x_fus,v.y_fus,16,64,'#ffcd62']]){
+   if(area==='active'&&v.ativa!==name||!['both','active',name].includes(area))continue;
+   const box=(rx,ry,dash)=>'<rect x="'+(x-rx-.5)+'" y="'+(y-ry-.5)+'" width="'+(2*rx+1)+'" height="'+(2*ry+1)+'" stroke="'+color+'" stroke-width="1" '+(dash?'fill="none" stroke-dasharray="3 2"':'fill="'+color+'" fill-opacity="0.14"')+'/>';
+   overlay+=box(w,h,false)+'<circle cx="'+x+'" cy="'+y+'" r="1.8" fill="'+color+'"/>';
+   for(const [rx,ry] of radii)if(rx||ry)overlay+=box(w+rx,h+ry,true);
+   description+='<div style="color:'+color+'">'+name+' · '+(radii.length?radii.map(([rx,ry])=>'±'+(w+rx)+' / ±'+(h+ry)).join(' ou '):'sem registro da arma')+'</div>';
+  }
+  return '<article><h3>'+v.jogo+' · AYAKO '+v.ayako+'</h3><b>'+cycles+' ciclos de '+hp+' HP</b><svg viewBox="0 0 224 256" role="img" aria-label="AYAKO '+v.ayako+' e limites de colisão"><image href="data:image/png;base64,'+v.png+'" width="224" height="256"/>'+overlay+'</svg><small>Caixa registrada · '+v.ativa+'</small>'+description+'</article>';
+ }).join('');
+}
+$('arms').innerHTML+=weapons.map(w=>'<tr><td>'+w.jogo+'</td><td>'+w.arma.replaceAll('_',' ')+'</td><td>'+w.rx+' / '+w.ry+'</td><td>'+w.asas_x+' / '+w.asas_y+'</td><td>'+w.fuselagem_x+' / '+w.fuselagem_y+'</td></tr>').join('');
+$('area').onchange=$('target').onchange=render;render();
+</script></html>

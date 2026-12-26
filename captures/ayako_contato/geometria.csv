@@ -1,0 +1,7 @@
+﻿jogo,rom,fase,ayako,x_asa,y_asa,x_fus,y_fus,ativa,impactos_asas,impactos_fuselagem
+1943,1943h10111,3,I,112,55,112,71,asas,38,23
+1943,1943h10111,9,II,103,115,103,131,fuselagem,46,14
+1943,1943h10111,14,III,112,55,112,71,fuselagem,38,17
+Kai,1943h11000,3,I,112,55,112,71,asas,26,17
+Kai,1943h11000,9,II,112,55,112,71,asas,44,8
+Kai,1943h11000,14,III,126,104,126,120,fuselagem,38,17
