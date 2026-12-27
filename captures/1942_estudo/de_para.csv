@@ -1,0 +1,11 @@
+Origem_1942;Comportamento;Correspondência_proposta_1943;Paletas_1943;Cuidado
+Leve A;Entrada por trajetórias e mudanças de direção, também em grupos;Caça pequeno M005 e rotas de aproximação;6/7;Preservar trajeto e gatilho da onda
+Leve A em esquadrilha;Cinco ou dez membros com recompensa condicional;Formação premiada M006;4/5;Contar abates da mesma formação e separar o prêmio do último abate
+Leve B;Entra pelos lados e faz curvas, com percurso vertical mediano de 59 px;Variante de caça rápido com rota própria;6/7;Conferir a pose em icones.csv
+Leve C;Ataque lateral com percurso horizontal mediano de 141 px e vertical de 91 px;Caça de ataque rápido com movimentos especiais;6/7;Não há ID idêntico comprovado
+Médio;Duas peças, passagem vertical normalmente de baixo para cima, 4 a 8 impactos;Atacante intermediário entre o caça e o grande;12/13 ou 10/11 sob nuvens;Manter o limiar próprio de 1942
+Grande;Os 58 vieram de baixo, varreram a tela lateralmente e atiraram. Prêmio progressivo;Família grande de DAIHIRYU, 1943 M069/M072 ou M073/M070, Kai M050/M049 ou M072/M073;12/13 acima ou 10/11 abaixo das nuvens;Paletas 4/5 como opção visual de premiado. Não implicam POW automático
+Ayako;Duas regiões e resistência comum. Vem de cima em 7, 15 e 23 e de baixo em 31;Controlador de AYAKO I a III, com nova quarta variante;Arte específica;1942 usa sprites compostos. Separar os limiares de 1942 dos ciclos de dano de 1943
+Avião especial;Surge após contador de abates, atingido vira Yashichi;Objeto secreto revelado a tiros;4/5 para sinalização opcional;Não substituir pelo gatinho que concede laser
+Escoltas;Uma aeronave de cada lado do piloto;Reforços laterais;Par do piloto;Separar os estados esquerdo e direito
+Projéteis;Ocupam registros próprios e respeitam a cota;Projétil de inimigo;9;Manter limites e vetores por fase
