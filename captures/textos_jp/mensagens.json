@@ -1,0 +1,186 @@
+{
+  "textos_brancos": [
+    {
+      "momento": "Apresentação",
+      "arcade": [
+        "攻撃目標"
+      ],
+      "pce": [
+        "攻撃目標"
+      ],
+      "pt": "Alvo do ataque"
+    },
+    {
+      "momento": "Votos",
+      "arcade": [
+        "健闘ヲ祈ル"
+      ],
+      "pce": [
+        "健闘ヲ祈ル！"
+      ],
+      "pt": "Boa sorte no combate!"
+    },
+    {
+      "momento": "Avistamento",
+      "arcade": [
+        "ワレ敵艦隊",
+        "発見セリ"
+      ],
+      "pce": [
+        "ワレ敵艦隊発見セリ"
+      ],
+      "pt": "Avistei a frota inimiga."
+    },
+    {
+      "momento": "Mergulho",
+      "arcade": [
+        "コレヨリ",
+        "攻撃ニウツル"
+      ],
+      "pce": [
+        "コレヨリ攻撃ニウツル"
+      ],
+      "pt": "Vou iniciar o ataque."
+    },
+    {
+      "momento": "Vitória",
+      "arcade": [
+        "作戦成功"
+      ],
+      "pce": [
+        "作戦成功"
+      ],
+      "pt": "Missão cumprida."
+    },
+    {
+      "momento": "Navio",
+      "arcade": [
+        "撃沈"
+      ],
+      "pce": [
+        "撃沈"
+      ],
+      "pt": "Afundado."
+    },
+    {
+      "momento": "Avião",
+      "arcade": [
+        "撃墜"
+      ],
+      "pce": [
+        "撃破"
+      ],
+      "pt": "Abatido no arcade. Destruído no PCE."
+    },
+    {
+      "momento": "Fortaleza e trem",
+      "arcade": [],
+      "pce": [
+        "撃破"
+      ],
+      "pt": "Destruído."
+    },
+    {
+      "momento": "Taxa",
+      "arcade": [
+        "破壊率"
+      ],
+      "pce": [
+        "破壊率"
+      ],
+      "pt": "Percentual de destruição."
+    },
+    {
+      "momento": "Derrota",
+      "arcade": [
+        "残念　作戦失敗！"
+      ],
+      "pce": [
+        "作戦失敗"
+      ],
+      "pt": "Que pena! Missão fracassada. No PCE, Missão fracassada."
+    },
+    {
+      "momento": "Nova tentativa",
+      "arcade": [
+        "再度攻撃セヨ！"
+      ],
+      "pce": [
+        "再度攻撃セヨ！"
+      ],
+      "pt": "Ataque novamente!"
+    }
+  ],
+  "arcade": [
+    "利根",
+    "加賀",
+    "亜也虎",
+    "扶桑",
+    "赤城",
+    "大飛龍",
+    "伊勢",
+    "飛龍",
+    "亜也虎",
+    "陸奥",
+    "大飛龍",
+    "山城",
+    "蒼龍",
+    "亜也虎",
+    "長門",
+    "大和"
+  ],
+  "alternativos_historicos": [
+    "リカク",
+    "カク",
+    "アヤコ",
+    "カクシ",
+    "キョシュウ",
+    "ガンリョウ",
+    "チョウコウ",
+    "ロシュク",
+    "アヤコII",
+    "カユウ",
+    "ブンシュウ",
+    "チョウジン",
+    "リジュ",
+    "アヤコIII",
+    "リョフ",
+    "トウタク"
+  ],
+  "pce_abertura": [
+    "キョシュウ",
+    "アヤコ",
+    "ガンリョウ",
+    "チョウコウ",
+    "アヤコⅢ",
+    "リョフ",
+    "トウタク",
+    "水上要塞",
+    "アヤコ改",
+    "戦闘列車",
+    "トウタク改"
+  ],
+  "pce_resultado": [
+    "キョシュウ",
+    "アヤコ",
+    "ガンリョウ",
+    "チョウコウ",
+    "アヤコⅢ",
+    "リョフ",
+    "トウタク",
+    "水上要塞",
+    "アヤコ改",
+    "戦闘列車",
+    "地上砲台",
+    "トウタク改"
+  ],
+  "pce_equivalencia_arcade": [
+    5,
+    3,
+    6,
+    7,
+    14,
+    15,
+    16
+  ]
+}

@@ -1,0 +1,53 @@
+﻿plataforma,índice,tela,texto,condição,quadro,PNG,fonte
+PCE,0,titulo,1943改,Abertura do HuCard,1800,png/pce/00_titulo_1800.png,captures\textos_jp\laboratorio\boot_1800.png
+PCE,1,alvo,攻撃目標 / キョシュウ / 健闘ヲ祈ル！,Estado de abertura da fase,700,png/pce/01_alvo_700.png,captures\textos_jp\laboratorio\alvo_01.png
+PCE,2,alvo,攻撃目標 / アヤコ / 健闘ヲ祈ル！,Estado de abertura da fase,700,png/pce/02_alvo_700.png,captures\textos_jp\laboratorio\alvo_02.png
+PCE,3,alvo,攻撃目標 / ガンリョウ / 健闘ヲ祈ル！,Estado de abertura da fase,700,png/pce/03_alvo_700.png,captures\textos_jp\laboratorio\alvo_03.png
+PCE,4,alvo,攻撃目標 / チョウコウ / 健闘ヲ祈ル！,Estado de abertura da fase,700,png/pce/04_alvo_700.png,captures\textos_jp\laboratorio\alvo_04.png
+PCE,5,alvo,攻撃目標 / アヤコⅢ / 健闘ヲ祈ル！,Estado de abertura da fase,700,png/pce/05_alvo_700.png,captures\textos_jp\laboratorio\alvo_05.png
+PCE,6,alvo,攻撃目標 / リョフ / 健闘ヲ祈ル！,Estado de abertura da fase,700,png/pce/06_alvo_700.png,captures\textos_jp\laboratorio\alvo_06.png
+PCE,7,alvo,攻撃目標 / トウタク / 健闘ヲ祈ル！,Estado de abertura da fase,700,png/pce/07_alvo_700.png,captures\textos_jp\laboratorio\alvo_07.png
+PCE,8,alvo,攻撃目標 / 水上要塞 / 健闘ヲ祈ル！,Estado de abertura da fase,700,png/pce/08_alvo_700.png,captures\textos_jp\laboratorio\alvo_08.png
+PCE,9,alvo,攻撃目標 / アヤコ改 / 健闘ヲ祈ル！,Estado de abertura da fase,700,png/pce/09_alvo_700.png,captures\textos_jp\laboratorio\alvo_09.png
+PCE,10,alvo,攻撃目標 / 戦闘列車 / 健闘ヲ祈ル！,Estado de abertura da fase,700,png/pce/10_alvo_700.png,captures\textos_jp\laboratorio\alvo_10.png
+PCE,11,alvo,攻撃目標 / トウタク改 / 健闘ヲ祈ル！,Estado de abertura da fase,700,png/pce/11_alvo_700.png,captures\textos_jp\laboratorio\alvo_11.png
+PCE,1,sucesso,作戦成功 / キョシュウ / 撃沈 / 破壊率 100%,Teste da tabela · índice e taxa controlados,11910,png/pce/01_sucesso_11910.png,captures\textos_jp\laboratorio\selecao_01.png
+PCE,2,sucesso,作戦成功 / アヤコ / 撃破 / 破壊率 100%,Teste da tabela · índice e taxa controlados,11910,png/pce/02_sucesso_11910.png,captures\textos_jp\laboratorio\selecao_02.png
+PCE,3,sucesso,作戦成功 / ガンリョウ / 撃破 / 破壊率 100%,Teste da tabela · índice e taxa controlados,11910,png/pce/03_sucesso_11910.png,captures\textos_jp\laboratorio\selecao_03.png
+PCE,4,sucesso,作戦成功 / チョウコウ / 撃沈 / 破壊率 100%,Teste da tabela · índice e taxa controlados,11910,png/pce/04_sucesso_11910.png,captures\textos_jp\laboratorio\selecao_04.png
+PCE,5,sucesso,作戦成功 / アヤコⅢ / 撃破 / 破壊率 100%,Teste da tabela · índice e taxa controlados,11910,png/pce/05_sucesso_11910.png,captures\textos_jp\laboratorio\selecao_05.png
+PCE,6,sucesso,作戦成功 / リョフ / 撃沈 / 破壊率 100%,Teste da tabela · índice e taxa controlados,11910,png/pce/06_sucesso_11910.png,captures\textos_jp\laboratorio\selecao_06.png
+PCE,7,sucesso,作戦成功 / トウタク / 撃沈 / 破壊率 100%,Teste da tabela · índice e taxa controlados,11910,png/pce/07_sucesso_11910.png,captures\textos_jp\laboratorio\selecao_07.png
+PCE,8,sucesso,作戦成功 / 水上要塞 / 撃破 / 破壊率 100%,Teste da tabela · índice e taxa controlados,11910,png/pce/08_sucesso_11910.png,captures\textos_jp\laboratorio\selecao_08.png
+PCE,9,sucesso,作戦成功 / アヤコ改 / 撃破 / 破壊率 100%,Teste da tabela · índice e taxa controlados,11910,png/pce/09_sucesso_11910.png,captures\textos_jp\laboratorio\selecao_09.png
+PCE,10,sucesso,作戦成功 / 戦闘列車 / 撃破 / 破壊率 100%,Teste da tabela · índice e taxa controlados,11910,png/pce/10_sucesso_11910.png,captures\textos_jp\laboratorio\selecao_10.png
+PCE,11,sucesso,作戦成功 / 地上砲台 / 撃破 / 破壊率 100%,Teste da tabela · índice e taxa controlados,11910,png/pce/11_sucesso_11910.png,captures\textos_jp\laboratorio\selecao_11.png
+PCE,12,sucesso,作戦成功 / トウタク改 / 撃沈 / 破壊率 100%,Teste da tabela · índice e taxa controlados,11910,png/pce/12_sucesso_11910.png,captures\textos_jp\laboratorio\selecao_12.png
+PCE,1,mergulho,ワレ敵艦隊発見セリ / コレヨリ攻撃ニウツル,Trecho retomado antes do mergulho,7098,png/pce/01_mergulho_7098.png,captures\textos_jp\laboratorio\mergulho.png
+PCE,1,repetir,作戦失敗 / 破壊率 16% / 再度攻撃セヨ！,Sem alteração de taxa,13400,png/pce/01_repetir_13400.png,captures\textos_jp\laboratorio\repetir_01.png
+PCE,2,falha,作戦失敗 / 破壊率 44%,Sem alteração de taxa,11910,png/pce/02_falha_11910.png,captures\textos_jp\laboratorio\falha_02.png
+PCE,4,falha_parcial,作戦失敗 / 破壊率 2%,Captura anterior · antes da ordem de repetir,12900,png/pce/04_falha_parcial_12900.png,captures\referencias_consoles_01\pce\fase_04\coleta_01\f012900.png
+PCE,6,repetir,作戦失敗 / 破壊率 12% / 再度攻撃セヨ！,Captura anterior,12300,png/pce/06_repetir_12300.png,captures\referencias_consoles_01\pce\fase_06\coleta_01\f012300.png
+PCE,7,repetir,作戦失敗 / 破壊率 3% / 再度攻撃セヨ！,Captura anterior,13800,png/pce/07_repetir_13800.png,captures\referencias_consoles_01\pce\fase_07\coleta_01\f013800.png
+PCE,12,repetir,作戦失敗 / 破壊率 2% / 再度攻撃セヨ！,Captura anterior,9000,png/pce/12_repetir_9000.png,captures\referencias_consoles_01\pce\fase_12\coleta_01\f009000.png
+PCE,3,falha,作戦失敗 / 破壊率 3%,Captura anterior,10200,png/pce/03_falha_10200.png,captures\referencias_consoles_01\pce\fase_03\coleta_01\f010200.png
+PCE,5,falha,作戦失敗 / 破壊率 46%,Captura anterior,11700,png/pce/05_falha_11700.png,captures\referencias_consoles_01\pce\fase_05\coleta_01\f011700.png
+PCE,9,falha,作戦失敗 / 破壊率 49%,Captura anterior,10500,png/pce/09_falha_10500.png,captures\referencias_consoles_01\pce\fase_09\coleta_01\f010500.png
+PCE,10,falha,作戦失敗 / 破壊率 18%,Captura anterior,10500,png/pce/10_falha_10500.png,captures\referencias_consoles_01\pce\fase_10\coleta_01\f010500.png
+PCE,12,falha,作戦失敗 / 破壊率 4%,Captura anterior,17700,png/pce/12_falha_17700.png,captures\referencias_consoles_01\pce\fase_12\coleta_01\f017700.png
+PCE,1,falha,作戦失敗 / 破壊率 7%,Captura anterior · laser assistido,19500,png/pce/01_falha_19500.png,captures\referencias_consoles_01\pce\fase_01\invenc_laser_01\f019500.png
+PCE,4,falha,作戦失敗 / 破壊率 5%,Captura anterior · laser assistido,18900,png/pce/04_falha_18900.png,captures\referencias_consoles_01\pce\fase_04\invenc_laser_01\f018900.png
+PCE,6,falha,作戦失敗 / 破壊率 2%,Captura anterior · laser assistido,18900,png/pce/06_falha_18900.png,captures\referencias_consoles_01\pce\fase_06\invenc_laser_01\f018900.png
+PCE,7,falha,作戦失敗 / 破壊率 5%,Captura anterior · laser assistido,19500,png/pce/07_falha_19500.png,captures\referencias_consoles_01\pce\fase_07\invenc_laser_01\f019500.png
+PCE,1,sucesso_local,作戦成功 / キョシュウ / 撃沈 / 破壊率 100%,Estado da própria fase · taxa controlada,19740,png/pce/01_sucesso_local_19740.png,captures\textos_jp\laboratorio\navio1_19740.png
+PCE,2,sucesso_local,作戦成功 / アヤコ / 撃破 / 破壊率 100%,Estado da própria fase · taxa controlada,11850,png/pce/02_sucesso_local_11850.png,captures\textos_jp\laboratorio\placar_02_11850_10.png
+PCE,3,sucesso_local,作戦成功 / ガンリョウ / 撃破 / 破壊率 100%,Estado da própria fase · taxa controlada,10200,png/pce/03_sucesso_local_10200.png,captures\textos_jp\laboratorio\placar_03_10200_10.png
+PCE,4,sucesso_local,作戦成功 / チョウコウ / 撃沈 / 破壊率 100%,Estado da própria fase · taxa controlada,19020,png/pce/04_sucesso_local_19020.png,captures\textos_jp\laboratorio\navio4_19020.png
+PCE,5,sucesso_local,作戦成功 / アヤコⅢ / 撃破 / 破壊率 100%,Estado da própria fase · taxa controlada,11700,png/pce/05_sucesso_local_11700.png,captures\textos_jp\laboratorio\placar_05_11700_10.png
+PCE,6,sucesso_local,作戦成功 / リョフ / 撃沈 / 破壊率 100%,Estado da própria fase · taxa controlada,18960,png/pce/06_sucesso_local_18960.png,captures\textos_jp\laboratorio\navio6_18960.png
+PCE,7,sucesso_local,作戦成功 / トウタク / 撃沈 / 破壊率 100%,Estado da própria fase · taxa controlada,20100,png/pce/07_sucesso_local_20100.png,captures\textos_jp\laboratorio\navio7_20100.png
+PCE,9,sucesso_local,作戦成功 / アヤコ改 / 撃破 / 破壊率 100%,Estado da própria fase · taxa controlada,10500,png/pce/09_sucesso_local_10500.png,captures\textos_jp\laboratorio\placar_09_10500_10.png
+PCE,10,sucesso_local,作戦成功 / 戦闘列車 / 撃破 / 破壊率 100%,Estado da própria fase · taxa controlada,10500,png/pce/10_sucesso_local_10500.png,captures\textos_jp\laboratorio\placar_10_10500_10.png
+PCE,12,sucesso_local,作戦成功 / トウタク改 / 撃沈 / 破壊率 100%,Estado da própria fase · taxa controlada,17700,png/pce/12_sucesso_local_17700.png,captures\textos_jp\laboratorio\placar_12_17700_10.png
+PCE,2,limiar_6,作戦失敗 / 破壊率 64%,Teste com a dezena controlada,11850,png/pce/02_limiar_6_11850.png,captures\textos_jp\laboratorio\placar_02_11850_6.png
+PCE,2,limiar_7,作戦成功 / アヤコ / 撃破 / 破壊率 74%,Teste com a dezena controlada,11850,png/pce/02_limiar_7_11850.png,captures\textos_jp\laboratorio\placar_02_11850_7.png

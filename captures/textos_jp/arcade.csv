@@ -1,0 +1,140 @@
+﻿rom,fase,tela,texto,taxa,início_estável,fim_estável,quadro,PNG,fonte,VRAM
+1943h00000,0,titulo,1943 / ミッドウェイ海戦,,71,319,196,png/1943h00000/00_titulo_0000196.png,captures\1943h00000\campanha\mapa_inv_01\f0000196.png,ba5c53512d66ce5
+1943h00000,1,alvo,攻撃目標 / 利根 / 健闘ヲ祈ル,,788,973,880,png/1943h00000/01_alvo_0000880.png,captures\1943h00000\campanha\mapa_inv_01\f0000880.png,7d8f41a8560624b
+1943h00000,1,mergulho,ワレ敵艦隊 / 発見セリ / コレヨリ / 攻撃ニウツル,,5263,5388,5328,png/1943h00000/01_mergulho_0005328.png,captures\1943h00000\campanha\mapa_inv_01\f0005328.png,70b1713b75311e1
+1943h00000,1,sucesso,作戦成功 / 利根 / 撃沈 / 破壊率 96%,96%,9616,9801,9708,png/1943h00000/01_sucesso_0009708.png,captures\1943h00000\campanha\mapa_inv_01\f0009708.png,86688639c68e5c9
+1943h00000,2,alvo,攻撃目標 / 加賀 / 健闘ヲ祈ル,,10540,10725,10632,png/1943h00000/02_alvo_0010632.png,captures\1943h00000\campanha\mapa_inv_01\f0010632.png,2ee909c6bb8c0d7
+1943h00000,2,mergulho,ワレ敵艦隊 / 発見セリ / コレヨリ / 攻撃ニウツル,,15111,15236,15176,png/1943h00000/02_mergulho_0015176.png,captures\1943h00000\campanha\mapa_inv_01\f0015176.png,60abc8825e17f10
+1943h00000,2,repetir,残念　作戦失敗！ / 破壊率 67% / 再度攻撃セヨ！,67%,19655,19840,19748,png/1943h00000/02_repetir_0019748.png,captures\1943h00000\campanha\mapa_inv_01\f0019748.png,3ea866ce9d06835
+1943h00000,2,falha,残念　作戦失敗！ / 破壊率 61%,61%,24061,24246,24152,png/1943h00000/02_falha_0024152.png,captures\1943h00000\campanha\mapa_inv_01\f0024152.png,ee795b0c89c9b2d
+1943h00000,3,alvo,攻撃目標 / 亜也虎 / 健闘ヲ祈ル,,24871,25056,24964,png/1943h00000/03_alvo_0024964.png,captures\1943h00000\campanha\mapa_inv_01\f0024964.png,0753f91b34044d0
+1943h00000,3,sucesso,作戦成功 / 亜也虎 / 撃墜 / 破壊率 100%,100%,31972,32157,32064,png/1943h00000/03_sucesso_0032064.png,captures\1943h00000\campanha\mapa_inv_01\f0032064.png,cdd5c15e5bd5c26
+1943h00000,4,alvo,攻撃目標 / 扶桑 / 健闘ヲ祈ル,,32898,33083,32992,png/1943h00000/04_alvo_0032992.png,captures\1943h00000\campanha\mapa_inv_01\f0032992.png,fe76a48d7d1e972
+1943h00000,4,mergulho,ワレ敵艦隊 / 発見セリ / コレヨリ / 攻撃ニウツル,,37469,37594,37532,png/1943h00000/04_mergulho_0037532.png,captures\1943h00000\campanha\mapa_inv_01\f0037532.png,363822480a7a682
+1943h00000,4,sucesso,作戦成功 / 扶桑 / 撃沈 / 破壊率 94%,94%,42238,42423,42332,png/1943h00000/04_sucesso_0042332.png,captures\1943h00000\campanha\mapa_inv_01\f0042332.png,07ec3f4d9941eb4
+1943h00000,5,alvo,攻撃目標 / 赤城 / 健闘ヲ祈ル,,43174,43359,43268,png/1943h00000/05_alvo_0043268.png,captures\1943h00000\campanha\mapa_inv_01\f0043268.png,7f52b9afe5c9205
+1943h00000,5,mergulho,ワレ敵艦隊 / 発見セリ / コレヨリ / 攻撃ニウツル,,47745,47870,47808,png/1943h00000/05_mergulho_0047808.png,captures\1943h00000\campanha\mapa_inv_01\f0047808.png,0d2744955200e82
+1943h00000,5,sucesso,作戦成功 / 赤城 / 撃沈 / 破壊率 84%,84%,52866,53051,52960,png/1943h00000/05_sucesso_0052960.png,captures\1943h00000\campanha\mapa_inv_01\f0052960.png,80a0209f16081b1
+1943h00000,6,alvo,攻撃目標 / 大飛龍 / 健闘ヲ祈ル,,53806,53991,53900,png/1943h00000/06_alvo_0053900.png,captures\1943h00000\campanha\mapa_inv_01\f0053900.png,f03e6b20648ca94
+1943h00000,6,sucesso,作戦成功 / 大飛龍 / 撃墜 / 破壊率 94%,94%,62279,62464,62372,png/1943h00000/06_sucesso_0062372.png,captures\1943h00000\campanha\mapa_inv_01\f0062372.png,d4768074ffe7124
+1943h00000,7,alvo,攻撃目標 / 伊勢 / 健闘ヲ祈ル,,63223,63408,63316,png/1943h00000/07_alvo_0063316.png,captures\1943h00000\campanha\mapa_inv_01\f0063316.png,5939f24cb633fae
+1943h00000,7,mergulho,ワレ敵艦隊 / 発見セリ / コレヨリ / 攻撃ニウツル,,67794,67919,67856,png/1943h00000/07_mergulho_0067856.png,captures\1943h00000\campanha\mapa_inv_01\f0067856.png,0ed830e91761b6e
+1943h00000,7,sucesso,作戦成功 / 伊勢 / 撃沈 / 破壊率 100%,100%,72168,72353,72260,png/1943h00000/07_sucesso_0072260.png,captures\1943h00000\campanha\mapa_inv_01\f0072260.png,5a3abaff6317d29
+1943h00000,8,alvo,攻撃目標 / 飛龍 / 健闘ヲ祈ル,,73110,73295,73204,png/1943h00000/08_alvo_0073204.png,captures\1943h00000\campanha\mapa_inv_01\f0073204.png,a063f83529e32c0
+1943h00000,8,mergulho,ワレ敵艦隊 / 発見セリ / コレヨリ / 攻撃ニウツル,,77681,77806,77744,png/1943h00000/08_mergulho_0077744.png,captures\1943h00000\campanha\mapa_inv_01\f0077744.png,675ef90a95ea8bc
+1943h00000,8,sucesso,作戦成功 / 飛龍 / 撃沈 / 破壊率 85%,85%,82514,82699,82608,png/1943h00000/08_sucesso_0082608.png,captures\1943h00000\campanha\mapa_inv_01\f0082608.png,0be4f79011bb1e9
+1943h00000,9,alvo,攻撃目標 / 亜也虎 / 健闘ヲ祈ル,,83466,83651,83560,png/1943h00000/09_alvo_0083560.png,captures\1943h00000\campanha\mapa_inv_01\f0083560.png,0fb3a9ed147b326
+1943h00000,9,sucesso,作戦成功 / 亜也虎 / 撃墜 / 破壊率 100%,100%,90760,90945,90852,png/1943h00000/09_sucesso_0090852.png,captures\1943h00000\campanha\mapa_inv_01\f0090852.png,011276812527f2f
+1943h00000,10,alvo,攻撃目標 / 陸奥 / 健闘ヲ祈ル,,91710,91895,91804,png/1943h00000/10_alvo_0091804.png,captures\1943h00000\campanha\mapa_inv_01\f0091804.png,0a13604975ca456
+1943h00000,10,mergulho,ワレ敵艦隊 / 発見セリ / コレヨリ / 攻撃ニウツル,,96281,96406,96344,png/1943h00000/10_mergulho_0096344.png,captures\1943h00000\campanha\mapa_inv_01\f0096344.png,5a96769408f2164
+1943h00000,10,sucesso,作戦成功 / 陸奥 / 撃沈 / 破壊率 86%,86%,101146,101331,101240,png/1943h00000/10_sucesso_0101240.png,captures\1943h00000\campanha\mapa_inv_01\f0101240.png,9fa11c0117735d7
+1943h00000,11,alvo,攻撃目標 / 大飛龍 / 健闘ヲ祈ル,,102106,102291,102200,png/1943h00000/11_alvo_0102200.png,captures\1943h00000\campanha\mapa_inv_01\f0102200.png,e4eabc8de4bc010
+1943h00000,11,sucesso,作戦成功 / 大飛龍 / 撃墜 / 破壊率 100%,100%,110793,110978,110888,png/1943h00000/11_sucesso_0110888.png,captures\1943h00000\campanha\mapa_inv_01\f0110888.png,9de5d61722caeea
+1943h00000,12,alvo,攻撃目標 / 山城 / 健闘ヲ祈ル,,111751,111936,111844,png/1943h00000/12_alvo_0111844.png,captures\1943h00000\campanha\mapa_inv_01\f0111844.png,6f6b87112c53571
+1943h00000,12,mergulho,ワレ敵艦隊 / 発見セリ / コレヨリ / 攻撃ニウツル,,116322,116447,116384,png/1943h00000/12_mergulho_0116384.png,captures\1943h00000\campanha\mapa_inv_01\f0116384.png,2c285cd1557ff7f
+1943h00000,12,sucesso,作戦成功 / 山城 / 撃沈 / 破壊率 90%,90%,121379,121564,121472,png/1943h00000/12_sucesso_0121472.png,captures\1943h00000\campanha\mapa_inv_01\f0121472.png,128862f72acc004
+1943h00000,13,alvo,攻撃目標 / 蒼龍 / 健闘ヲ祈ル,,122347,122532,122440,png/1943h00000/13_alvo_0122440.png,captures\1943h00000\campanha\mapa_inv_01\f0122440.png,ca38ef3d63fbf1e
+1943h00000,13,mergulho,ワレ敵艦隊 / 発見セリ / コレヨリ / 攻撃ニウツル,,126918,127043,126980,png/1943h00000/13_mergulho_0126980.png,captures\1943h00000\campanha\mapa_inv_01\f0126980.png,da10b86d1479c71
+1943h00000,13,sucesso,作戦成功 / 蒼龍 / 撃沈 / 破壊率 84%,84%,131431,131616,131524,png/1943h00000/13_sucesso_0131524.png,captures\1943h00000\campanha\mapa_inv_01\f0131524.png,76ba65b3dcfd97a
+1943h00000,14,alvo,攻撃目標 / 亜也虎 / 健闘ヲ祈ル,,132403,132588,132496,png/1943h00000/14_alvo_0132496.png,captures\1943h00000\campanha\mapa_inv_01\f0132496.png,a382252135385ac
+1943h00000,14,sucesso,作戦成功 / 亜也虎 / 撃墜 / 破壊率 90%,90%,139840,140025,139932,png/1943h00000/14_sucesso_0139932.png,captures\1943h00000\campanha\mapa_inv_01\f0139932.png,dc40c9c8097c389
+1943h00000,15,alvo,攻撃目標 / 長門 / 健闘ヲ祈ル,,140816,141001,140908,png/1943h00000/15_alvo_0140908.png,captures\1943h00000\campanha\mapa_inv_01\f0140908.png,bb506955ebe298c
+1943h00000,15,mergulho,ワレ敵艦隊 / 発見セリ / コレヨリ / 攻撃ニウツル,,145387,145512,145448,png/1943h00000/15_mergulho_0145448.png,captures\1943h00000\campanha\mapa_inv_01\f0145448.png,7d5edf1c5d506a8
+1943h00000,15,sucesso,作戦成功 / 長門 / 撃沈 / 破壊率 94%,94%,150412,150597,150504,png/1943h00000/15_sucesso_0150504.png,captures\1943h00000\campanha\mapa_inv_01\f0150504.png,6ef82c0c2808752
+1943h00000,16,alvo,攻撃目標 / 大和 / 健闘ヲ祈ル,,151392,151577,151484,png/1943h00000/16_alvo_0151484.png,captures\1943h00000\campanha\mapa_inv_01\f0151484.png,d1e1fd5597a37cb
+1943h00000,16,mergulho,ワレ敵艦隊 / 発見セリ / コレヨリ / 攻撃ニウツル,,155963,156088,156024,png/1943h00000/16_mergulho_0156024.png,captures\1943h00000\campanha\mapa_inv_01\f0156024.png,6d24bc1faa4321b
+1943h00000,16,sucesso,作戦成功 / 大和 / 撃沈 / 破壊率 76%,76%,161084,161269,161176,png/1943h00000/16_sucesso_0161176.png,captures\1943h00000\campanha\mapa_inv_01\f0161176.png,7ee3d5fecf71fdd
+1943h01111,0,titulo,1943改 / ミッドウェイ海戦,,71,319,240,png/1943h01111/00_titulo_0000240.png,captures\1943h01111\campanha\jp_kai_dip_f00\f0000240.png,a9dedcd0d962ea5
+1943h01111,1,alvo,攻撃目標 / 利根 / 健闘ヲ祈ル,,907,1092,960,png/1943h01111/01_alvo_0000960.png,captures\1943h01111\campanha\jp_kai_dip_f00\f0000960.png,7d8f41a8560624b
+1943h01111,1,mergulho,ワレ敵艦隊 / 発見セリ / コレヨリ / 攻撃ニウツル,,5382,5507,5400,png/1943h01111/01_mergulho_0005400.png,captures\1943h01111\campanha\jp_kai_dip_f00\f0005400.png,d20f8e06130d710
+1943h01111,1,sucesso,作戦成功 / 利根 / 撃沈 / 破壊率 100%,100%,9439,9624,9480,png/1943h01111/01_sucesso_0009480.png,captures\1943h01111\campanha\jp_kai_dip_f00\f0009480.png,a65e94ffab85801
+1943h01111,2,alvo,攻撃目標 / 加賀 / 健闘ヲ祈ル,,811,996,960,png/1943h01111/02_alvo_0000960.png,captures\1943h01111\campanha\jp_kai_ok_f01\f0000960.png,9a1dafe2013210d
+1943h01111,2,mergulho,ワレ敵艦隊 / 発見セリ / コレヨリ / 攻撃ニウツル,,5574,5699,5640,png/1943h01111/02_mergulho_0005640.png,captures\1943h01111\campanha\jp_kai_ok_f01\f0005640.png,e4fcd3ba88dc281
+1943h01111,2,repetir,残念　作戦失敗！ / 破壊率 65% / 再度攻撃セヨ！,65%,10118,10303,10200,png/1943h01111/02_repetir_0010200.png,captures\1943h01111\campanha\jp_kai_ok_f01\f0010200.png,5ddedbf5d2f6ac0
+1943h01111,2,falha,残念　作戦失敗！ / 破壊率 56%,56%,14524,14709,14640,png/1943h01111/02_falha_0014640.png,captures\1943h01111\campanha\jp_kai_ok_f01\f0014640.png,9fd10a8df74da3a
+1943h01111,2,alvo,攻撃目標 / 加賀 / 健闘ヲ祈ル,,144606,144791,144720,png/1943h01111/02_alvo_0144720.png,captures\1943h01111\campanha\jp_kai_ok_f01\f0144720.png,290883bbe71e662
+1943h01111,2,mergulho,ワレ敵艦隊 / 発見セリ / コレヨリ / 攻撃ニウツル,,149369,149494,149400,png/1943h01111/02_mergulho_0149400.png,captures\1943h01111\campanha\jp_kai_ok_f01\f0149400.png,883258badf0229b
+1943h01111,2,repetir,残念　作戦失敗！ / 破壊率 65% / 再度攻撃セヨ！,65%,153913,154098,153960,png/1943h01111/02_repetir_0153960.png,captures\1943h01111\campanha\jp_kai_ok_f01\f0153960.png,15c51ac47342dd5
+1943h01111,2,falha,残念　作戦失敗！ / 破壊率 64%,64%,158319,158504,158400,png/1943h01111/02_falha_0158400.png,captures\1943h01111\campanha\jp_kai_ok_f01\f0158400.png,d93b98127d920cc
+1943h01111,3,alvo,攻撃目標 / 亜也虎 / 健闘ヲ祈ル,,1588,1773,1680,png/1943h01111/03_alvo_0001680.png,captures\1943h01111\campanha\jp_kai_ok_f02\f0001680.png,17e788243309717
+1943h01111,3,sucesso,作戦成功 / 亜也虎 / 撃墜 / 破壊率 100%,100%,8970,9155,9120,png/1943h01111/03_sucesso_0009120.png,captures\1943h01111\campanha\jp_kai_ok_f02\f0009120.png,7cf186407b24c8b
+1943h01111,3,alvo,攻撃目標 / 亜也虎 / 健闘ヲ祈ル,,9896,10081,9960,png/1943h01111/03_alvo_0009960.png,captures\1943h01111\campanha\jp_kai_ok_f02\f0009960.png,57591eda690f556
+1943h01111,3,sucesso,作戦成功 / 亜也虎 / 撃墜 / 破壊率 100%,100%,17276,17461,17400,png/1943h01111/03_sucesso_0017400.png,captures\1943h01111\campanha\jp_kai_ok_f02\f0017400.png,34c50043f21e40f
+1943h01111,3,alvo,攻撃目標 / 亜也虎 / 健闘ヲ祈ル,,18202,18387,18240,png/1943h01111/03_alvo_0018240.png,captures\1943h01111\campanha\jp_kai_ok_f02\f0018240.png,8793a0ec87757fc
+1943h01111,4,alvo,攻撃目標 / 扶桑 / 健闘ヲ祈ル,,1588,1773,1680,png/1943h01111/04_alvo_0001680.png,captures\1943h01111\campanha\jp_kai_ok_f03\f0001680.png,a67092bc1204b6c
+1943h01111,4,mergulho,ワレ敵艦隊 / 発見セリ / コレヨリ / 攻撃ニウツル,,6159,6284,6240,png/1943h01111/04_mergulho_0006240.png,captures\1943h01111\campanha\jp_kai_ok_f03\f0006240.png,70e8d5e49974eca
+1943h01111,4,sucesso,作戦成功 / 扶桑 / 撃沈 / 破壊率 85%,85%,10928,11113,11040,png/1943h01111/04_sucesso_0011040.png,captures\1943h01111\campanha\jp_kai_ok_f03\f0011040.png,1a11624cf5fece3
+1943h01111,4,alvo,攻撃目標 / 扶桑 / 健闘ヲ祈ル,,11864,12049,12000,png/1943h01111/04_alvo_0012000.png,captures\1943h01111\campanha\jp_kai_ok_f03\f0012000.png,2f3cfc7eb4992fd
+1943h01111,4,mergulho,ワレ敵艦隊 / 発見セリ / コレヨリ / 攻撃ニウツル,,16435,16560,16440,png/1943h01111/04_mergulho_0016440.png,captures\1943h01111\campanha\jp_kai_ok_f03\f0016440.png,d6c12297ec3ad3b
+1943h01111,4,sucesso,作戦成功 / 扶桑 / 撃沈 / 破壊率 87%,87%,21204,21389,21240,png/1943h01111/04_sucesso_0021240.png,captures\1943h01111\campanha\jp_kai_ok_f03\f0021240.png,9eb9960e6d5f019
+1943h01111,4,alvo,攻撃目標 / 扶桑 / 健闘ヲ祈ル,,22140,22325,22200,png/1943h01111/04_alvo_0022200.png,captures\1943h01111\campanha\jp_kai_ok_f03\f0022200.png,872736849af7bd9
+1943h01111,5,alvo,攻撃目標 / 赤城 / 健闘ヲ祈ル,,1588,1773,1680,png/1943h01111/05_alvo_0001680.png,captures\1943h01111\campanha\jp_kai_ok_f04\f0001680.png,617dd6b1d561bd0
+1943h01111,5,mergulho,ワレ敵艦隊 / 発見セリ / コレヨリ / 攻撃ニウツル,,6351,6476,6360,png/1943h01111/05_mergulho_0006360.png,captures\1943h01111\campanha\jp_kai_ok_f04\f0006360.png,a0f2e9e4afc7f2a
+1943h01111,5,repetir,残念　作戦失敗！ / 破壊率 68% / 再度攻撃セヨ！,68%,11087,11272,11160,png/1943h01111/05_repetir_0011160.png,captures\1943h01111\campanha\jp_kai_ok_f04\f0011160.png,54b68e738611475
+1943h01111,5,falha,残念　作戦失敗！ / 破壊率 58%,58%,15685,15870,15720,png/1943h01111/05_falha_0015720.png,captures\1943h01111\campanha\jp_kai_ok_f04\f0015720.png,1c5ef173925284e
+1943h01111,5,alvo,攻撃目標 / 赤城 / 健闘ヲ祈ル,,16495,16680,16560,png/1943h01111/05_alvo_0016560.png,captures\1943h01111\campanha\jp_kai_ok_f04\f0016560.png,540c675c093aaf5
+1943h01111,5,mergulho,ワレ敵艦隊 / 発見セリ / コレヨリ / 攻撃ニウツル,,21258,21383,21360,png/1943h01111/05_mergulho_0021360.png,captures\1943h01111\campanha\jp_kai_ok_f04\f0021360.png,ace7e88d8f0e526
+1943h01111,6,alvo,攻撃目標 / 大飛龍 / 健闘ヲ祈ル,,1588,1773,1680,png/1943h01111/06_alvo_0001680.png,captures\1943h01111\campanha\jp_kai_ok_f05\f0001680.png,9e36963dd9fafe3
+1943h01111,6,sucesso,作戦成功 / 大飛龍 / 撃墜 / 破壊率 100%,100%,10259,10444,10320,png/1943h01111/06_sucesso_0010320.png,captures\1943h01111\campanha\jp_kai_ok_f05\f0010320.png,8305776d76f5cfe
+1943h01111,6,alvo,攻撃目標 / 大飛龍 / 健闘ヲ祈ル,,11197,11382,11280,png/1943h01111/06_alvo_0011280.png,captures\1943h01111\campanha\jp_kai_ok_f05\f0011280.png,ab4cbb4a5701746
+1943h01111,6,sucesso,作戦成功 / 大飛龍 / 撃墜 / 破壊率 100%,100%,19868,20053,19920,png/1943h01111/06_sucesso_0019920.png,captures\1943h01111\campanha\jp_kai_ok_f05\f0019920.png,bb1459deebc817f
+1943h01111,6,alvo,攻撃目標 / 大飛龍 / 健闘ヲ祈ル,,20806,20991,20880,png/1943h01111/06_alvo_0020880.png,captures\1943h01111\campanha\jp_kai_ok_f05\f0020880.png,c9d6684f4509dcc
+1943h01111,7,alvo,攻撃目標 / 伊勢 / 健闘ヲ祈ル,,1588,1773,1680,png/1943h01111/07_alvo_0001680.png,captures\1943h01111\campanha\jp_kai_ok_f06\f0001680.png,6ca06bc55c25790
+1943h01111,7,mergulho,ワレ敵艦隊 / 発見セリ / コレヨリ / 攻撃ニウツル,,6351,6476,6360,png/1943h01111/07_mergulho_0006360.png,captures\1943h01111\campanha\jp_kai_ok_f06\f0006360.png,9062847081c17ba
+1943h01111,7,sucesso,作戦成功 / 伊勢 / 撃沈 / 破壊率 91%,91%,11120,11305,11160,png/1943h01111/07_sucesso_0011160.png,captures\1943h01111\campanha\jp_kai_ok_f06\f0011160.png,034761098dec842
+1943h01111,7,alvo,攻撃目標 / 伊勢 / 健闘ヲ祈ル,,12068,12253,12120,png/1943h01111/07_alvo_0012120.png,captures\1943h01111\campanha\jp_kai_ok_f06\f0012120.png,91b1e6fdee2b59a
+1943h01111,7,mergulho,ワレ敵艦隊 / 発見セリ / コレヨリ / 攻撃ニウツル,,16831,16956,16920,png/1943h01111/07_mergulho_0016920.png,captures\1943h01111\campanha\jp_kai_ok_f06\f0016920.png,49684ad52ae9d3c
+1943h01111,7,sucesso,作戦成功 / 伊勢 / 撃沈 / 破壊率 90%,90%,21600,21785,21720,png/1943h01111/07_sucesso_0021720.png,captures\1943h01111\campanha\jp_kai_ok_f06\f0021720.png,2e35202d97ad1a6
+1943h01111,7,alvo,攻撃目標 / 伊勢 / 健闘ヲ祈ル,,22548,22733,22680,png/1943h01111/07_alvo_0022680.png,captures\1943h01111\campanha\jp_kai_ok_f06\f0022680.png,bb1fd4eb4e25754
+1943h01111,8,alvo,攻撃目標 / 飛龍 / 健闘ヲ祈ル,,1588,1773,1680,png/1943h01111/08_alvo_0001680.png,captures\1943h01111\campanha\jp_kai_ok_f07\f0001680.png,b0e97f54f446ee6
+1943h01111,8,mergulho,ワレ敵艦隊 / 発見セリ / コレヨリ / 攻撃ニウツル,,6159,6284,6240,png/1943h01111/08_mergulho_0006240.png,captures\1943h01111\campanha\jp_kai_ok_f07\f0006240.png,66da1ee15a41b97
+1943h01111,8,repetir,残念　作戦失敗！ / 破壊率 64% / 再度攻撃セヨ！,64%,10959,11144,11040,png/1943h01111/08_repetir_0011040.png,captures\1943h01111\campanha\jp_kai_ok_f07\f0011040.png,7eb9cb4b96e48cc
+1943h01111,8,falha,残念　作戦失敗！ / 破壊率 55%,55%,15621,15806,15720,png/1943h01111/08_falha_0015720.png,captures\1943h01111\campanha\jp_kai_ok_f07\f0015720.png,e1b235fc569af17
+1943h01111,8,alvo,攻撃目標 / 飛龍 / 健闘ヲ祈ル,,16431,16616,16560,png/1943h01111/08_alvo_0016560.png,captures\1943h01111\campanha\jp_kai_ok_f07\f0016560.png,0e7f5c8058fa89c
+1943h01111,8,mergulho,ワレ敵艦隊 / 発見セリ / コレヨリ / 攻撃ニウツル,,21002,21127,21120,png/1943h01111/08_mergulho_0021120.png,captures\1943h01111\campanha\jp_kai_ok_f07\f0021120.png,399ceb5ed477fc1
+1943h01111,9,alvo,攻撃目標 / 亜也虎 / 健闘ヲ祈ル,,1588,1773,1680,png/1943h01111/09_alvo_0001680.png,captures\1943h01111\campanha\jp_kai_ok_f08\f0001680.png,17e788243309717
+1943h01111,9,sucesso,作戦成功 / 亜也虎 / 撃墜 / 破壊率 90%,90%,9116,9301,9240,png/1943h01111/09_sucesso_0009240.png,captures\1943h01111\campanha\jp_kai_ok_f08\f0009240.png,7a80d2e7fe7d9f7
+1943h01111,9,alvo,攻撃目標 / 亜也虎 / 健闘ヲ祈ル,,10072,10257,10200,png/1943h01111/09_alvo_0010200.png,captures\1943h01111\campanha\jp_kai_ok_f08\f0010200.png,b459b6dee058bb5
+1943h01111,9,sucesso,作戦成功 / 亜也虎 / 撃墜 / 破壊率 90%,90%,17600,17785,17640,png/1943h01111/09_sucesso_0017640.png,captures\1943h01111\campanha\jp_kai_ok_f08\f0017640.png,cc6c50a4fd5cac0
+1943h01111,9,alvo,攻撃目標 / 亜也虎 / 健闘ヲ祈ル,,18556,18741,18600,png/1943h01111/09_alvo_0018600.png,captures\1943h01111\campanha\jp_kai_ok_f08\f0018600.png,56fd87b8ffb164d
+1943h01111,10,alvo,攻撃目標 / 陸奥 / 健闘ヲ祈ル,,1588,1773,1680,png/1943h01111/10_alvo_0001680.png,captures\1943h01111\campanha\jp_kai_ok_f09\f0001680.png,76b9579c4caeb62
+1943h01111,10,mergulho,ワレ敵艦隊 / 発見セリ / コレヨリ / 攻撃ニウツル,,6159,6284,6240,png/1943h01111/10_mergulho_0006240.png,captures\1943h01111\campanha\jp_kai_ok_f09\f0006240.png,fd21c75a793cda7
+1943h01111,10,sucesso,作戦成功 / 陸奥 / 撃沈 / 破壊率 71%,71%,11025,11210,11160,png/1943h01111/10_sucesso_0011160.png,captures\1943h01111\campanha\jp_kai_ok_f09\f0011160.png,aa3a3f275d35176
+1943h01111,10,alvo,攻撃目標 / 陸奥 / 健闘ヲ祈ル,,11985,12170,12120,png/1943h01111/10_alvo_0012120.png,captures\1943h01111\campanha\jp_kai_ok_f09\f0012120.png,1dc5ed9a232e3bc
+1943h01111,10,mergulho,ワレ敵艦隊 / 発見セリ / コレヨリ / 攻撃ニウツル,,16556,16681,16560,png/1943h01111/10_mergulho_0016560.png,captures\1943h01111\campanha\jp_kai_ok_f09\f0016560.png,63327e1601fc8cc
+1943h01111,10,sucesso,作戦成功 / 陸奥 / 撃沈 / 破壊率 70%,70%,21421,21606,21480,png/1943h01111/10_sucesso_0021480.png,captures\1943h01111\campanha\jp_kai_ok_f09\f0021480.png,5ff80bf31f448e4
+1943h01111,10,alvo,攻撃目標 / 陸奥 / 健闘ヲ祈ル,,22381,22566,22440,png/1943h01111/10_alvo_0022440.png,captures\1943h01111\campanha\jp_kai_ok_f09\f0022440.png,b4e68ce07f7abd0
+1943h01111,11,alvo,攻撃目標 / 大飛龍 / 健闘ヲ祈ル,,1588,1773,1680,png/1943h01111/11_alvo_0001680.png,captures\1943h01111\campanha\jp_kai_ok_f10\f0001680.png,9e36963dd9fafe3
+1943h01111,11,sucesso,作戦成功 / 大飛龍 / 撃墜 / 破壊率 100%,100%,10275,10460,10320,png/1943h01111/11_sucesso_0010320.png,captures\1943h01111\campanha\jp_kai_ok_f10\f0010320.png,d176c222b0f4743
+1943h01111,11,alvo,攻撃目標 / 大飛龍 / 健闘ヲ祈ル,,11233,11418,11280,png/1943h01111/11_alvo_0011280.png,captures\1943h01111\campanha\jp_kai_ok_f10\f0011280.png,0b26af2a3909b82
+1943h01111,11,sucesso,作戦成功 / 大飛龍 / 撃墜 / 破壊率 100%,100%,19920,20105,20040,png/1943h01111/11_sucesso_0020040.png,captures\1943h01111\campanha\jp_kai_ok_f10\f0020040.png,4dba7eca4785d07
+1943h01111,11,alvo,攻撃目標 / 大飛龍 / 健闘ヲ祈ル,,20878,21063,21000,png/1943h01111/11_alvo_0021000.png,captures\1943h01111\campanha\jp_kai_ok_f10\f0021000.png,5eda2dc61f2aedb
+1943h01111,12,alvo,攻撃目標 / 山城 / 健闘ヲ祈ル,,1588,1773,1680,png/1943h01111/12_alvo_0001680.png,captures\1943h01111\campanha\jp_kai_ok_f11\f0001680.png,0b5406c7faacfae
+1943h01111,12,mergulho,ワレ敵艦隊 / 発見セリ / コレヨリ / 攻撃ニウツル,,6351,6476,6360,png/1943h01111/12_mergulho_0006360.png,captures\1943h01111\campanha\jp_kai_ok_f11\f0006360.png,37247e86b405c34
+1943h01111,12,sucesso,作戦成功 / 山城 / 撃沈 / 破壊率 83%,83%,11152,11337,11280,png/1943h01111/12_sucesso_0011280.png,captures\1943h01111\campanha\jp_kai_ok_f11\f0011280.png,680ae6372c89470
+1943h01111,12,alvo,攻撃目標 / 山城 / 健闘ヲ祈ル,,12120,12305,12240,png/1943h01111/12_alvo_0012240.png,captures\1943h01111\campanha\jp_kai_ok_f11\f0012240.png,1312f7ab9cc2955
+1943h01111,12,mergulho,ワレ敵艦隊 / 発見セリ / コレヨリ / 攻撃ニウツル,,16883,17008,16920,png/1943h01111/12_mergulho_0016920.png,captures\1943h01111\campanha\jp_kai_ok_f11\f0016920.png,40a4ddceebe5b5e
+1943h01111,12,sucesso,作戦成功 / 山城 / 撃沈 / 破壊率 85%,85%,21684,21869,21720,png/1943h01111/12_sucesso_0021720.png,captures\1943h01111\campanha\jp_kai_ok_f11\f0021720.png,4cdadd439d5465d
+1943h01111,12,alvo,攻撃目標 / 山城 / 健闘ヲ祈ル,,22652,22837,22800,png/1943h01111/12_alvo_0022800.png,captures\1943h01111\campanha\jp_kai_ok_f11\f0022800.png,76b05484139be6a
+1943h01111,13,alvo,攻撃目標 / 蒼龍 / 健闘ヲ祈ル,,1588,1773,1680,png/1943h01111/13_alvo_0001680.png,captures\1943h01111\campanha\jp_kai_ok_f12\f0001680.png,ab97836d8a0bad7
+1943h01111,13,mergulho,ワレ敵艦隊 / 発見セリ / コレヨリ / 攻撃ニウツル,,6159,6284,6240,png/1943h01111/13_mergulho_0006240.png,captures\1943h01111\campanha\jp_kai_ok_f12\f0006240.png,0ecb8e153ea34dd
+1943h01111,13,repetir,残念　作戦失敗！ / 破壊率 65% / 再度攻撃セヨ！,65%,10639,10824,10680,png/1943h01111/13_repetir_0010680.png,captures\1943h01111\campanha\jp_kai_ok_f12\f0010680.png,2de878492da29eb
+1943h01111,13,falha,残念　作戦失敗！ / 破壊率 56%,56%,14981,15166,15120,png/1943h01111/13_falha_0015120.png,captures\1943h01111\campanha\jp_kai_ok_f12\f0015120.png,7a0dbe4049732a6
+1943h01111,13,alvo,攻撃目標 / 蒼龍 / 健闘ヲ祈ル,,15791,15976,15840,png/1943h01111/13_alvo_0015840.png,captures\1943h01111\campanha\jp_kai_ok_f12\f0015840.png,d1bee9795fe8587
+1943h01111,13,mergulho,ワレ敵艦隊 / 発見セリ / コレヨリ / 攻撃ニウツル,,20362,20487,20400,png/1943h01111/13_mergulho_0020400.png,captures\1943h01111\campanha\jp_kai_ok_f12\f0020400.png,6d8cb236023e814
+1943h01111,14,alvo,攻撃目標 / 亜也虎 / 健闘ヲ祈ル,,1588,1773,1680,png/1943h01111/14_alvo_0001680.png,captures\1943h01111\campanha\jp_kai_ok_f13\f0001680.png,17e788243309717
+1943h01111,14,sucesso,作戦成功 / 亜也虎 / 撃墜 / 破壊率 90%,90%,9314,9499,9360,png/1943h01111/14_sucesso_0009360.png,captures\1943h01111\campanha\jp_kai_ok_f13\f0009360.png,8ffbbb76c451534
+1943h01111,14,alvo,攻撃目標 / 亜也虎 / 健闘ヲ祈ル,,10290,10475,10440,png/1943h01111/14_alvo_0010440.png,captures\1943h01111\campanha\jp_kai_ok_f13\f0010440.png,31e964b1f09b612
+1943h01111,14,sucesso,作戦成功 / 亜也虎 / 撃墜 / 破壊率 90%,90%,18028,18213,18120,png/1943h01111/14_sucesso_0018120.png,captures\1943h01111\campanha\jp_kai_ok_f13\f0018120.png,704996b3d5b28c8
+1943h01111,14,alvo,攻撃目標 / 亜也虎 / 健闘ヲ祈ル,,19004,19189,19080,png/1943h01111/14_alvo_0019080.png,captures\1943h01111\campanha\jp_kai_ok_f13\f0019080.png,9e5e513e33d65e8
+1943h01111,15,alvo,攻撃目標 / 長門 / 健闘ヲ祈ル,,1588,1773,1680,png/1943h01111/15_alvo_0001680.png,captures\1943h01111\campanha\jp_kai_ok_f14\f0001680.png,e1fa32bef11112b
+1943h01111,15,mergulho,ワレ敵艦隊 / 発見セリ / コレヨリ / 攻撃ニウツル,,6351,6476,6360,png/1943h01111/15_mergulho_0006360.png,captures\1943h01111\campanha\jp_kai_ok_f14\f0006360.png,c5eb4e2bf0ad062
+1943h01111,15,sucesso,作戦成功 / 長門 / 撃沈 / 破壊率 70%,70%,11378,11563,11520,png/1943h01111/15_sucesso_0011520.png,captures\1943h01111\campanha\jp_kai_ok_f14\f0011520.png,e790044e975118b
+1943h01111,15,alvo,攻撃目標 / 長門 / 健闘ヲ祈ル,,12358,12543,12480,png/1943h01111/15_alvo_0012480.png,captures\1943h01111\campanha\jp_kai_ok_f14\f0012480.png,7c26f96041b49b1
+1943h01111,15,mergulho,ワレ敵艦隊 / 発見セリ / コレヨリ / 攻撃ニウツル,,17121,17246,17160,png/1943h01111/15_mergulho_0017160.png,captures\1943h01111\campanha\jp_kai_ok_f14\f0017160.png,0176125b296b1fc
+1943h01111,15,repetir,残念　作戦失敗！ / 破壊率 69% / 再度攻撃セヨ！,69%,22113,22298,22200,png/1943h01111/15_repetir_0022200.png,captures\1943h01111\campanha\jp_kai_ok_f14\f0022200.png,96ccdbe31bf0580
+1943h01111,16,alvo,攻撃目標 / 大和 / 健闘ヲ祈ル,,1588,1773,1680,png/1943h01111/16_alvo_0001680.png,captures\1943h01111\campanha\jp_kai_ok_f15\f0001680.png,035aa8739f2726a
+1943h01111,16,mergulho,ワレ敵艦隊 / 発見セリ / コレヨリ / 攻撃ニウツル,,6351,6476,6360,png/1943h01111/16_mergulho_0006360.png,captures\1943h01111\campanha\jp_kai_ok_f15\f0006360.png,88d8e13061b2dc9
+1943h01111,16,repetir,残念　作戦失敗！ / 破壊率 61% / 再度攻撃セヨ！,61%,11446,11631,11520,png/1943h01111/16_repetir_0011520.png,captures\1943h01111\campanha\jp_kai_ok_f15\f0011520.png,81bb2f7191fea50
+1943h01111,16,repetir,残念　作戦失敗！ / 破壊率 61% / 再度攻撃セヨ！,61%,16493,16678,16560,png/1943h01111/16_repetir_0016560.png,captures\1943h01111\campanha\jp_kai_ok_f15\f0016560.png,aac8801260db557
+1943h01111,16,repetir,残念　作戦失敗！ / 破壊率 64% / 再度攻撃セヨ！,64%,21539,21724,21600,png/1943h01111/16_repetir_0021600.png,captures\1943h01111\campanha\jp_kai_ok_f15\f0021600.png,60f7a058cf11e4a

@@ -1,0 +1,87 @@
+﻿uso,glifo,padrão,atributo,VRAM_byte,assinatura,índice,tela,linha,fonte
+branco,攻,130,1181,4C00,52ef20ec7b451944,1,alvo,攻撃目標,alvo_01
+branco,撃,138,1181,4E00,73957f9def674a1d,1,alvo,攻撃目標,alvo_01
+branco,目,1E8,1181,7A00,30ce74bc97eb2bf2,1,alvo,攻撃目標,alvo_01
+branco,標,1F0,1181,7C00,533eaef0c7cece3b,1,alvo,攻撃目標,alvo_01
+alvo,キ,180,1180,6000,1f89fcf08ffecd7d,1,alvo,キョシュウ,alvo_01
+alvo,ョ,188,1180,6200,f7a8a75cca5603db,1,alvo,キョシュウ,alvo_01
+alvo,シ,190,1180,6400,5551136e89b5de65,1,alvo,キョシュウ,alvo_01
+alvo,ュ,198,1180,6600,ad75fb8951317942,1,alvo,キョシュウ,alvo_01
+alvo,ウ,1A0,1180,6800,5164f8bafc25be56,1,alvo,キョシュウ,alvo_01
+branco,健,150,1181,5400,e00915ea6198d6f3,1,alvo,健闘ヲ祈ル！,alvo_01
+branco,闘,158,1181,5600,198703f72ad23906,1,alvo,健闘ヲ祈ル！,alvo_01
+branco,ヲ,160,1181,5800,b3da098fec9a0687,1,alvo,健闘ヲ祈ル！,alvo_01
+branco,祈,168,1181,5A00,3973c361e623bbf6,1,alvo,健闘ヲ祈ル！,alvo_01
+branco,ル,170,1181,5C00,63a7f9e9abc2ba69,1,alvo,健闘ヲ祈ル！,alvo_01
+branco,！,178,1181,5E00,b9aae7b8022666d1,1,alvo,健闘ヲ祈ル！,alvo_01
+alvo,ア,1A8,1180,6A00,f95fa057dcf0cc96,2,alvo,アヤコ,alvo_02
+alvo,ヤ,1B0,1180,6C00,d8c532f1c614082e,2,alvo,アヤコ,alvo_02
+alvo,コ,1B8,1180,6E00,c60195fe217d67f8,2,alvo,アヤコ,alvo_02
+alvo,ガ,1C0,1180,7000,17b4f1324429d60b,3,alvo,ガンリョウ,alvo_03
+alvo,ン,1C8,1180,7200,bd53724f2c057651,3,alvo,ガンリョウ,alvo_03
+alvo,リ,1D0,1180,7400,64a1ea9bcf76f464,3,alvo,ガンリョウ,alvo_03
+alvo,チ,180,1180,6000,87ee0a25336ab64c,4,alvo,チョウコウ,alvo_04
+alvo,ウ,190,1180,6400,5164f8bafc25be56,4,alvo,チョウコウ,alvo_04
+alvo,コ,198,1180,6600,c60195fe217d67f8,4,alvo,チョウコウ,alvo_04
+alvo,ア,1A0,1180,6800,f95fa057dcf0cc96,5,alvo,アヤコⅢ,alvo_05
+alvo,ヤ,1A8,1180,6A00,d8c532f1c614082e,5,alvo,アヤコⅢ,alvo_05
+alvo,Ⅲ,1B0,1180,6C00,036c424563ab6d22,5,alvo,アヤコⅢ,alvo_05
+alvo,リ,1B8,1180,6E00,64a1ea9bcf76f464,6,alvo,リョフ,alvo_06
+alvo,フ,1C0,1180,7000,bc8a3ab8d3488db6,6,alvo,リョフ,alvo_06
+alvo,ト,1C8,1180,7200,9dbf28c716041fc4,7,alvo,トウタク,alvo_07
+alvo,タ,1D0,1180,7400,86f7c2a00d3cb338,7,alvo,トウタク,alvo_07
+alvo,ク,1D8,1180,7600,6a12517718d12630,7,alvo,トウタク,alvo_07
+alvo,水,180,1180,6000,d1c721476b35cc36,8,alvo,水上要塞,alvo_08
+alvo,上,188,1180,6200,397897ee9b953501,8,alvo,水上要塞,alvo_08
+alvo,要,190,1180,6400,6e6249ec418ba5b2,8,alvo,水上要塞,alvo_08
+alvo,塞,198,1180,6600,a2d0d06a78b6093a,8,alvo,水上要塞,alvo_08
+alvo,コ,1B0,1180,6C00,c60195fe217d67f8,9,alvo,アヤコ改,alvo_09
+alvo,改,1B8,1180,6E00,a16d13e1166cb319,9,alvo,アヤコ改,alvo_09
+alvo,戦,1C0,1180,7000,a4e0645800ae9011,10,alvo,戦闘列車,alvo_10
+alvo,闘,1C8,1180,7200,6955bb8f406cb330,10,alvo,戦闘列車,alvo_10
+alvo,列,1D0,1180,7400,907c7eb00d42a32a,10,alvo,戦闘列車,alvo_10
+alvo,車,1D8,1180,7600,429f24f4dbe81313,10,alvo,戦闘列車,alvo_10
+alvo,ト,1A0,1180,6800,9dbf28c716041fc4,11,alvo,トウタク改,alvo_11
+alvo,ウ,1A8,1180,6A00,5164f8bafc25be56,11,alvo,トウタク改,alvo_11
+alvo,タ,1B0,1180,6C00,86f7c2a00d3cb338,11,alvo,トウタク改,alvo_11
+alvo,ク,1B8,1180,6E00,6a12517718d12630,11,alvo,トウタク改,alvo_11
+alvo,改,1C0,1180,7000,a16d13e1166cb319,11,alvo,トウタク改,alvo_11
+branco,作,0F0,1181,3C00,8a4ac8a5e1b8920d,1,sucesso,作戦成功,selecao_01
+branco,戦,0F8,1181,3E00,76c4fadddf2b1f2d,1,sucesso,作戦成功,selecao_01
+branco,成,100,1181,4000,934b0387d3e92d7a,1,sucesso,作戦成功,selecao_01
+branco,功,108,1181,4200,1acc4b7c3b889f33,1,sucesso,作戦成功,selecao_01
+branco,沈,1F8,1181,7E00,51f7d442cace13db,1,sucesso,撃沈,selecao_01
+branco,破,0D8,1181,3600,69ad6133b9f057e3,1,sucesso,破壊率 100%,selecao_01
+branco,壊,0E0,1181,3800,8b631a297890bc0a,1,sucesso,破壊率 100%,selecao_01
+branco,率,0E8,1181,3A00,7bd0a42d470dd9ca,1,sucesso,破壊率 100%,selecao_01
+branco,1,088,1181,2200,1dd552234aeec251,1,sucesso,破壊率 100%,selecao_01
+branco,0,080,1181,2000,bba2d559b34eef7d,1,sucesso,破壊率 100%,selecao_01
+branco,%,0D0,1181,3400,7c716986eaebad24,1,sucesso,破壊率 100%,selecao_01
+alvo,地,180,1180,6000,e33ef6e501d34afc,11,sucesso,地上砲台,selecao_11
+alvo,砲,190,1180,6400,d41d60247d9341fe,11,sucesso,地上砲台,selecao_11
+alvo,台,198,1180,6600,47a966a8edca803f,11,sucesso,地上砲台,selecao_11
+branco,ワ,3C0,008F,F000,cce1db9827a1e020,1,mergulho,ワレ敵艦隊発見セリ,mergulho
+branco,レ,3C2,008F,F080,0ab573b73d6179a8,1,mergulho,ワレ敵艦隊発見セリ,mergulho
+branco,敵,380,008F,E000,9923a9870e4cba6b,1,mergulho,ワレ敵艦隊発見セリ,mergulho
+branco,艦,388,008F,E200,5d12a6dcc65c8674,1,mergulho,ワレ敵艦隊発見セリ,mergulho
+branco,隊,390,008F,E400,8c5df8a1824c81d4,1,mergulho,ワレ敵艦隊発見セリ,mergulho
+branco,発,398,008F,E600,c8fdba84b19b3a4a,1,mergulho,ワレ敵艦隊発見セリ,mergulho
+branco,見,3A0,008F,E800,576f46296804d4ac,1,mergulho,ワレ敵艦隊発見セリ,mergulho
+branco,セ,3C4,008F,F100,bd9eabcc0645f9a1,1,mergulho,ワレ敵艦隊発見セリ,mergulho
+branco,リ,3C6,008F,F180,b50eb13574fc17d7,1,mergulho,ワレ敵艦隊発見セリ,mergulho
+branco,コ,3C8,008F,F200,9f46e34dc43dd9ff,1,mergulho,コレヨリ攻撃ニウツル,mergulho
+branco,ヨ,3CA,008F,F280,271744d52345aa3f,1,mergulho,コレヨリ攻撃ニウツル,mergulho
+branco,攻,3A8,008F,EA00,e04ed2ff7a0ded0b,1,mergulho,コレヨリ攻撃ニウツル,mergulho
+branco,撃,3B0,008F,EC00,05ab231045118b0a,1,mergulho,コレヨリ攻撃ニウツル,mergulho
+branco,ニ,3CC,008F,F300,3495e6fa836e567a,1,mergulho,コレヨリ攻撃ニウツル,mergulho
+branco,ウ,3CE,008F,F380,a040ba4eaa0de76d,1,mergulho,コレヨリ攻撃ニウツル,mergulho
+branco,ツ,3D0,008F,F400,bb9ab6338ca318e0,1,mergulho,コレヨリ攻撃ニウツル,mergulho
+branco,ル,3D2,008F,F480,db6c1818e114c0ff,1,mergulho,コレヨリ攻撃ニウツル,mergulho
+branco,失,110,1181,4400,4745bc0da7e33f86,1,repetir,作戦失敗,repetir_01
+branco,敗,118,1181,4600,beb87ca699f9fb8c,1,repetir,作戦失敗,repetir_01
+branco,6,0B0,1181,2C00,bd27fa24e8685f2a,1,repetir,破壊率 16%,repetir_01
+branco,再,120,1181,4800,c26c54cf24c909b1,1,repetir,再度攻撃セヨ！,repetir_01
+branco,度,128,1181,4A00,f9f9f9cac485a2b1,1,repetir,再度攻撃セヨ！,repetir_01
+branco,セ,140,1181,5000,290f145758e113c6,1,repetir,再度攻撃セヨ！,repetir_01
+branco,ヨ,148,1181,5200,9c998494ca16b14f,1,repetir,再度攻撃セヨ！,repetir_01
+branco,4,0A0,1181,2800,6ccec1b68abfca27,2,falha,破壊率 44%,falha_02
